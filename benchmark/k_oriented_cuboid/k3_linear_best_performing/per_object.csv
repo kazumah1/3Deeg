@@ -1,0 +1,4 @@
+label,category_id,category,variant,k,point_count,surface_samples,fit_seconds,evaluation_seconds,chamfer_squared,chamfer_normalized,fscore@0.02,convergence_status,iterations
+45_mushroom_08,45,mushroom,08,3,8192,8192,0.021500084,0.015514750,0.011002754,0.007601620,0.172973128,converged,45
+12_camera_08,12,camera,08,3,8192,8192,0.008646125,0.013793167,0.008548879,0.005802495,0.244514582,converged,16
+50_pottery_08,50,pottery,08,3,8192,8192,0.044110875,0.016404083,0.012038665,0.009627048,0.164228512,converged,94

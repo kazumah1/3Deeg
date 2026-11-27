@@ -1,0 +1,4 @@
+label,category_id,category,variant,k,point_count,surface_samples,fit_seconds,evaluation_seconds,chamfer_squared,chamfer_normalized,fscore@0.02,convergence_status,iterations
+23_fireplug_09,23,fireplug,09,3,8192,8192,0.015256875,0.019105625,0.008684187,0.006097653,0.148444484,converged,20
+10_bottle_09,10,bottle,09,3,8192,8192,0.006829375,0.014556375,0.006400193,0.005598992,0.267218407,converged,13
+57_snowman_09,57,snowman,09,3,8192,8192,0.008541000,0.015684459,0.009870792,0.006539537,0.161262390,converged,17
