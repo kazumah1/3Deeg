@@ -1,4 +1,7 @@
 /data/
+/drive/data/
+/venv/
+/runs/
 /.cache/
 /.venv/
 __pycache__/
