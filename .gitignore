@@ -1,7 +1,16 @@
 /data/
 /drive/data/
+/drive/runs/*
+!/drive/runs/primitive_decoder/
+!/drive/runs/primitive_decoder/**
+!/drive/runs/enc_sub01/
+!/drive/runs/enc_sub01/f_g_labeled_cache.npz
+!/drive/runs/enc_sub01/f_g_labeled_cache.manifest.json
+!/drive/runs/enc_sub01/config.json
+!/drive/runs/enc_sub01/FROZEN_ENCODER_INTEGRATION_VERIFICATION.md
 /venv/
 /runs/
+/get_started.py
 /.cache/
 /.venv/
 __pycache__/
