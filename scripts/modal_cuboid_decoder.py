@@ -51,8 +51,8 @@ def probe(architecture: str = "linear", steps: int = 20):
 
 
 @app.local_entrypoint()
-def launch(architectures: str = "linear", steps: int = 3000):
-    jobs = [(architecture, seed, f"cuboid_{architecture}_s{seed}") for architecture in architectures.split() for seed in range(3)]
+def launch(architectures: str = "linear", steps: int = 3000, prefix: str = "cuboid_full_v1"):
+    jobs = [(architecture, seed, f"{prefix}_{architecture}_s{seed}") for architecture in architectures.split() for seed in range(3)]
     calls = {run: train.spawn(architecture, seed, run, steps).object_id for architecture, seed, run in jobs}
     Path("runs").mkdir(exist_ok=True); Path("runs/cuboid_modal_calls.json").write_text(json.dumps(calls, indent=2))
     print(json.dumps(calls, indent=2))
