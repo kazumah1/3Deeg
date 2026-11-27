@@ -1,0 +1,18 @@
+{
+  "version": "k3_evaluation_v1",
+  "metrics": [
+    "chamfer_squared",
+    "chamfer_normalized",
+    "fscore@0.02",
+    "predicted_to_target_chamfer"
+  ],
+  "fscore_threshold": 0.02,
+  "same_category_rule": "other held-out variant (08<->09) in recipient category",
+  "cross_category_rule": "seeded category-pair derangement; donor category differs",
+  "bootstrap": {
+    "unit": "category",
+    "draws": 10000,
+    "seed": "per model seed"
+  },
+  "figures": "median and fixed quantiles of correct-EEG normalized Chamfer; never best-only"
+}

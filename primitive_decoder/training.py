@@ -34,14 +34,24 @@ def render_cuboids_torch(tokens, samples_per_component: int = 128):
 
 
 def chamfer_loss_torch(prediction, target):
+    import torch
     distances = torch.cdist(prediction, target).square()
     return distances.amin(-1).mean() + distances.amin(-2).mean()
 
 
-def primitive_objective(predicted, target_tokens, target_points, parameter_weight: float = 1.0, rendered_weight: float = 1.0):
-    parameter = matched_parameter_loss(predicted, target_tokens)["total"]
+def primitive_objective(predicted, target_tokens, target_points, parameter_weight: float = 1.0,
+                        rendered_weight: float = 1.0, center_weight: float = 1.0,
+                        extent_weight: float = 1.0, rotation_weight: float = 0.1):
+    parameter_terms = matched_parameter_loss(
+        predicted, target_tokens, center_weight=center_weight, extent_weight=extent_weight,
+        rotation_weight=rotation_weight,
+    )
+    parameter = parameter_terms["total"]
     rendered = chamfer_loss_torch(render_cuboids_torch(predicted), target_points)
-    return parameter_weight * parameter + rendered_weight * rendered, {"parameter": parameter.detach(), "rendered": rendered.detach()}
+    total = parameter_weight * parameter + rendered_weight * rendered
+    return total, {"parameter": parameter.detach(), "center": parameter_terms["center"].detach(),
+                   "extent": parameter_terms["extent"].detach(), "rotation": parameter_terms["rotation"].detach(),
+                   "rendered": rendered.detach()}
 
 
 @dataclass
@@ -63,7 +73,9 @@ def category_template_baseline(tokens, categories, query_categories):
     return torch.stack([templates[str(category)] for category in query_categories])
 
 
-def fit_decoder(model, train_loader, validation_loader, *, steps: int, seed: int, lr: float = 1e-3, device: str = "cuda") -> TrainingResult:
+def fit_decoder(model, train_loader, validation_loader, *, steps: int, seed: int, lr: float = 1e-3,
+                device: str = "cuda", parameter_weight: float = 1.0, rendered_weight: float = 1.0,
+                center_weight: float = 1.0, extent_weight: float = 1.0, rotation_weight: float = 0.1) -> TrainingResult:
     """Fit a direct primitive decoder using the same seed/budget for each baseline."""
     import torch
     torch.manual_seed(seed)
@@ -75,15 +87,24 @@ def fit_decoder(model, train_loader, validation_loader, *, steps: int, seed: int
         try: batch = next(iterator)
         except StopIteration: iterator = iter(train_loader); batch = next(iterator)
         embedding, tokens, points = (batch[key].to(device) for key in ("fg", "tokens", "points"))
-        optimizer.zero_grad(); loss, values = primitive_objective(model(embedding), tokens, points); loss.backward(); optimizer.step()
+        optimizer.zero_grad()
+        loss, values = primitive_objective(model(embedding), tokens, points, parameter_weight, rendered_weight,
+                                           center_weight, extent_weight, rotation_weight)
+        loss.backward(); optimizer.step()
         if step == 1 or step % max(1, steps // 20) == 0:
             model.eval(); validation = []
             with torch.no_grad():
                 for held in validation_loader:
                     held = {key: value.to(device) for key, value in held.items()}
-                    validation.append(float(primitive_objective(model(held["fg"]), held["tokens"], held["points"])[0]))
-            value = float(np.mean(validation)); history.append({"step": step, "train_loss": float(loss), "validation_loss": value,
-                                                                "parameter_loss": float(values["parameter"]), "rendered_loss": float(values["rendered"])})
+                    validation.append(float(primitive_objective(
+                        model(held["fg"]), held["tokens"], held["points"], parameter_weight, rendered_weight,
+                        center_weight, extent_weight, rotation_weight,
+                    )[0]))
+            value = float(np.mean(validation)); history.append({"step": step, "train_loss": float(loss.detach()), "validation_loss": value,
+                                                                "parameter_loss": float(values["parameter"]), "center_loss": float(values["center"]),
+                                                                "extent_loss": float(values["extent"]), "rotation_loss": float(values["rotation"]),
+                                                                "chamfer_loss": float(values["rendered"]), "parameter_weight": parameter_weight,
+                                                                "rendered_weight": rendered_weight})
             if value < best_value:
                 best_value, best_state = value, {name: tensor.detach().cpu().clone() for name, tensor in model.state_dict().items()}
             model.train()

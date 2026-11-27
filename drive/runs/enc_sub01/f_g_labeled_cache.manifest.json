@@ -1,0 +1,39 @@
+{
+  "format": "n3d_f_g_labeled_cache_v1",
+  "embedding_representation": "f_g: upstream geometry feature returned first by encoder forward()",
+  "rows": 2448,
+  "embedding_shape": [
+    2448,
+    1024
+  ],
+  "split_counts": {
+    "train": 1512,
+    "val": 216,
+    "test": 720
+  },
+  "representation_counts": {
+    "mean_over_repetitions": 720,
+    "individual_trial": 1728
+  },
+  "checkpoint": "/Users/diana/my-projects-2026/3Deeg/drive/runs/enc_sub01/best.pt",
+  "checkpoint_sha256": "b086fdb6e3397c88de1100f01b12388b34b81df27b3e0ea33c0ff07ae2a43526",
+  "encoder_export": "/Users/diana/my-projects-2026/3Deeg/drive/runs/enc_sub01/embeddings.npz",
+  "objects_metadata": "/Users/diana/my-projects-2026/3Deeg/drive/data/neuro-3d/packed/objects.json",
+  "point_cloud_target": "geometry_point_cloud_simple.npy; point_cloud_row indexes its first axis",
+  "fields": [
+    "f_g",
+    "object_index",
+    "object_id",
+    "category_index",
+    "category_id",
+    "variant",
+    "split",
+    "representation",
+    "repeat_index",
+    "repetitions_used",
+    "subject_id",
+    "point_cloud_row"
+  ],
+  "repeat_index_note": "0-based ordinal within object for individual trials; -1 for averaged rows",
+  "repetitions_used_note": "number of raw EEG repetitions averaged or available for the individual-trial row"
+}

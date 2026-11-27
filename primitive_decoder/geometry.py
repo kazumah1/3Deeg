@@ -11,7 +11,8 @@ TOKEN_DIM = 12
 
 def rotation_6d_from_matrix(matrix: np.ndarray) -> np.ndarray:
     """Return the first two *columns* of a 3x3 rotation as a 6D vector."""
-    return np.asarray(matrix, dtype=np.float32)[..., :, :2].reshape(*matrix.shape[:-2], 6)
+    matrix = np.asarray(matrix, dtype=np.float32)
+    return np.concatenate((matrix[..., :, 0], matrix[..., :, 1]), axis=-1)
 
 
 def matrix_from_rotation_6d(value):
@@ -42,7 +43,9 @@ def component_sample_counts(log_half_extents: np.ndarray, total: int) -> np.ndar
     areas = 2 * (extents[..., 0] * extents[..., 1] + extents[..., 0] * extents[..., 2] + extents[..., 1] * extents[..., 2])
     raw = areas / np.maximum(areas.sum(), 1e-8) * total
     counts = np.floor(raw).astype(int)
-    counts[np.argsort(raw - counts)[-(total - counts.sum()):]] += 1
+    remainder = total - counts.sum()
+    if remainder:
+        counts[np.argsort(raw - counts)[-remainder:]] += 1
     return counts
 
 

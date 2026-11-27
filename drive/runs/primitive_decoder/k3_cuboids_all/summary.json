@@ -1,0 +1,27 @@
+{
+  "method": "k_pca_aligned_oriented_bounding_cuboids",
+  "k": 3,
+  "participant": "sub01",
+  "objects": 720,
+  "points_per_object": 8192,
+  "surface_samples_per_object": 2048,
+  "seed": 20261017,
+  "manifest": "/dev/fd/11",
+  "clustering": "deterministic farthest-point initialization followed by Lloyd k-means",
+  "max_iterations": 100,
+  "tolerance": 1e-08,
+  "chamfer_definition": "symmetric mean squared nearest-neighbor distance",
+  "fscore_threshold": 0.02,
+  "mean_chamfer_squared": 0.012349283930555555,
+  "median_chamfer_squared": 0.011084636,
+  "mean_chamfer_normalized": 0.007008088259722223,
+  "mean_fscore": 0.19569617868194444,
+  "total_fit_seconds": 8.707219669,
+  "total_evaluation_seconds": 6.091254869,
+  "source": {
+    "data_dir": "/Users/diana/my-projects-2026/3Deeg/drive/data/neuro-3d",
+    "packed_objects": "/Users/diana/my-projects-2026/3Deeg/drive/data/neuro-3d/packed/objects.json",
+    "packed_objects_sha256": "f9f2e863394e20f6edbe726916e5355f3e80a65ccd5143e8ef9cd4e699cfd8e0",
+    "packed_point_clouds": "/Users/diana/my-projects-2026/3Deeg/drive/data/neuro-3d/packed/geometry_point_cloud_simple.npy"
+  }
+}

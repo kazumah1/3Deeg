@@ -1,0 +1,22 @@
+{
+ "cmd": "train",
+ "run": "enc_sub01",
+ "data_root": null,
+ "participants": [
+  "sub01"
+ ],
+ "geometry": "point_cloud_simple",
+ "split": "ours",
+ "tiny": false,
+ "seed": 0,
+ "epochs": 200,
+ "batch_size": 128,
+ "lr": 0.001,
+ "eval_every": 1,
+ "restart": false,
+ "splits": {
+  "train": 504,
+  "val": 72,
+  "test": 144
+ }
+}

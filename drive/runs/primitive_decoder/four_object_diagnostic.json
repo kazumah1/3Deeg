@@ -1,0 +1,288 @@
+{
+  "labels": [
+    "01_airplane_00",
+    "01_airplane_01",
+    "01_airplane_02",
+    "01_airplane_03"
+  ],
+  "initial_loss": 5.687891960144043,
+  "final_loss": 0.010939083993434906,
+  "best_validation_loss": 0.010625091381371021,
+  "metrics": [
+    {
+      "chamfer_squared": 0.007688530210213599,
+      "chamfer_normalized": 0.00584845555352792,
+      "fscore@0.02": 0.13352915466886056
+    },
+    {
+      "chamfer_squared": 0.010219208228263775,
+      "chamfer_normalized": 0.005247842331445679,
+      "fscore@0.02": 0.1119164632092945
+    },
+    {
+      "chamfer_squared": 0.011195683371090491,
+      "chamfer_normalized": 0.005627290244165295,
+      "fscore@0.02": 0.16688777238342556
+    },
+    {
+      "chamfer_squared": 0.00531822022743042,
+      "chamfer_normalized": 0.003073760085753557,
+      "fscore@0.02": 0.22068374673629243
+    }
+  ],
+  "history": [
+    {
+      "step": 1,
+      "train_loss": 5.687891960144043,
+      "validation_loss": 2.9310431480407715,
+      "parameter_loss": 4.2855634689331055,
+      "center_loss": 0.04195893928408623,
+      "extent_loss": 4.1411285400390625,
+      "rotation_loss": 1.0247611999511719,
+      "chamfer_loss": 1.402328372001648,
+      "parameter_weight": 1.0,
+      "rendered_weight": 1.0
+    },
+    {
+      "step": 30,
+      "train_loss": 0.02973036840558052,
+      "validation_loss": 0.025331998243927956,
+      "parameter_loss": 0.018960103392601013,
+      "center_loss": 0.0028437674045562744,
+      "extent_loss": 0.013367579318583012,
+      "rotation_loss": 0.02748757228255272,
+      "chamfer_loss": 0.010770265944302082,
+      "parameter_weight": 1.0,
+      "rendered_weight": 1.0
+    },
+    {
+      "step": 60,
+      "train_loss": 0.012214907445013523,
+      "validation_loss": 0.012251704931259155,
+      "parameter_loss": 0.0028927221428602934,
+      "center_loss": 0.0009699445799924433,
+      "extent_loss": 0.0014111003838479519,
+      "rotation_loss": 0.005116771440953016,
+      "chamfer_loss": 0.009322185069322586,
+      "parameter_weight": 1.0,
+      "rendered_weight": 1.0
+    },
+    {
+      "step": 90,
+      "train_loss": 0.01074966974556446,
+      "validation_loss": 0.01071858499199152,
+      "parameter_loss": 0.0013303491286933422,
+      "center_loss": 0.000966480525676161,
+      "extent_loss": 0.00027242317446507514,
+      "rotation_loss": 0.0009144544019363821,
+      "chamfer_loss": 0.009419320151209831,
+      "parameter_weight": 1.0,
+      "rendered_weight": 1.0
+    },
+    {
+      "step": 120,
+      "train_loss": 0.010654941201210022,
+      "validation_loss": 0.010625091381371021,
+      "parameter_loss": 0.0011399934301152825,
+      "center_loss": 0.0009039208525791764,
+      "extent_loss": 0.0001997883664444089,
+      "rotation_loss": 0.0003628426056820899,
+      "chamfer_loss": 0.009514947421848774,
+      "parameter_weight": 1.0,
+      "rendered_weight": 1.0
+    },
+    {
+      "step": 150,
+      "train_loss": 0.010687611065804958,
+      "validation_loss": 0.01065097190439701,
+      "parameter_loss": 0.0012943136971443892,
+      "center_loss": 0.0010400420287624002,
+      "extent_loss": 0.00021942426974419504,
+      "rotation_loss": 0.00034847354982048273,
+      "chamfer_loss": 0.009393297135829926,
+      "parameter_weight": 1.0,
+      "rendered_weight": 1.0
+    },
+    {
+      "step": 180,
+      "train_loss": 0.011285808868706226,
+      "validation_loss": 0.011190762743353844,
+      "parameter_loss": 0.0013716252287849784,
+      "center_loss": 0.0011087798047810793,
+      "extent_loss": 0.00022967728727962822,
+      "rotation_loss": 0.0003316806978546083,
+      "chamfer_loss": 0.009914183989167213,
+      "parameter_weight": 1.0,
+      "rendered_weight": 1.0
+    },
+    {
+      "step": 210,
+      "train_loss": 0.011074465699493885,
+      "validation_loss": 0.011031603440642357,
+      "parameter_loss": 0.0013834566343575716,
+      "center_loss": 0.0010787654900923371,
+      "extent_loss": 0.0002665788633748889,
+      "rotation_loss": 0.0003811233036685735,
+      "chamfer_loss": 0.009691009297966957,
+      "parameter_weight": 1.0,
+      "rendered_weight": 1.0
+    },
+    {
+      "step": 240,
+      "train_loss": 0.010827326215803623,
+      "validation_loss": 0.010817836970090866,
+      "parameter_loss": 0.001242914004251361,
+      "center_loss": 0.0009504661429673433,
+      "extent_loss": 0.0002624628250487149,
+      "rotation_loss": 0.00029985036235302687,
+      "chamfer_loss": 0.009584411978721619,
+      "parameter_weight": 1.0,
+      "rendered_weight": 1.0
+    },
+    {
+      "step": 270,
+      "train_loss": 0.01081130001693964,
+      "validation_loss": 0.010801760479807854,
+      "parameter_loss": 0.0013132363092154264,
+      "center_loss": 0.0010405194479972124,
+      "extent_loss": 0.00024629075778648257,
+      "rotation_loss": 0.00026425992837175727,
+      "chamfer_loss": 0.00949806347489357,
+      "parameter_weight": 1.0,
+      "rendered_weight": 1.0
+    },
+    {
+      "step": 300,
+      "train_loss": 0.012883016839623451,
+      "validation_loss": 0.011137259192764759,
+      "parameter_loss": 0.0019241878762841225,
+      "center_loss": 0.001634311629459262,
+      "extent_loss": 0.0002523164148442447,
+      "rotation_loss": 0.0003755978250410408,
+      "chamfer_loss": 0.010958828963339329,
+      "parameter_weight": 1.0,
+      "rendered_weight": 1.0
+    },
+    {
+      "step": 330,
+      "train_loss": 0.01318337582051754,
+      "validation_loss": 0.012441583909094334,
+      "parameter_loss": 0.002008867682889104,
+      "center_loss": 0.0015710018342360854,
+      "extent_loss": 0.00039786254637874663,
+      "rotation_loss": 0.00040003302274271846,
+      "chamfer_loss": 0.01117450837045908,
+      "parameter_weight": 1.0,
+      "rendered_weight": 1.0
+    },
+    {
+      "step": 360,
+      "train_loss": 0.015079772099852562,
+      "validation_loss": 0.012667885050177574,
+      "parameter_loss": 0.0021212869323790073,
+      "center_loss": 0.0016371008241549134,
+      "extent_loss": 0.00044777101720683277,
+      "rotation_loss": 0.00036415152135305107,
+      "chamfer_loss": 0.012958485633134842,
+      "parameter_weight": 1.0,
+      "rendered_weight": 1.0
+    },
+    {
+      "step": 390,
+      "train_loss": 0.011894969269633293,
+      "validation_loss": 0.011787015944719315,
+      "parameter_loss": 0.0015861076535657048,
+      "center_loss": 0.0012625656090676785,
+      "extent_loss": 0.0002906976733356714,
+      "rotation_loss": 0.0003284442354924977,
+      "chamfer_loss": 0.01030886173248291,
+      "parameter_weight": 1.0,
+      "rendered_weight": 1.0
+    },
+    {
+      "step": 420,
+      "train_loss": 0.010869494639337063,
+      "validation_loss": 0.010820996016263962,
+      "parameter_loss": 0.0014339793706312776,
+      "center_loss": 0.0011560324346646667,
+      "extent_loss": 0.00023612937366124243,
+      "rotation_loss": 0.0004181755648460239,
+      "chamfer_loss": 0.00943551491945982,
+      "parameter_weight": 1.0,
+      "rendered_weight": 1.0
+    },
+    {
+      "step": 450,
+      "train_loss": 0.010990598239004612,
+      "validation_loss": 0.01076405867934227,
+      "parameter_loss": 0.0014697089791297913,
+      "center_loss": 0.0011574988020583987,
+      "extent_loss": 0.00028053048299625516,
+      "rotation_loss": 0.0003167959221173078,
+      "chamfer_loss": 0.00952088925987482,
+      "parameter_weight": 1.0,
+      "rendered_weight": 1.0
+    },
+    {
+      "step": 480,
+      "train_loss": 0.011076174676418304,
+      "validation_loss": 0.011100508272647858,
+      "parameter_loss": 0.0014325439697131515,
+      "center_loss": 0.0011875054333359003,
+      "extent_loss": 0.0002135096292477101,
+      "rotation_loss": 0.00031528895488008857,
+      "chamfer_loss": 0.009643631055951118,
+      "parameter_weight": 1.0,
+      "rendered_weight": 1.0
+    },
+    {
+      "step": 510,
+      "train_loss": 0.011040564626455307,
+      "validation_loss": 0.011108268983662128,
+      "parameter_loss": 0.001367572695016861,
+      "center_loss": 0.001079521607607603,
+      "extent_loss": 0.0002541156718507409,
+      "rotation_loss": 0.00033935433020815253,
+      "chamfer_loss": 0.009672991931438446,
+      "parameter_weight": 1.0,
+      "rendered_weight": 1.0
+    },
+    {
+      "step": 540,
+      "train_loss": 0.011096392758190632,
+      "validation_loss": 0.011014104820787907,
+      "parameter_loss": 0.0013380913296714425,
+      "center_loss": 0.001159262377768755,
+      "extent_loss": 0.00014730033581145108,
+      "rotation_loss": 0.00031528592808172107,
+      "chamfer_loss": 0.009758301079273224,
+      "parameter_weight": 1.0,
+      "rendered_weight": 1.0
+    },
+    {
+      "step": 570,
+      "train_loss": 0.011213320307433605,
+      "validation_loss": 0.011423573829233646,
+      "parameter_loss": 0.00148522958625108,
+      "center_loss": 0.0012540655443444848,
+      "extent_loss": 0.00019173258624505252,
+      "rotation_loss": 0.00039431508048437536,
+      "chamfer_loss": 0.009728090837597847,
+      "parameter_weight": 1.0,
+      "rendered_weight": 1.0
+    },
+    {
+      "step": 600,
+      "train_loss": 0.010939083993434906,
+      "validation_loss": 0.010984665714204311,
+      "parameter_loss": 0.001273822272196412,
+      "center_loss": 0.0009301491663791239,
+      "extent_loss": 0.0003182348154950887,
+      "rotation_loss": 0.000254382670391351,
+      "chamfer_loss": 0.009665261954069138,
+      "parameter_weight": 1.0,
+      "rendered_weight": 1.0
+    }
+  ],
+  "finite_tokens": true
+}
