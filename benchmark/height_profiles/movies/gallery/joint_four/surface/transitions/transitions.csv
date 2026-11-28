@@ -1,0 +1,9 @@
+sample,outcome,objects,better,worse,gain_pp
+primary,changed but still wrong,47,21,26,-0.44686779935364296
+primary,correct to wrong,31,8,23,-2.696979488035848
+primary,unchanged choice,109,0,0,0.0
+primary,wrong to correct,57,36,21,2.085976265637572
+second,changed but still wrong,47,21,26,-0.42586721646796627
+second,correct to wrong,31,8,23,-2.7174245272278736
+second,unchanged choice,109,0,0,0.0
+second,wrong to correct,57,36,21,2.0866060449204067

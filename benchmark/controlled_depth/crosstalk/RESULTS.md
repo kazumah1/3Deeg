@@ -1,0 +1,9 @@
+# A faint copy of the other eye can reveal the depth label in one image
+
+In a simulated 8-bit image, adding 0.5% of the opposite-eye intensities let a calibrated template matcher recover the sign of disparity from either channel alone on all 128 noiseless trials per eye. With additive noise SD 8/255, tie-adjusted accuracy at the same mixing fraction was 97.7% left and 98.4% right. At 1% and 5% mixing the matcher reached 100% throughout the tested noise grid. It tied at zero and 0.1% in every noise condition. At those fractions its two quantized templates coincide, so these ties are a limitation of this test.
+
+The primary dot pattern reveals the dominant eye's image. The classifier predicts where a faint copy of that pattern would land under each disparity sign, then compares the predicted and observed pixel intensities. It receives only one simulated optical channel, along with the known stimulus geometry and leakage fraction. Thousands of pixels contribute to each decision. This result demonstrates cue availability for a calibrated algorithm under the simulated optical model. It estimates neither headset leakage nor human sensitivity.
+
+For the study-team review, show matched and mismatched black/white patterns and measure light through each optical path on the intended display. If possible, acquire single-eye images of novel stereo stimuli and test sign recovery using calibration parameters set independently. A behavioral monocular control should keep both display channels active with the normal stereo frames while occluding the other eye. Disabling the other display channel would remove the very ghost image the control needs to test. Compare binocular and monocular performance on held-out dot seeds before deciding about EEG collection.
+
+[Locked protocol](PROTOCOL.md) · [All simulation conditions](results.json)

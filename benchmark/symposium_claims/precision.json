@@ -1,0 +1,225 @@
+{
+  "draws": 1999999,
+  "seed": 261144,
+  "sampled_components": 22,
+  "components": {
+    "silhouette.new.average": {
+      "p": 0.0062395,
+      "low": 0.006046796636574034,
+      "high": 0.006437279604938292,
+      "mc_se": 5.5680210757664476e-05
+    },
+    "silhouette.new.outline_swap": {
+      "p": 1.1e-05,
+      "low": 4.971849347846548e-06,
+      "high": 2.2174733155050804e-05,
+      "mc_se": 2.345195567531869e-06
+    },
+    "silhouette.original.average": {
+      "p": 0.0003805,
+      "low": 0.0003346533245535343,
+      "high": 0.0004314890850351757,
+      "mc_se": 1.3790493282107513e-05
+    },
+    "silhouette.original.outline_swap": {
+      "p": 4e-06,
+      "low": 1.0092728555017545e-06,
+      "high": 1.2137388701250294e-05,
+      "mc_se": 1.414211087495958e-06
+    },
+    "diffusion_swap.historical.swapped": {
+      "p": 1.1e-05,
+      "low": 4.971849347846548e-06,
+      "high": 2.2174733155050804e-05,
+      "mc_se": 2.345195567531869e-06
+    },
+    "diffusion_swap.historical.aligned_swapped": {
+      "p": 0.000942,
+      "low": 0.0008684688664274424,
+      "high": 0.00102066720191278,
+      "mc_se": 2.169231553519072e-05
+    },
+    "diffusion_average.historical.average": {
+      "p": 0.009433,
+      "low": 0.009195851578923197,
+      "high": 0.009675188597091272,
+      "mc_se": 6.835211475518365e-05
+    },
+    "diffusion_average.historical.swap": {
+      "p": 2.55e-05,
+      "low": 1.5301823338984123e-05,
+      "high": 4.084459540949992e-05,
+      "mc_se": 3.570669580042464e-06
+    },
+    "boxes.new.average": {
+      "p": 0.028813,
+      "low": 0.028400672725168705,
+      "high": 0.02923014858460233,
+      "mc_se": 0.0001182853013320178
+    },
+    "boxes.new.swap": {
+      "p": 0.8002065,
+      "low": 0.799213235446424,
+      "high": 0.8011958742019666,
+      "mc_se": 0.00028273321108053317
+    },
+    "boxes.original.average": {
+      "p": 0.175093,
+      "low": 0.17415235123125786,
+      "high": 0.17603681807881813,
+      "mc_se": 0.0002687336167738945
+    },
+    "boxes.original.swap": {
+      "p": 0.0010275,
+      "low": 0.0009505968726316323,
+      "high": 0.001109538230122222,
+      "mc_se": 2.2654411898925765e-05
+    },
+    "geometry.new.prior": {
+      "p": 5e-07,
+      "low": 4.2351387039798277e-22,
+      "high": 6.146701083679398e-06,
+      "mc_se": 5e-07
+    },
+    "geometry.new.reverse": {
+      "p": 5e-07,
+      "low": 4.2351387039798277e-22,
+      "high": 6.146701083679398e-06,
+      "mc_se": 5e-07
+    },
+    "geometry.original.prior": {
+      "p": 5e-07,
+      "low": 4.2351387039798277e-22,
+      "high": 6.146701083679398e-06,
+      "mc_se": 5e-07
+    },
+    "geometry.original.reverse": {
+      "p": 5e-07,
+      "low": 4.2351387039798277e-22,
+      "high": 6.146701083679398e-06,
+      "mc_se": 5e-07
+    },
+    "eeg_proportions.new.prior": {
+      "p": 0.064852,
+      "low": 0.0642436509909655,
+      "high": 0.06546476331568132,
+      "mc_se": 0.00017413536174356464
+    },
+    "eeg_proportions.new.reverse": {
+      "p": 0.3640815,
+      "low": 0.3628890706066005,
+      "high": 0.36527496437927287,
+      "mc_se": 0.0003402398250652682
+    },
+    "eeg_proportions.new.timing": {
+      "p": 0.280658,
+      "low": 0.2795450079873201,
+      "high": 0.28177296913416,
+      "mc_se": 0.00031771778985492297
+    },
+    "eeg_proportions.original.prior": {
+      "p": 0.027229,
+      "low": 0.02682791388163003,
+      "high": 0.027634925316898987,
+      "mc_se": 0.00011508169881175157
+    },
+    "eeg_proportions.original.reverse": {
+      "p": 0.364823,
+      "low": 0.36363004865922527,
+      "high": 0.36601697795258614,
+      "mc_se": 0.0003403874957564153
+    },
+    "eeg_proportions.original.timing": {
+      "p": 0.1897935,
+      "low": 0.18882279170776217,
+      "high": 0.1907672115835722,
+      "mc_se": 0.00027728325250883087
+    },
+    "fmri_known.known.prior": {
+      "p": 0.01953125,
+      "low": 0.01953125,
+      "high": 0.01953125,
+      "mc_se": 0.0
+    },
+    "fmri_known.known.swap": {
+      "p": 0.00390625,
+      "low": 0.00390625,
+      "high": 0.00390625,
+      "mc_se": 0.0
+    },
+    "fmri_known.known.scrambled": {
+      "p": 0.00390625,
+      "low": 0.00390625,
+      "high": 0.00390625,
+      "mc_se": 0.0
+    },
+    "fmri_new.new_categories.prior": {
+      "p": 0.873046875,
+      "low": 0.873046875,
+      "high": 0.873046875,
+      "mc_se": 0.0
+    },
+    "fmri_new.new_categories.swap": {
+      "p": 0.53515625,
+      "low": 0.53515625,
+      "high": 0.53515625,
+      "mc_se": 0.0
+    },
+    "fmri_new.new_categories.scrambled": {
+      "p": 0.806640625,
+      "low": 0.806640625,
+      "high": 0.806640625,
+      "mc_se": 0.0
+    }
+  },
+  "claims": {
+    "silhouette": {
+      "raw_p": 0.0062395,
+      "adjusted_p": 0.037437,
+      "mc_low": 0.036280779819444206,
+      "mc_high": 0.03862367762962975
+    },
+    "diffusion_swap": {
+      "raw_p": 0.000942,
+      "adjusted_p": 0.006594,
+      "mc_low": 0.006079282064992097,
+      "mc_high": 0.0071446704133894595
+    },
+    "diffusion_average": {
+      "raw_p": 0.009433,
+      "adjusted_p": 0.047165,
+      "mc_low": 0.04597925789461599,
+      "mc_high": 0.04837594298545636
+    },
+    "boxes": {
+      "raw_p": 1.0,
+      "adjusted_p": 1.0,
+      "mc_low": 1.0,
+      "mc_high": 1.0
+    },
+    "geometry": {
+      "raw_p": 5e-07,
+      "adjusted_p": 4e-06,
+      "mc_low": 3.388110963183862e-21,
+      "mc_high": 4.9173608669435185e-05
+    },
+    "eeg_proportions": {
+      "raw_p": 1.0,
+      "adjusted_p": 1.0,
+      "mc_low": 1.0,
+      "mc_high": 1.0
+    },
+    "fmri_known": {
+      "raw_p": 0.01953125,
+      "adjusted_p": 0.078125,
+      "mc_low": 0.078125,
+      "mc_high": 0.078125
+    },
+    "fmri_new": {
+      "raw_p": 1.0,
+      "adjusted_p": 1.0,
+      "mc_low": 1.0,
+      "mc_high": 1.0
+    }
+  }
+}

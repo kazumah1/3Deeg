@@ -1,0 +1,40 @@
+{
+  "objects": 305,
+  "categories": 61,
+  "skipped": [],
+  "chosen": {
+    "box+box": 98,
+    "box+ellipsoid": 47,
+    "ellipsoid+box": 81,
+    "ellipsoid+ellipsoid": 79
+  },
+  "estimates": {
+    "total": {
+      "homogeneous": 0.01951639197603774,
+      "expanded": 0.01933619846505251,
+      "reduction_pct": 0.9232931538087241,
+      "interval_99": [
+        0.4069857553725492,
+        1.5068865385108992
+      ]
+    },
+    "prediction_to_target": {
+      "homogeneous": 0.01251964949541669,
+      "expanded": 0.0124699323839323,
+      "reduction_pct": 0.3971126468244157,
+      "interval_99": [
+        -1.0699382254765524,
+        1.9230493041858028
+      ]
+    },
+    "target_to_prediction": {
+      "homogeneous": 0.006996742480621058,
+      "expanded": 0.006866266081120211,
+      "reduction_pct": 1.86481637508068,
+      "interval_99": [
+        -0.2492439519399644,
+        3.920232214110511
+      ]
+    }
+  }
+}

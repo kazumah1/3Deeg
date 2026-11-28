@@ -1,0 +1,6590 @@
+[
+  {
+    "category": "01_airplane",
+    "panel": "original",
+    "sample": "all",
+    "first": "01_airplane_08",
+    "second": "01_airplane_09",
+    "target_difference": 0.10267104123752979,
+    "predictions": {
+      "movie": 0.030567288836131343,
+      "eeg": 0.53137814958249,
+      "timing": 0.02127043034813633
+    },
+    "scores": {
+      "movie": 1.0,
+      "eeg": 1.0,
+      "timing": 1.0
+    }
+  },
+  {
+    "category": "01_airplane",
+    "panel": "original",
+    "sample": "A",
+    "first": "01_airplane_08",
+    "second": "01_airplane_09",
+    "target_difference": 0.11428043090402093,
+    "predictions": {
+      "movie": 0.030567288836131343,
+      "eeg": 0.53137814958249,
+      "timing": 0.02127043034813633
+    },
+    "scores": {
+      "movie": 1.0,
+      "eeg": 1.0,
+      "timing": 1.0
+    }
+  },
+  {
+    "category": "01_airplane",
+    "panel": "original",
+    "sample": "B",
+    "first": "01_airplane_08",
+    "second": "01_airplane_09",
+    "target_difference": 0.09126137244511356,
+    "predictions": {
+      "movie": 0.030567288836131343,
+      "eeg": 0.53137814958249,
+      "timing": 0.02127043034813633
+    },
+    "scores": {
+      "movie": 1.0,
+      "eeg": 1.0,
+      "timing": 1.0
+    }
+  },
+  {
+    "category": "01_airplane",
+    "panel": "new",
+    "sample": "all",
+    "first": "01_airplane_00",
+    "second": "01_airplane_06",
+    "target_difference": 0.07963361978562133,
+    "predictions": {
+      "movie": 0.0148661191486251,
+      "eeg": -0.3426046403421237,
+      "timing": 0.05830769684971402
+    },
+    "scores": {
+      "movie": 1.0,
+      "eeg": 0.0,
+      "timing": 1.0
+    }
+  },
+  {
+    "category": "01_airplane",
+    "panel": "new",
+    "sample": "A",
+    "first": "01_airplane_00",
+    "second": "01_airplane_06",
+    "target_difference": 0.06536295998522063,
+    "predictions": {
+      "movie": 0.0148661191486251,
+      "eeg": -0.3426046403421237,
+      "timing": 0.05830769684971402
+    },
+    "scores": {
+      "movie": 1.0,
+      "eeg": 0.0,
+      "timing": 1.0
+    }
+  },
+  {
+    "category": "01_airplane",
+    "panel": "new",
+    "sample": "B",
+    "first": "01_airplane_00",
+    "second": "01_airplane_06",
+    "target_difference": 0.0940853447947183,
+    "predictions": {
+      "movie": 0.0148661191486251,
+      "eeg": -0.3426046403421237,
+      "timing": 0.05830769684971402
+    },
+    "scores": {
+      "movie": 1.0,
+      "eeg": 0.0,
+      "timing": 1.0
+    }
+  },
+  {
+    "category": "02_apple",
+    "panel": "original",
+    "sample": "all",
+    "first": "02_apple_08",
+    "second": "02_apple_09",
+    "target_difference": -0.0033806936849493513,
+    "predictions": {
+      "movie": -0.13707926273824808,
+      "eeg": -0.44311542774397944,
+      "timing": -0.001429983760190526
+    },
+    "scores": {
+      "movie": 1.0,
+      "eeg": 1.0,
+      "timing": 1.0
+    }
+  },
+  {
+    "category": "02_apple",
+    "panel": "original",
+    "sample": "A",
+    "first": "02_apple_08",
+    "second": "02_apple_09",
+    "target_difference": 0.005454981882550142,
+    "predictions": {
+      "movie": -0.13707926273824808,
+      "eeg": -0.44311542774397944,
+      "timing": -0.001429983760190526
+    },
+    "scores": {
+      "movie": 0.0,
+      "eeg": 0.0,
+      "timing": 0.0
+    }
+  },
+  {
+    "category": "02_apple",
+    "panel": "original",
+    "sample": "B",
+    "first": "02_apple_08",
+    "second": "02_apple_09",
+    "target_difference": -0.013413673504003049,
+    "predictions": {
+      "movie": -0.13707926273824808,
+      "eeg": -0.44311542774397944,
+      "timing": -0.001429983760190526
+    },
+    "scores": {
+      "movie": 1.0,
+      "eeg": 1.0,
+      "timing": 1.0
+    }
+  },
+  {
+    "category": "02_apple",
+    "panel": "new",
+    "sample": "all",
+    "first": "02_apple_01",
+    "second": "02_apple_03",
+    "target_difference": -0.13579506248313125,
+    "predictions": {
+      "movie": 0.13730649270425893,
+      "eeg": 0.05029077424256681,
+      "timing": 0.01794020451337581
+    },
+    "scores": {
+      "movie": 0.0,
+      "eeg": 0.0,
+      "timing": 0.0
+    }
+  },
+  {
+    "category": "02_apple",
+    "panel": "new",
+    "sample": "A",
+    "first": "02_apple_01",
+    "second": "02_apple_03",
+    "target_difference": -0.12989771168150577,
+    "predictions": {
+      "movie": 0.13730649270425893,
+      "eeg": 0.05029077424256681,
+      "timing": 0.01794020451337581
+    },
+    "scores": {
+      "movie": 0.0,
+      "eeg": 0.0,
+      "timing": 0.0
+    }
+  },
+  {
+    "category": "02_apple",
+    "panel": "new",
+    "sample": "B",
+    "first": "02_apple_01",
+    "second": "02_apple_03",
+    "target_difference": -0.14103161221124835,
+    "predictions": {
+      "movie": 0.13730649270425893,
+      "eeg": 0.05029077424256681,
+      "timing": 0.01794020451337581
+    },
+    "scores": {
+      "movie": 0.0,
+      "eeg": 0.0,
+      "timing": 0.0
+    }
+  },
+  {
+    "category": "03_army_tank",
+    "panel": "original",
+    "sample": "all",
+    "first": "03_army_tank_08",
+    "second": "03_army_tank_09",
+    "target_difference": 0.22710142029435354,
+    "predictions": {
+      "movie": 0.07701359470330055,
+      "eeg": -0.524106488252364,
+      "timing": 0.04126145471034598
+    },
+    "scores": {
+      "movie": 1.0,
+      "eeg": 0.0,
+      "timing": 1.0
+    }
+  },
+  {
+    "category": "03_army_tank",
+    "panel": "original",
+    "sample": "A",
+    "first": "03_army_tank_08",
+    "second": "03_army_tank_09",
+    "target_difference": 0.1982679083570974,
+    "predictions": {
+      "movie": 0.07701359470330055,
+      "eeg": -0.524106488252364,
+      "timing": 0.04126145471034598
+    },
+    "scores": {
+      "movie": 1.0,
+      "eeg": 0.0,
+      "timing": 1.0
+    }
+  },
+  {
+    "category": "03_army_tank",
+    "panel": "original",
+    "sample": "B",
+    "first": "03_army_tank_08",
+    "second": "03_army_tank_09",
+    "target_difference": 0.2565586985521203,
+    "predictions": {
+      "movie": 0.07701359470330055,
+      "eeg": -0.524106488252364,
+      "timing": 0.04126145471034598
+    },
+    "scores": {
+      "movie": 1.0,
+      "eeg": 0.0,
+      "timing": 1.0
+    }
+  },
+  {
+    "category": "03_army_tank",
+    "panel": "new",
+    "sample": "all",
+    "first": "03_army_tank_01",
+    "second": "03_army_tank_05",
+    "target_difference": 0.17164061419583088,
+    "predictions": {
+      "movie": -0.11629314440489351,
+      "eeg": -0.1689775541559117,
+      "timing": 0.01590688287137214
+    },
+    "scores": {
+      "movie": 0.0,
+      "eeg": 0.0,
+      "timing": 1.0
+    }
+  },
+  {
+    "category": "03_army_tank",
+    "panel": "new",
+    "sample": "A",
+    "first": "03_army_tank_01",
+    "second": "03_army_tank_05",
+    "target_difference": 0.17062299449707852,
+    "predictions": {
+      "movie": -0.11629314440489351,
+      "eeg": -0.1689775541559117,
+      "timing": 0.01590688287137214
+    },
+    "scores": {
+      "movie": 0.0,
+      "eeg": 0.0,
+      "timing": 1.0
+    }
+  },
+  {
+    "category": "03_army_tank",
+    "panel": "new",
+    "sample": "B",
+    "first": "03_army_tank_01",
+    "second": "03_army_tank_05",
+    "target_difference": 0.17329036164069356,
+    "predictions": {
+      "movie": -0.11629314440489351,
+      "eeg": -0.1689775541559117,
+      "timing": 0.01590688287137214
+    },
+    "scores": {
+      "movie": 0.0,
+      "eeg": 0.0,
+      "timing": 1.0
+    }
+  },
+  {
+    "category": "05_basket",
+    "panel": "original",
+    "sample": "all",
+    "first": "05_basket_08",
+    "second": "05_basket_09",
+    "target_difference": 0.22448413543804652,
+    "predictions": {
+      "movie": 0.10180938220015097,
+      "eeg": 0.0021329420013045733,
+      "timing": -0.004501876368883742
+    },
+    "scores": {
+      "movie": 1.0,
+      "eeg": 1.0,
+      "timing": 0.0
+    }
+  },
+  {
+    "category": "05_basket",
+    "panel": "original",
+    "sample": "A",
+    "first": "05_basket_08",
+    "second": "05_basket_09",
+    "target_difference": 0.2355852664909753,
+    "predictions": {
+      "movie": 0.10180938220015097,
+      "eeg": 0.0021329420013045733,
+      "timing": -0.004501876368883742
+    },
+    "scores": {
+      "movie": 1.0,
+      "eeg": 1.0,
+      "timing": 0.0
+    }
+  },
+  {
+    "category": "05_basket",
+    "panel": "original",
+    "sample": "B",
+    "first": "05_basket_08",
+    "second": "05_basket_09",
+    "target_difference": 0.2135453670127248,
+    "predictions": {
+      "movie": 0.10180938220015097,
+      "eeg": 0.0021329420013045733,
+      "timing": -0.004501876368883742
+    },
+    "scores": {
+      "movie": 1.0,
+      "eeg": 1.0,
+      "timing": 0.0
+    }
+  },
+  {
+    "category": "05_basket",
+    "panel": "new",
+    "sample": "all",
+    "first": "05_basket_00",
+    "second": "05_basket_03",
+    "target_difference": 0.3609421874068964,
+    "predictions": {
+      "movie": 0.04439738726280119,
+      "eeg": -0.33586900511882023,
+      "timing": -0.0029645922476607134
+    },
+    "scores": {
+      "movie": 1.0,
+      "eeg": 0.0,
+      "timing": 0.0
+    }
+  },
+  {
+    "category": "05_basket",
+    "panel": "new",
+    "sample": "A",
+    "first": "05_basket_00",
+    "second": "05_basket_03",
+    "target_difference": 0.3695089662681906,
+    "predictions": {
+      "movie": 0.04439738726280119,
+      "eeg": -0.33586900511882023,
+      "timing": -0.0029645922476607134
+    },
+    "scores": {
+      "movie": 1.0,
+      "eeg": 0.0,
+      "timing": 0.0
+    }
+  },
+  {
+    "category": "05_basket",
+    "panel": "new",
+    "sample": "B",
+    "first": "05_basket_00",
+    "second": "05_basket_03",
+    "target_difference": 0.3519205663489039,
+    "predictions": {
+      "movie": 0.04439738726280119,
+      "eeg": -0.33586900511882023,
+      "timing": -0.0029645922476607134
+    },
+    "scores": {
+      "movie": 1.0,
+      "eeg": 0.0,
+      "timing": 0.0
+    }
+  },
+  {
+    "category": "06_bathtub",
+    "panel": "original",
+    "sample": "all",
+    "first": "06_bathtub_08",
+    "second": "06_bathtub_09",
+    "target_difference": -0.13026621259469529,
+    "predictions": {
+      "movie": -0.16123185744679158,
+      "eeg": 0.16658573364915275,
+      "timing": 0.020306346544177137
+    },
+    "scores": {
+      "movie": 1.0,
+      "eeg": 0.0,
+      "timing": 0.0
+    }
+  },
+  {
+    "category": "06_bathtub",
+    "panel": "original",
+    "sample": "A",
+    "first": "06_bathtub_08",
+    "second": "06_bathtub_09",
+    "target_difference": -0.1383906172935614,
+    "predictions": {
+      "movie": -0.16123185744679158,
+      "eeg": 0.16658573364915275,
+      "timing": 0.020306346544177137
+    },
+    "scores": {
+      "movie": 1.0,
+      "eeg": 0.0,
+      "timing": 0.0
+    }
+  },
+  {
+    "category": "06_bathtub",
+    "panel": "original",
+    "sample": "B",
+    "first": "06_bathtub_08",
+    "second": "06_bathtub_09",
+    "target_difference": -0.12233615730732816,
+    "predictions": {
+      "movie": -0.16123185744679158,
+      "eeg": 0.16658573364915275,
+      "timing": 0.020306346544177137
+    },
+    "scores": {
+      "movie": 1.0,
+      "eeg": 0.0,
+      "timing": 0.0
+    }
+  },
+  {
+    "category": "06_bathtub",
+    "panel": "new",
+    "sample": "all",
+    "first": "06_bathtub_00",
+    "second": "06_bathtub_02",
+    "target_difference": -0.026229436892460045,
+    "predictions": {
+      "movie": -0.14152798252378856,
+      "eeg": -0.1842573189821185,
+      "timing": -0.00266931280693671
+    },
+    "scores": {
+      "movie": 1.0,
+      "eeg": 1.0,
+      "timing": 1.0
+    }
+  },
+  {
+    "category": "06_bathtub",
+    "panel": "new",
+    "sample": "A",
+    "first": "06_bathtub_00",
+    "second": "06_bathtub_02",
+    "target_difference": -0.019140157777242983,
+    "predictions": {
+      "movie": -0.14152798252378856,
+      "eeg": -0.1842573189821185,
+      "timing": -0.00266931280693671
+    },
+    "scores": {
+      "movie": 1.0,
+      "eeg": 1.0,
+      "timing": 1.0
+    }
+  },
+  {
+    "category": "06_bathtub",
+    "panel": "new",
+    "sample": "B",
+    "first": "06_bathtub_00",
+    "second": "06_bathtub_02",
+    "target_difference": -0.03470515709701327,
+    "predictions": {
+      "movie": -0.14152798252378856,
+      "eeg": -0.1842573189821185,
+      "timing": -0.00266931280693671
+    },
+    "scores": {
+      "movie": 1.0,
+      "eeg": 1.0,
+      "timing": 1.0
+    }
+  },
+  {
+    "category": "07_bed",
+    "panel": "original",
+    "sample": "all",
+    "first": "07_bed_08",
+    "second": "07_bed_09",
+    "target_difference": -0.33773449333957584,
+    "predictions": {
+      "movie": -0.08647085665009818,
+      "eeg": -0.06543606734852289,
+      "timing": -0.0346538313367514
+    },
+    "scores": {
+      "movie": 1.0,
+      "eeg": 1.0,
+      "timing": 1.0
+    }
+  },
+  {
+    "category": "07_bed",
+    "panel": "original",
+    "sample": "A",
+    "first": "07_bed_08",
+    "second": "07_bed_09",
+    "target_difference": -0.3465410982245975,
+    "predictions": {
+      "movie": -0.08647085665009818,
+      "eeg": -0.06543606734852289,
+      "timing": -0.0346538313367514
+    },
+    "scores": {
+      "movie": 1.0,
+      "eeg": 1.0,
+      "timing": 1.0
+    }
+  },
+  {
+    "category": "07_bed",
+    "panel": "original",
+    "sample": "B",
+    "first": "07_bed_08",
+    "second": "07_bed_09",
+    "target_difference": -0.3288364640530925,
+    "predictions": {
+      "movie": -0.08647085665009818,
+      "eeg": -0.06543606734852289,
+      "timing": -0.0346538313367514
+    },
+    "scores": {
+      "movie": 1.0,
+      "eeg": 1.0,
+      "timing": 1.0
+    }
+  },
+  {
+    "category": "07_bed",
+    "panel": "new",
+    "sample": "all",
+    "first": "07_bed_01",
+    "second": "07_bed_02",
+    "target_difference": -0.5093784190219723,
+    "predictions": {
+      "movie": -0.0286613369067574,
+      "eeg": 0.05413075688665259,
+      "timing": 0.004896688190192644
+    },
+    "scores": {
+      "movie": 1.0,
+      "eeg": 0.0,
+      "timing": 0.0
+    }
+  },
+  {
+    "category": "07_bed",
+    "panel": "new",
+    "sample": "A",
+    "first": "07_bed_01",
+    "second": "07_bed_02",
+    "target_difference": -0.506421452799639,
+    "predictions": {
+      "movie": -0.0286613369067574,
+      "eeg": 0.05413075688665259,
+      "timing": 0.004896688190192644
+    },
+    "scores": {
+      "movie": 1.0,
+      "eeg": 0.0,
+      "timing": 0.0
+    }
+  },
+  {
+    "category": "07_bed",
+    "panel": "new",
+    "sample": "B",
+    "first": "07_bed_01",
+    "second": "07_bed_02",
+    "target_difference": -0.512842812131237,
+    "predictions": {
+      "movie": -0.0286613369067574,
+      "eeg": 0.05413075688665259,
+      "timing": 0.004896688190192644
+    },
+    "scores": {
+      "movie": 1.0,
+      "eeg": 0.0,
+      "timing": 0.0
+    }
+  },
+  {
+    "category": "08_bench",
+    "panel": "original",
+    "sample": "all",
+    "first": "08_bench_08",
+    "second": "08_bench_09",
+    "target_difference": -0.1492441353820224,
+    "predictions": {
+      "movie": 0.2638802568200046,
+      "eeg": 0.13792658076021297,
+      "timing": -0.002874313594216497
+    },
+    "scores": {
+      "movie": 0.0,
+      "eeg": 0.0,
+      "timing": 1.0
+    }
+  },
+  {
+    "category": "08_bench",
+    "panel": "original",
+    "sample": "A",
+    "first": "08_bench_08",
+    "second": "08_bench_09",
+    "target_difference": -0.16149704562733913,
+    "predictions": {
+      "movie": 0.2638802568200046,
+      "eeg": 0.13792658076021297,
+      "timing": -0.002874313594216497
+    },
+    "scores": {
+      "movie": 0.0,
+      "eeg": 0.0,
+      "timing": 1.0
+    }
+  },
+  {
+    "category": "08_bench",
+    "panel": "original",
+    "sample": "B",
+    "first": "08_bench_08",
+    "second": "08_bench_09",
+    "target_difference": -0.1363987914622039,
+    "predictions": {
+      "movie": 0.2638802568200046,
+      "eeg": 0.13792658076021297,
+      "timing": -0.002874313594216497
+    },
+    "scores": {
+      "movie": 0.0,
+      "eeg": 0.0,
+      "timing": 1.0
+    }
+  },
+  {
+    "category": "08_bench",
+    "panel": "new",
+    "sample": "all",
+    "first": "08_bench_01",
+    "second": "08_bench_04",
+    "target_difference": -0.30155065036839523,
+    "predictions": {
+      "movie": -0.2049344549758894,
+      "eeg": -0.05643962522127216,
+      "timing": 0.019865968067824084
+    },
+    "scores": {
+      "movie": 1.0,
+      "eeg": 1.0,
+      "timing": 0.0
+    }
+  },
+  {
+    "category": "08_bench",
+    "panel": "new",
+    "sample": "A",
+    "first": "08_bench_01",
+    "second": "08_bench_04",
+    "target_difference": -0.3079419181933224,
+    "predictions": {
+      "movie": -0.2049344549758894,
+      "eeg": -0.05643962522127216,
+      "timing": 0.019865968067824084
+    },
+    "scores": {
+      "movie": 1.0,
+      "eeg": 1.0,
+      "timing": 0.0
+    }
+  },
+  {
+    "category": "08_bench",
+    "panel": "new",
+    "sample": "B",
+    "first": "08_bench_01",
+    "second": "08_bench_04",
+    "target_difference": -0.2954863236173356,
+    "predictions": {
+      "movie": -0.2049344549758894,
+      "eeg": -0.05643962522127216,
+      "timing": 0.019865968067824084
+    },
+    "scores": {
+      "movie": 1.0,
+      "eeg": 1.0,
+      "timing": 0.0
+    }
+  },
+  {
+    "category": "09_birdhouse",
+    "panel": "original",
+    "sample": "all",
+    "first": "09_birdhouse_08",
+    "second": "09_birdhouse_09",
+    "target_difference": 0.20571560715980566,
+    "predictions": {
+      "movie": 0.21213468764384188,
+      "eeg": 0.29148437259682347,
+      "timing": -0.01634774295977462
+    },
+    "scores": {
+      "movie": 1.0,
+      "eeg": 1.0,
+      "timing": 0.0
+    }
+  },
+  {
+    "category": "09_birdhouse",
+    "panel": "original",
+    "sample": "A",
+    "first": "09_birdhouse_08",
+    "second": "09_birdhouse_09",
+    "target_difference": 0.21131353089079685,
+    "predictions": {
+      "movie": 0.21213468764384188,
+      "eeg": 0.29148437259682347,
+      "timing": -0.01634774295977462
+    },
+    "scores": {
+      "movie": 1.0,
+      "eeg": 1.0,
+      "timing": 0.0
+    }
+  },
+  {
+    "category": "09_birdhouse",
+    "panel": "original",
+    "sample": "B",
+    "first": "09_birdhouse_08",
+    "second": "09_birdhouse_09",
+    "target_difference": 0.20034804075562654,
+    "predictions": {
+      "movie": 0.21213468764384188,
+      "eeg": 0.29148437259682347,
+      "timing": -0.01634774295977462
+    },
+    "scores": {
+      "movie": 1.0,
+      "eeg": 1.0,
+      "timing": 0.0
+    }
+  },
+  {
+    "category": "09_birdhouse",
+    "panel": "new",
+    "sample": "all",
+    "first": "09_birdhouse_00",
+    "second": "09_birdhouse_06",
+    "target_difference": -0.32943403323886,
+    "predictions": {
+      "movie": -0.28264989432486726,
+      "eeg": -0.2091716635044748,
+      "timing": 0.003364156561698372
+    },
+    "scores": {
+      "movie": 1.0,
+      "eeg": 1.0,
+      "timing": 0.0
+    }
+  },
+  {
+    "category": "09_birdhouse",
+    "panel": "new",
+    "sample": "A",
+    "first": "09_birdhouse_00",
+    "second": "09_birdhouse_06",
+    "target_difference": -0.31151616826923506,
+    "predictions": {
+      "movie": -0.28264989432486726,
+      "eeg": -0.2091716635044748,
+      "timing": 0.003364156561698372
+    },
+    "scores": {
+      "movie": 1.0,
+      "eeg": 1.0,
+      "timing": 0.0
+    }
+  },
+  {
+    "category": "09_birdhouse",
+    "panel": "new",
+    "sample": "B",
+    "first": "09_birdhouse_00",
+    "second": "09_birdhouse_06",
+    "target_difference": -0.34794654986684126,
+    "predictions": {
+      "movie": -0.28264989432486726,
+      "eeg": -0.2091716635044748,
+      "timing": 0.003364156561698372
+    },
+    "scores": {
+      "movie": 1.0,
+      "eeg": 1.0,
+      "timing": 0.0
+    }
+  },
+  {
+    "category": "10_bottle",
+    "panel": "original",
+    "sample": "all",
+    "first": "10_bottle_08",
+    "second": "10_bottle_09",
+    "target_difference": 0.5239480764520255,
+    "predictions": {
+      "movie": 0.2838249903346953,
+      "eeg": 0.33186551845178636,
+      "timing": 0.004677546482974917
+    },
+    "scores": {
+      "movie": 1.0,
+      "eeg": 1.0,
+      "timing": 1.0
+    }
+  },
+  {
+    "category": "10_bottle",
+    "panel": "original",
+    "sample": "A",
+    "first": "10_bottle_08",
+    "second": "10_bottle_09",
+    "target_difference": 0.5040536047583195,
+    "predictions": {
+      "movie": 0.2838249903346953,
+      "eeg": 0.33186551845178636,
+      "timing": 0.004677546482974917
+    },
+    "scores": {
+      "movie": 1.0,
+      "eeg": 1.0,
+      "timing": 1.0
+    }
+  },
+  {
+    "category": "10_bottle",
+    "panel": "original",
+    "sample": "B",
+    "first": "10_bottle_08",
+    "second": "10_bottle_09",
+    "target_difference": 0.5422886306331081,
+    "predictions": {
+      "movie": 0.2838249903346953,
+      "eeg": 0.33186551845178636,
+      "timing": 0.004677546482974917
+    },
+    "scores": {
+      "movie": 1.0,
+      "eeg": 1.0,
+      "timing": 1.0
+    }
+  },
+  {
+    "category": "10_bottle",
+    "panel": "new",
+    "sample": "all",
+    "first": "10_bottle_00",
+    "second": "10_bottle_03",
+    "target_difference": -0.026208606914026378,
+    "predictions": {
+      "movie": -0.27436597715452987,
+      "eeg": -0.25453346593503784,
+      "timing": -0.011560913613173397
+    },
+    "scores": {
+      "movie": 1.0,
+      "eeg": 1.0,
+      "timing": 1.0
+    }
+  },
+  {
+    "category": "10_bottle",
+    "panel": "new",
+    "sample": "A",
+    "first": "10_bottle_00",
+    "second": "10_bottle_03",
+    "target_difference": -0.022901206018152154,
+    "predictions": {
+      "movie": -0.27436597715452987,
+      "eeg": -0.25453346593503784,
+      "timing": -0.011560913613173397
+    },
+    "scores": {
+      "movie": 1.0,
+      "eeg": 1.0,
+      "timing": 1.0
+    }
+  },
+  {
+    "category": "10_bottle",
+    "panel": "new",
+    "sample": "B",
+    "first": "10_bottle_00",
+    "second": "10_bottle_03",
+    "target_difference": -0.030515581276428394,
+    "predictions": {
+      "movie": -0.27436597715452987,
+      "eeg": -0.25453346593503784,
+      "timing": -0.011560913613173397
+    },
+    "scores": {
+      "movie": 1.0,
+      "eeg": 1.0,
+      "timing": 1.0
+    }
+  },
+  {
+    "category": "11_cabinet",
+    "panel": "original",
+    "sample": "all",
+    "first": "11_cabinet_08",
+    "second": "11_cabinet_09",
+    "target_difference": -0.3672015446166974,
+    "predictions": {
+      "movie": -0.03302946866080715,
+      "eeg": 0.11721227571882323,
+      "timing": 0.01251539258339908
+    },
+    "scores": {
+      "movie": 1.0,
+      "eeg": 0.0,
+      "timing": 0.0
+    }
+  },
+  {
+    "category": "11_cabinet",
+    "panel": "original",
+    "sample": "A",
+    "first": "11_cabinet_08",
+    "second": "11_cabinet_09",
+    "target_difference": -0.38115818945607777,
+    "predictions": {
+      "movie": -0.03302946866080715,
+      "eeg": 0.11721227571882323,
+      "timing": 0.01251539258339908
+    },
+    "scores": {
+      "movie": 1.0,
+      "eeg": 0.0,
+      "timing": 0.0
+    }
+  },
+  {
+    "category": "11_cabinet",
+    "panel": "original",
+    "sample": "B",
+    "first": "11_cabinet_08",
+    "second": "11_cabinet_09",
+    "target_difference": -0.3532111062902731,
+    "predictions": {
+      "movie": -0.03302946866080715,
+      "eeg": 0.11721227571882323,
+      "timing": 0.01251539258339908
+    },
+    "scores": {
+      "movie": 1.0,
+      "eeg": 0.0,
+      "timing": 0.0
+    }
+  },
+  {
+    "category": "11_cabinet",
+    "panel": "new",
+    "sample": "all",
+    "first": "11_cabinet_02",
+    "second": "11_cabinet_03",
+    "target_difference": -0.2721787212734695,
+    "predictions": {
+      "movie": -0.2580362545272068,
+      "eeg": 0.05067903704919971,
+      "timing": 0.021582892905982455
+    },
+    "scores": {
+      "movie": 1.0,
+      "eeg": 0.0,
+      "timing": 0.0
+    }
+  },
+  {
+    "category": "11_cabinet",
+    "panel": "new",
+    "sample": "A",
+    "first": "11_cabinet_02",
+    "second": "11_cabinet_03",
+    "target_difference": -0.26629590008290915,
+    "predictions": {
+      "movie": -0.2580362545272068,
+      "eeg": 0.05067903704919971,
+      "timing": 0.021582892905982455
+    },
+    "scores": {
+      "movie": 1.0,
+      "eeg": 0.0,
+      "timing": 0.0
+    }
+  },
+  {
+    "category": "11_cabinet",
+    "panel": "new",
+    "sample": "B",
+    "first": "11_cabinet_02",
+    "second": "11_cabinet_03",
+    "target_difference": -0.27850898490258286,
+    "predictions": {
+      "movie": -0.2580362545272068,
+      "eeg": 0.05067903704919971,
+      "timing": 0.021582892905982455
+    },
+    "scores": {
+      "movie": 1.0,
+      "eeg": 0.0,
+      "timing": 0.0
+    }
+  },
+  {
+    "category": "12_camera",
+    "panel": "original",
+    "sample": "all",
+    "first": "12_camera_08",
+    "second": "12_camera_09",
+    "target_difference": 0.11838907335699445,
+    "predictions": {
+      "movie": 0.3272487139707211,
+      "eeg": -0.12896754233637603,
+      "timing": -0.0048445129302638985
+    },
+    "scores": {
+      "movie": 1.0,
+      "eeg": 0.0,
+      "timing": 0.0
+    }
+  },
+  {
+    "category": "12_camera",
+    "panel": "original",
+    "sample": "A",
+    "first": "12_camera_08",
+    "second": "12_camera_09",
+    "target_difference": 0.10418053607670819,
+    "predictions": {
+      "movie": 0.3272487139707211,
+      "eeg": -0.12896754233637603,
+      "timing": -0.0048445129302638985
+    },
+    "scores": {
+      "movie": 1.0,
+      "eeg": 0.0,
+      "timing": 0.0
+    }
+  },
+  {
+    "category": "12_camera",
+    "panel": "original",
+    "sample": "B",
+    "first": "12_camera_08",
+    "second": "12_camera_09",
+    "target_difference": 0.13186080704937708,
+    "predictions": {
+      "movie": 0.3272487139707211,
+      "eeg": -0.12896754233637603,
+      "timing": -0.0048445129302638985
+    },
+    "scores": {
+      "movie": 1.0,
+      "eeg": 0.0,
+      "timing": 0.0
+    }
+  },
+  {
+    "category": "12_camera",
+    "panel": "new",
+    "sample": "all",
+    "first": "12_camera_05",
+    "second": "12_camera_06",
+    "target_difference": -0.45807456697416116,
+    "predictions": {
+      "movie": 0.035832543155731436,
+      "eeg": 0.8254384763327809,
+      "timing": 0.037942937728781496
+    },
+    "scores": {
+      "movie": 0.0,
+      "eeg": 0.0,
+      "timing": 0.0
+    }
+  },
+  {
+    "category": "12_camera",
+    "panel": "new",
+    "sample": "A",
+    "first": "12_camera_05",
+    "second": "12_camera_06",
+    "target_difference": -0.4643505939729774,
+    "predictions": {
+      "movie": 0.035832543155731436,
+      "eeg": 0.8254384763327809,
+      "timing": 0.037942937728781496
+    },
+    "scores": {
+      "movie": 0.0,
+      "eeg": 0.0,
+      "timing": 0.0
+    }
+  },
+  {
+    "category": "12_camera",
+    "panel": "new",
+    "sample": "B",
+    "first": "12_camera_05",
+    "second": "12_camera_06",
+    "target_difference": -0.4487866886119908,
+    "predictions": {
+      "movie": 0.035832543155731436,
+      "eeg": 0.8254384763327809,
+      "timing": 0.037942937728781496
+    },
+    "scores": {
+      "movie": 0.0,
+      "eeg": 0.0,
+      "timing": 0.0
+    }
+  },
+  {
+    "category": "13_can",
+    "panel": "original",
+    "sample": "all",
+    "first": "13_can_08",
+    "second": "13_can_09",
+    "target_difference": 0.42084598230564085,
+    "predictions": {
+      "movie": 0.24054443587430768,
+      "eeg": -0.1711457109356176,
+      "timing": -0.03282923038125644
+    },
+    "scores": {
+      "movie": 1.0,
+      "eeg": 0.0,
+      "timing": 0.0
+    }
+  },
+  {
+    "category": "13_can",
+    "panel": "original",
+    "sample": "A",
+    "first": "13_can_08",
+    "second": "13_can_09",
+    "target_difference": 0.42288212402345954,
+    "predictions": {
+      "movie": 0.24054443587430768,
+      "eeg": -0.1711457109356176,
+      "timing": -0.03282923038125644
+    },
+    "scores": {
+      "movie": 1.0,
+      "eeg": 0.0,
+      "timing": 0.0
+    }
+  },
+  {
+    "category": "13_can",
+    "panel": "original",
+    "sample": "B",
+    "first": "13_can_08",
+    "second": "13_can_09",
+    "target_difference": 0.41466003068679613,
+    "predictions": {
+      "movie": 0.24054443587430768,
+      "eeg": -0.1711457109356176,
+      "timing": -0.03282923038125644
+    },
+    "scores": {
+      "movie": 1.0,
+      "eeg": 0.0,
+      "timing": 0.0
+    }
+  },
+  {
+    "category": "13_can",
+    "panel": "new",
+    "sample": "all",
+    "first": "13_can_02",
+    "second": "13_can_04",
+    "target_difference": -0.009232157005684527,
+    "predictions": {
+      "movie": -0.014569394320427163,
+      "eeg": -0.05069383151750269,
+      "timing": 0.0035193073972146494
+    },
+    "scores": {
+      "movie": 1.0,
+      "eeg": 1.0,
+      "timing": 0.0
+    }
+  },
+  {
+    "category": "13_can",
+    "panel": "new",
+    "sample": "A",
+    "first": "13_can_02",
+    "second": "13_can_04",
+    "target_difference": -0.011124777064236424,
+    "predictions": {
+      "movie": -0.014569394320427163,
+      "eeg": -0.05069383151750269,
+      "timing": 0.0035193073972146494
+    },
+    "scores": {
+      "movie": 1.0,
+      "eeg": 1.0,
+      "timing": 0.0
+    }
+  },
+  {
+    "category": "13_can",
+    "panel": "new",
+    "sample": "B",
+    "first": "13_can_02",
+    "second": "13_can_04",
+    "target_difference": -0.00823470976663676,
+    "predictions": {
+      "movie": -0.014569394320427163,
+      "eeg": -0.05069383151750269,
+      "timing": 0.0035193073972146494
+    },
+    "scores": {
+      "movie": 1.0,
+      "eeg": 1.0,
+      "timing": 0.0
+    }
+  },
+  {
+    "category": "14_cat",
+    "panel": "original",
+    "sample": "all",
+    "first": "14_cat_08",
+    "second": "14_cat_09",
+    "target_difference": -0.6738557073821515,
+    "predictions": {
+      "movie": -0.1509772690198629,
+      "eeg": -0.26042704416922513,
+      "timing": 0.015263508975532133
+    },
+    "scores": {
+      "movie": 1.0,
+      "eeg": 1.0,
+      "timing": 0.0
+    }
+  },
+  {
+    "category": "14_cat",
+    "panel": "original",
+    "sample": "A",
+    "first": "14_cat_08",
+    "second": "14_cat_09",
+    "target_difference": -0.6745972714025734,
+    "predictions": {
+      "movie": -0.1509772690198629,
+      "eeg": -0.26042704416922513,
+      "timing": 0.015263508975532133
+    },
+    "scores": {
+      "movie": 1.0,
+      "eeg": 1.0,
+      "timing": 0.0
+    }
+  },
+  {
+    "category": "14_cat",
+    "panel": "original",
+    "sample": "B",
+    "first": "14_cat_08",
+    "second": "14_cat_09",
+    "target_difference": -0.6737628716525834,
+    "predictions": {
+      "movie": -0.1509772690198629,
+      "eeg": -0.26042704416922513,
+      "timing": 0.015263508975532133
+    },
+    "scores": {
+      "movie": 1.0,
+      "eeg": 1.0,
+      "timing": 0.0
+    }
+  },
+  {
+    "category": "14_cat",
+    "panel": "new",
+    "sample": "all",
+    "first": "14_cat_02",
+    "second": "14_cat_06",
+    "target_difference": -0.29451994549972466,
+    "predictions": {
+      "movie": -0.03730995369698906,
+      "eeg": 0.030911655489457818,
+      "timing": -0.0029732642410967907
+    },
+    "scores": {
+      "movie": 1.0,
+      "eeg": 0.0,
+      "timing": 1.0
+    }
+  },
+  {
+    "category": "14_cat",
+    "panel": "new",
+    "sample": "A",
+    "first": "14_cat_02",
+    "second": "14_cat_06",
+    "target_difference": -0.3065098708126526,
+    "predictions": {
+      "movie": -0.03730995369698906,
+      "eeg": 0.030911655489457818,
+      "timing": -0.0029732642410967907
+    },
+    "scores": {
+      "movie": 1.0,
+      "eeg": 0.0,
+      "timing": 1.0
+    }
+  },
+  {
+    "category": "14_cat",
+    "panel": "new",
+    "sample": "B",
+    "first": "14_cat_02",
+    "second": "14_cat_06",
+    "target_difference": -0.2818873840770288,
+    "predictions": {
+      "movie": -0.03730995369698906,
+      "eeg": 0.030911655489457818,
+      "timing": -0.0029732642410967907
+    },
+    "scores": {
+      "movie": 1.0,
+      "eeg": 0.0,
+      "timing": 1.0
+    }
+  },
+  {
+    "category": "15_chair",
+    "panel": "original",
+    "sample": "all",
+    "first": "15_chair_08",
+    "second": "15_chair_09",
+    "target_difference": 0.45467110094505336,
+    "predictions": {
+      "movie": 0.13946147176863516,
+      "eeg": 0.06568250694572045,
+      "timing": -0.020293593905640974
+    },
+    "scores": {
+      "movie": 1.0,
+      "eeg": 1.0,
+      "timing": 0.0
+    }
+  },
+  {
+    "category": "15_chair",
+    "panel": "original",
+    "sample": "A",
+    "first": "15_chair_08",
+    "second": "15_chair_09",
+    "target_difference": 0.4576944709209141,
+    "predictions": {
+      "movie": 0.13946147176863516,
+      "eeg": 0.06568250694572045,
+      "timing": -0.020293593905640974
+    },
+    "scores": {
+      "movie": 1.0,
+      "eeg": 1.0,
+      "timing": 0.0
+    }
+  },
+  {
+    "category": "15_chair",
+    "panel": "original",
+    "sample": "B",
+    "first": "15_chair_08",
+    "second": "15_chair_09",
+    "target_difference": 0.45150331300045293,
+    "predictions": {
+      "movie": 0.13946147176863516,
+      "eeg": 0.06568250694572045,
+      "timing": -0.020293593905640974
+    },
+    "scores": {
+      "movie": 1.0,
+      "eeg": 1.0,
+      "timing": 0.0
+    }
+  },
+  {
+    "category": "15_chair",
+    "panel": "new",
+    "sample": "all",
+    "first": "15_chair_02",
+    "second": "15_chair_04",
+    "target_difference": -0.3686397073656072,
+    "predictions": {
+      "movie": -0.06597517099134906,
+      "eeg": 0.20206639734665707,
+      "timing": 0.0031629693370077445
+    },
+    "scores": {
+      "movie": 1.0,
+      "eeg": 0.0,
+      "timing": 0.0
+    }
+  },
+  {
+    "category": "15_chair",
+    "panel": "new",
+    "sample": "A",
+    "first": "15_chair_02",
+    "second": "15_chair_04",
+    "target_difference": -0.367735341241217,
+    "predictions": {
+      "movie": -0.06597517099134906,
+      "eeg": 0.20206639734665707,
+      "timing": 0.0031629693370077445
+    },
+    "scores": {
+      "movie": 1.0,
+      "eeg": 0.0,
+      "timing": 0.0
+    }
+  },
+  {
+    "category": "15_chair",
+    "panel": "new",
+    "sample": "B",
+    "first": "15_chair_02",
+    "second": "15_chair_04",
+    "target_difference": -0.3652949592552355,
+    "predictions": {
+      "movie": -0.06597517099134906,
+      "eeg": 0.20206639734665707,
+      "timing": 0.0031629693370077445
+    },
+    "scores": {
+      "movie": 1.0,
+      "eeg": 0.0,
+      "timing": 0.0
+    }
+  },
+  {
+    "category": "16_Christmas_tree",
+    "panel": "original",
+    "sample": "all",
+    "first": "16_Christmas_tree_08",
+    "second": "16_Christmas_tree_09",
+    "target_difference": 0.04433264243751356,
+    "predictions": {
+      "movie": 0.12371762644844181,
+      "eeg": 0.5302370852990941,
+      "timing": -0.01748069921620421
+    },
+    "scores": {
+      "movie": 1.0,
+      "eeg": 1.0,
+      "timing": 0.0
+    }
+  },
+  {
+    "category": "16_Christmas_tree",
+    "panel": "original",
+    "sample": "A",
+    "first": "16_Christmas_tree_08",
+    "second": "16_Christmas_tree_09",
+    "target_difference": 0.07002177439481316,
+    "predictions": {
+      "movie": 0.12371762644844181,
+      "eeg": 0.5302370852990941,
+      "timing": -0.01748069921620421
+    },
+    "scores": {
+      "movie": 1.0,
+      "eeg": 1.0,
+      "timing": 0.0
+    }
+  },
+  {
+    "category": "16_Christmas_tree",
+    "panel": "original",
+    "sample": "B",
+    "first": "16_Christmas_tree_08",
+    "second": "16_Christmas_tree_09",
+    "target_difference": 0.017221700975210696,
+    "predictions": {
+      "movie": 0.12371762644844181,
+      "eeg": 0.5302370852990941,
+      "timing": -0.01748069921620421
+    },
+    "scores": {
+      "movie": 1.0,
+      "eeg": 1.0,
+      "timing": 0.0
+    }
+  },
+  {
+    "category": "16_Christmas_tree",
+    "panel": "new",
+    "sample": "all",
+    "first": "16_Christmas_tree_03",
+    "second": "16_Christmas_tree_04",
+    "target_difference": 0.2115335355496376,
+    "predictions": {
+      "movie": 0.20240695230353487,
+      "eeg": 0.30051343531643926,
+      "timing": -0.021456243663968415
+    },
+    "scores": {
+      "movie": 1.0,
+      "eeg": 1.0,
+      "timing": 0.0
+    }
+  },
+  {
+    "category": "16_Christmas_tree",
+    "panel": "new",
+    "sample": "A",
+    "first": "16_Christmas_tree_03",
+    "second": "16_Christmas_tree_04",
+    "target_difference": 0.21308703648395444,
+    "predictions": {
+      "movie": 0.20240695230353487,
+      "eeg": 0.30051343531643926,
+      "timing": -0.021456243663968415
+    },
+    "scores": {
+      "movie": 1.0,
+      "eeg": 1.0,
+      "timing": 0.0
+    }
+  },
+  {
+    "category": "16_Christmas_tree",
+    "panel": "new",
+    "sample": "B",
+    "first": "16_Christmas_tree_03",
+    "second": "16_Christmas_tree_04",
+    "target_difference": 0.2402397924107612,
+    "predictions": {
+      "movie": 0.20240695230353487,
+      "eeg": 0.30051343531643926,
+      "timing": -0.021456243663968415
+    },
+    "scores": {
+      "movie": 1.0,
+      "eeg": 1.0,
+      "timing": 0.0
+    }
+  },
+  {
+    "category": "17_computer_keyboard",
+    "panel": "original",
+    "sample": "all",
+    "first": "17_computer_keyboard_08",
+    "second": "17_computer_keyboard_09",
+    "target_difference": -0.01050574511908331,
+    "predictions": {
+      "movie": 0.08647739091195134,
+      "eeg": -0.07150205460011917,
+      "timing": 0.04041795371432123
+    },
+    "scores": {
+      "movie": 0.0,
+      "eeg": 1.0,
+      "timing": 0.0
+    }
+  },
+  {
+    "category": "17_computer_keyboard",
+    "panel": "original",
+    "sample": "A",
+    "first": "17_computer_keyboard_08",
+    "second": "17_computer_keyboard_09",
+    "target_difference": 0.006994551598390908,
+    "predictions": {
+      "movie": 0.08647739091195134,
+      "eeg": -0.07150205460011917,
+      "timing": 0.04041795371432123
+    },
+    "scores": {
+      "movie": 1.0,
+      "eeg": 0.0,
+      "timing": 1.0
+    }
+  },
+  {
+    "category": "17_computer_keyboard",
+    "panel": "original",
+    "sample": "B",
+    "first": "17_computer_keyboard_08",
+    "second": "17_computer_keyboard_09",
+    "target_difference": -0.027211954901271485,
+    "predictions": {
+      "movie": 0.08647739091195134,
+      "eeg": -0.07150205460011917,
+      "timing": 0.04041795371432123
+    },
+    "scores": {
+      "movie": 0.0,
+      "eeg": 1.0,
+      "timing": 0.0
+    }
+  },
+  {
+    "category": "17_computer_keyboard",
+    "panel": "new",
+    "sample": "all",
+    "first": "17_computer_keyboard_05",
+    "second": "17_computer_keyboard_06",
+    "target_difference": -0.07328543026123535,
+    "predictions": {
+      "movie": -0.04263938892065176,
+      "eeg": -0.07250097138462491,
+      "timing": -0.01415600947353815
+    },
+    "scores": {
+      "movie": 1.0,
+      "eeg": 1.0,
+      "timing": 1.0
+    }
+  },
+  {
+    "category": "17_computer_keyboard",
+    "panel": "new",
+    "sample": "A",
+    "first": "17_computer_keyboard_05",
+    "second": "17_computer_keyboard_06",
+    "target_difference": -0.07988551598056626,
+    "predictions": {
+      "movie": -0.04263938892065176,
+      "eeg": -0.07250097138462491,
+      "timing": -0.01415600947353815
+    },
+    "scores": {
+      "movie": 1.0,
+      "eeg": 1.0,
+      "timing": 1.0
+    }
+  },
+  {
+    "category": "17_computer_keyboard",
+    "panel": "new",
+    "sample": "B",
+    "first": "17_computer_keyboard_05",
+    "second": "17_computer_keyboard_06",
+    "target_difference": -0.06651031234472526,
+    "predictions": {
+      "movie": -0.04263938892065176,
+      "eeg": -0.07250097138462491,
+      "timing": -0.01415600947353815
+    },
+    "scores": {
+      "movie": 1.0,
+      "eeg": 1.0,
+      "timing": 1.0
+    }
+  },
+  {
+    "category": "18_cone",
+    "panel": "original",
+    "sample": "all",
+    "first": "18_cone_08",
+    "second": "18_cone_09",
+    "target_difference": 0.10517613530888076,
+    "predictions": {
+      "movie": -0.05586126184425702,
+      "eeg": -0.09180566493009056,
+      "timing": 0.004620689173951313
+    },
+    "scores": {
+      "movie": 0.0,
+      "eeg": 0.0,
+      "timing": 1.0
+    }
+  },
+  {
+    "category": "18_cone",
+    "panel": "original",
+    "sample": "A",
+    "first": "18_cone_08",
+    "second": "18_cone_09",
+    "target_difference": 0.09413858782264667,
+    "predictions": {
+      "movie": -0.05586126184425702,
+      "eeg": -0.09180566493009056,
+      "timing": 0.004620689173951313
+    },
+    "scores": {
+      "movie": 0.0,
+      "eeg": 0.0,
+      "timing": 1.0
+    }
+  },
+  {
+    "category": "18_cone",
+    "panel": "original",
+    "sample": "B",
+    "first": "18_cone_08",
+    "second": "18_cone_09",
+    "target_difference": 0.11940472945927011,
+    "predictions": {
+      "movie": -0.05586126184425702,
+      "eeg": -0.09180566493009056,
+      "timing": 0.004620689173951313
+    },
+    "scores": {
+      "movie": 0.0,
+      "eeg": 0.0,
+      "timing": 1.0
+    }
+  },
+  {
+    "category": "18_cone",
+    "panel": "new",
+    "sample": "all",
+    "first": "18_cone_03",
+    "second": "18_cone_04",
+    "target_difference": -0.20814264736534827,
+    "predictions": {
+      "movie": -0.05192605669987396,
+      "eeg": 0.3042450359253974,
+      "timing": 0.02023735826523808
+    },
+    "scores": {
+      "movie": 1.0,
+      "eeg": 0.0,
+      "timing": 0.0
+    }
+  },
+  {
+    "category": "18_cone",
+    "panel": "new",
+    "sample": "A",
+    "first": "18_cone_03",
+    "second": "18_cone_04",
+    "target_difference": -0.201155307632441,
+    "predictions": {
+      "movie": -0.05192605669987396,
+      "eeg": 0.3042450359253974,
+      "timing": 0.02023735826523808
+    },
+    "scores": {
+      "movie": 1.0,
+      "eeg": 0.0,
+      "timing": 0.0
+    }
+  },
+  {
+    "category": "18_cone",
+    "panel": "new",
+    "sample": "B",
+    "first": "18_cone_03",
+    "second": "18_cone_04",
+    "target_difference": -0.21612754779631177,
+    "predictions": {
+      "movie": -0.05192605669987396,
+      "eeg": 0.3042450359253974,
+      "timing": 0.02023735826523808
+    },
+    "scores": {
+      "movie": 1.0,
+      "eeg": 0.0,
+      "timing": 0.0
+    }
+  },
+  {
+    "category": "19_control",
+    "panel": "original",
+    "sample": "all",
+    "first": "19_control_08",
+    "second": "19_control_09",
+    "target_difference": 0.013828359219339337,
+    "predictions": {
+      "movie": -0.019475550973085037,
+      "eeg": 0.09538730039193631,
+      "timing": 0.01469315894990749
+    },
+    "scores": {
+      "movie": 0.0,
+      "eeg": 1.0,
+      "timing": 1.0
+    }
+  },
+  {
+    "category": "19_control",
+    "panel": "original",
+    "sample": "A",
+    "first": "19_control_08",
+    "second": "19_control_09",
+    "target_difference": 0.019920173627056448,
+    "predictions": {
+      "movie": -0.019475550973085037,
+      "eeg": 0.09538730039193631,
+      "timing": 0.01469315894990749
+    },
+    "scores": {
+      "movie": 0.0,
+      "eeg": 1.0,
+      "timing": 1.0
+    }
+  },
+  {
+    "category": "19_control",
+    "panel": "original",
+    "sample": "B",
+    "first": "19_control_08",
+    "second": "19_control_09",
+    "target_difference": 0.00755964641023954,
+    "predictions": {
+      "movie": -0.019475550973085037,
+      "eeg": 0.09538730039193631,
+      "timing": 0.01469315894990749
+    },
+    "scores": {
+      "movie": 0.0,
+      "eeg": 1.0,
+      "timing": 1.0
+    }
+  },
+  {
+    "category": "19_control",
+    "panel": "new",
+    "sample": "all",
+    "first": "19_control_03",
+    "second": "19_control_05",
+    "target_difference": 0.1494361257542513,
+    "predictions": {
+      "movie": 0.2169093500279293,
+      "eeg": 0.39611542457283766,
+      "timing": -0.008536484231882767
+    },
+    "scores": {
+      "movie": 1.0,
+      "eeg": 1.0,
+      "timing": 0.0
+    }
+  },
+  {
+    "category": "19_control",
+    "panel": "new",
+    "sample": "A",
+    "first": "19_control_03",
+    "second": "19_control_05",
+    "target_difference": 0.15260291876688348,
+    "predictions": {
+      "movie": 0.2169093500279293,
+      "eeg": 0.39611542457283766,
+      "timing": -0.008536484231882767
+    },
+    "scores": {
+      "movie": 1.0,
+      "eeg": 1.0,
+      "timing": 0.0
+    }
+  },
+  {
+    "category": "19_control",
+    "panel": "new",
+    "sample": "B",
+    "first": "19_control_03",
+    "second": "19_control_05",
+    "target_difference": 0.1461502315467731,
+    "predictions": {
+      "movie": 0.2169093500279293,
+      "eeg": 0.39611542457283766,
+      "timing": -0.008536484231882767
+    },
+    "scores": {
+      "movie": 1.0,
+      "eeg": 1.0,
+      "timing": 0.0
+    }
+  },
+  {
+    "category": "20_earphone",
+    "panel": "original",
+    "sample": "all",
+    "first": "20_earphone_08",
+    "second": "20_earphone_09",
+    "target_difference": 0.037106852615373415,
+    "predictions": {
+      "movie": 0.1140901798650964,
+      "eeg": -0.31503314990532094,
+      "timing": 0.029660799522331534
+    },
+    "scores": {
+      "movie": 1.0,
+      "eeg": 0.0,
+      "timing": 1.0
+    }
+  },
+  {
+    "category": "20_earphone",
+    "panel": "original",
+    "sample": "A",
+    "first": "20_earphone_08",
+    "second": "20_earphone_09",
+    "target_difference": 0.04451269777809924,
+    "predictions": {
+      "movie": 0.1140901798650964,
+      "eeg": -0.31503314990532094,
+      "timing": 0.029660799522331534
+    },
+    "scores": {
+      "movie": 1.0,
+      "eeg": 0.0,
+      "timing": 1.0
+    }
+  },
+  {
+    "category": "20_earphone",
+    "panel": "original",
+    "sample": "B",
+    "first": "20_earphone_08",
+    "second": "20_earphone_09",
+    "target_difference": 0.02968546151541146,
+    "predictions": {
+      "movie": 0.1140901798650964,
+      "eeg": -0.31503314990532094,
+      "timing": 0.029660799522331534
+    },
+    "scores": {
+      "movie": 1.0,
+      "eeg": 0.0,
+      "timing": 1.0
+    }
+  },
+  {
+    "category": "20_earphone",
+    "panel": "new",
+    "sample": "all",
+    "first": "20_earphone_04",
+    "second": "20_earphone_05",
+    "target_difference": -0.05530293327960714,
+    "predictions": {
+      "movie": -0.09073515570606444,
+      "eeg": -0.21416921634637695,
+      "timing": 0.01127290432908052
+    },
+    "scores": {
+      "movie": 1.0,
+      "eeg": 1.0,
+      "timing": 0.0
+    }
+  },
+  {
+    "category": "20_earphone",
+    "panel": "new",
+    "sample": "A",
+    "first": "20_earphone_04",
+    "second": "20_earphone_05",
+    "target_difference": -0.0747298676377378,
+    "predictions": {
+      "movie": -0.09073515570606444,
+      "eeg": -0.21416921634637695,
+      "timing": 0.01127290432908052
+    },
+    "scores": {
+      "movie": 1.0,
+      "eeg": 1.0,
+      "timing": 0.0
+    }
+  },
+  {
+    "category": "20_earphone",
+    "panel": "new",
+    "sample": "B",
+    "first": "20_earphone_04",
+    "second": "20_earphone_05",
+    "target_difference": -0.03712740248444931,
+    "predictions": {
+      "movie": -0.09073515570606444,
+      "eeg": -0.21416921634637695,
+      "timing": 0.01127290432908052
+    },
+    "scores": {
+      "movie": 1.0,
+      "eeg": 1.0,
+      "timing": 0.0
+    }
+  },
+  {
+    "category": "21_elephant",
+    "panel": "original",
+    "sample": "all",
+    "first": "21_elephant_08",
+    "second": "21_elephant_09",
+    "target_difference": 0.2615356622642692,
+    "predictions": {
+      "movie": 0.09189677828966143,
+      "eeg": 0.3095799143724223,
+      "timing": 0.005861289882099229
+    },
+    "scores": {
+      "movie": 1.0,
+      "eeg": 1.0,
+      "timing": 1.0
+    }
+  },
+  {
+    "category": "21_elephant",
+    "panel": "original",
+    "sample": "A",
+    "first": "21_elephant_08",
+    "second": "21_elephant_09",
+    "target_difference": 0.29337274516963746,
+    "predictions": {
+      "movie": 0.09189677828966143,
+      "eeg": 0.3095799143724223,
+      "timing": 0.005861289882099229
+    },
+    "scores": {
+      "movie": 1.0,
+      "eeg": 1.0,
+      "timing": 1.0
+    }
+  },
+  {
+    "category": "21_elephant",
+    "panel": "original",
+    "sample": "B",
+    "first": "21_elephant_08",
+    "second": "21_elephant_09",
+    "target_difference": 0.22868702443292568,
+    "predictions": {
+      "movie": 0.09189677828966143,
+      "eeg": 0.3095799143724223,
+      "timing": 0.005861289882099229
+    },
+    "scores": {
+      "movie": 1.0,
+      "eeg": 1.0,
+      "timing": 1.0
+    }
+  },
+  {
+    "category": "21_elephant",
+    "panel": "new",
+    "sample": "all",
+    "first": "21_elephant_01",
+    "second": "21_elephant_02",
+    "target_difference": 0.2615434210415014,
+    "predictions": {
+      "movie": 0.11724128523802817,
+      "eeg": -0.3778508395329748,
+      "timing": -0.024288114343230416
+    },
+    "scores": {
+      "movie": 1.0,
+      "eeg": 0.0,
+      "timing": 0.0
+    }
+  },
+  {
+    "category": "21_elephant",
+    "panel": "new",
+    "sample": "A",
+    "first": "21_elephant_01",
+    "second": "21_elephant_02",
+    "target_difference": 0.2762933367359696,
+    "predictions": {
+      "movie": 0.11724128523802817,
+      "eeg": -0.3778508395329748,
+      "timing": -0.024288114343230416
+    },
+    "scores": {
+      "movie": 1.0,
+      "eeg": 0.0,
+      "timing": 0.0
+    }
+  },
+  {
+    "category": "21_elephant",
+    "panel": "new",
+    "sample": "B",
+    "first": "21_elephant_01",
+    "second": "21_elephant_02",
+    "target_difference": 0.24726770143606314,
+    "predictions": {
+      "movie": 0.11724128523802817,
+      "eeg": -0.3778508395329748,
+      "timing": -0.024288114343230416
+    },
+    "scores": {
+      "movie": 1.0,
+      "eeg": 0.0,
+      "timing": 0.0
+    }
+  },
+  {
+    "category": "22_fire_extinguisher",
+    "panel": "original",
+    "sample": "all",
+    "first": "22_fire_extinguisher_08",
+    "second": "22_fire_extinguisher_09",
+    "target_difference": 0.5706948583381325,
+    "predictions": {
+      "movie": 0.32005997429571315,
+      "eeg": 0.42079661206339153,
+      "timing": 0.002488311017346992
+    },
+    "scores": {
+      "movie": 1.0,
+      "eeg": 1.0,
+      "timing": 1.0
+    }
+  },
+  {
+    "category": "22_fire_extinguisher",
+    "panel": "original",
+    "sample": "A",
+    "first": "22_fire_extinguisher_08",
+    "second": "22_fire_extinguisher_09",
+    "target_difference": 0.5837068160107088,
+    "predictions": {
+      "movie": 0.32005997429571315,
+      "eeg": 0.42079661206339153,
+      "timing": 0.002488311017346992
+    },
+    "scores": {
+      "movie": 1.0,
+      "eeg": 1.0,
+      "timing": 1.0
+    }
+  },
+  {
+    "category": "22_fire_extinguisher",
+    "panel": "original",
+    "sample": "B",
+    "first": "22_fire_extinguisher_08",
+    "second": "22_fire_extinguisher_09",
+    "target_difference": 0.5575006344488622,
+    "predictions": {
+      "movie": 0.32005997429571315,
+      "eeg": 0.42079661206339153,
+      "timing": 0.002488311017346992
+    },
+    "scores": {
+      "movie": 1.0,
+      "eeg": 1.0,
+      "timing": 1.0
+    }
+  },
+  {
+    "category": "22_fire_extinguisher",
+    "panel": "new",
+    "sample": "all",
+    "first": "22_fire_extinguisher_00",
+    "second": "22_fire_extinguisher_03",
+    "target_difference": 0.14054218995583123,
+    "predictions": {
+      "movie": -0.022266471905386376,
+      "eeg": -0.07440937384241998,
+      "timing": -0.03353696786634513
+    },
+    "scores": {
+      "movie": 0.0,
+      "eeg": 0.0,
+      "timing": 0.0
+    }
+  },
+  {
+    "category": "22_fire_extinguisher",
+    "panel": "new",
+    "sample": "A",
+    "first": "22_fire_extinguisher_00",
+    "second": "22_fire_extinguisher_03",
+    "target_difference": 0.1388046587285625,
+    "predictions": {
+      "movie": -0.022266471905386376,
+      "eeg": -0.07440937384241998,
+      "timing": -0.03353696786634513
+    },
+    "scores": {
+      "movie": 0.0,
+      "eeg": 0.0,
+      "timing": 0.0
+    }
+  },
+  {
+    "category": "22_fire_extinguisher",
+    "panel": "new",
+    "sample": "B",
+    "first": "22_fire_extinguisher_00",
+    "second": "22_fire_extinguisher_03",
+    "target_difference": 0.1424095813808115,
+    "predictions": {
+      "movie": -0.022266471905386376,
+      "eeg": -0.07440937384241998,
+      "timing": -0.03353696786634513
+    },
+    "scores": {
+      "movie": 0.0,
+      "eeg": 0.0,
+      "timing": 0.0
+    }
+  },
+  {
+    "category": "23_fireplug",
+    "panel": "original",
+    "sample": "all",
+    "first": "23_fireplug_08",
+    "second": "23_fireplug_09",
+    "target_difference": -0.07355515816729508,
+    "predictions": {
+      "movie": -0.2393858419580764,
+      "eeg": 0.09630974542807727,
+      "timing": 0.006424392297943721
+    },
+    "scores": {
+      "movie": 1.0,
+      "eeg": 0.0,
+      "timing": 0.0
+    }
+  },
+  {
+    "category": "23_fireplug",
+    "panel": "original",
+    "sample": "A",
+    "first": "23_fireplug_08",
+    "second": "23_fireplug_09",
+    "target_difference": -0.07207301799438981,
+    "predictions": {
+      "movie": -0.2393858419580764,
+      "eeg": 0.09630974542807727,
+      "timing": 0.006424392297943721
+    },
+    "scores": {
+      "movie": 1.0,
+      "eeg": 0.0,
+      "timing": 0.0
+    }
+  },
+  {
+    "category": "23_fireplug",
+    "panel": "original",
+    "sample": "B",
+    "first": "23_fireplug_08",
+    "second": "23_fireplug_09",
+    "target_difference": -0.07495528868065093,
+    "predictions": {
+      "movie": -0.2393858419580764,
+      "eeg": 0.09630974542807727,
+      "timing": 0.006424392297943721
+    },
+    "scores": {
+      "movie": 1.0,
+      "eeg": 0.0,
+      "timing": 0.0
+    }
+  },
+  {
+    "category": "23_fireplug",
+    "panel": "new",
+    "sample": "all",
+    "first": "23_fireplug_00",
+    "second": "23_fireplug_06",
+    "target_difference": 0.08439105475933417,
+    "predictions": {
+      "movie": 0.04477642835263669,
+      "eeg": 0.1290858013429647,
+      "timing": -0.004805813325269427
+    },
+    "scores": {
+      "movie": 1.0,
+      "eeg": 1.0,
+      "timing": 0.0
+    }
+  },
+  {
+    "category": "23_fireplug",
+    "panel": "new",
+    "sample": "A",
+    "first": "23_fireplug_00",
+    "second": "23_fireplug_06",
+    "target_difference": 0.09985698979285051,
+    "predictions": {
+      "movie": 0.04477642835263669,
+      "eeg": 0.1290858013429647,
+      "timing": -0.004805813325269427
+    },
+    "scores": {
+      "movie": 1.0,
+      "eeg": 1.0,
+      "timing": 0.0
+    }
+  },
+  {
+    "category": "23_fireplug",
+    "panel": "new",
+    "sample": "B",
+    "first": "23_fireplug_00",
+    "second": "23_fireplug_06",
+    "target_difference": 0.06802190625698445,
+    "predictions": {
+      "movie": 0.04477642835263669,
+      "eeg": 0.1290858013429647,
+      "timing": -0.004805813325269427
+    },
+    "scores": {
+      "movie": 1.0,
+      "eeg": 1.0,
+      "timing": 0.0
+    }
+  },
+  {
+    "category": "25_frog",
+    "panel": "original",
+    "sample": "all",
+    "first": "25_frog_08",
+    "second": "25_frog_09",
+    "target_difference": -0.12672484139333567,
+    "predictions": {
+      "movie": -0.10062805670231867,
+      "eeg": -0.11538558211961641,
+      "timing": -0.0034640790807030485
+    },
+    "scores": {
+      "movie": 1.0,
+      "eeg": 1.0,
+      "timing": 1.0
+    }
+  },
+  {
+    "category": "25_frog",
+    "panel": "original",
+    "sample": "A",
+    "first": "25_frog_08",
+    "second": "25_frog_09",
+    "target_difference": -0.1219618994226907,
+    "predictions": {
+      "movie": -0.10062805670231867,
+      "eeg": -0.11538558211961641,
+      "timing": -0.0034640790807030485
+    },
+    "scores": {
+      "movie": 1.0,
+      "eeg": 1.0,
+      "timing": 1.0
+    }
+  },
+  {
+    "category": "25_frog",
+    "panel": "original",
+    "sample": "B",
+    "first": "25_frog_08",
+    "second": "25_frog_09",
+    "target_difference": -0.12708666323741347,
+    "predictions": {
+      "movie": -0.10062805670231867,
+      "eeg": -0.11538558211961641,
+      "timing": -0.0034640790807030485
+    },
+    "scores": {
+      "movie": 1.0,
+      "eeg": 1.0,
+      "timing": 1.0
+    }
+  },
+  {
+    "category": "25_frog",
+    "panel": "new",
+    "sample": "all",
+    "first": "25_frog_00",
+    "second": "25_frog_03",
+    "target_difference": 0.20837753788108015,
+    "predictions": {
+      "movie": 0.1942604224633347,
+      "eeg": 0.3882023569242137,
+      "timing": -0.027366630568409343
+    },
+    "scores": {
+      "movie": 1.0,
+      "eeg": 1.0,
+      "timing": 0.0
+    }
+  },
+  {
+    "category": "25_frog",
+    "panel": "new",
+    "sample": "A",
+    "first": "25_frog_00",
+    "second": "25_frog_03",
+    "target_difference": 0.19166110941389972,
+    "predictions": {
+      "movie": 0.1942604224633347,
+      "eeg": 0.3882023569242137,
+      "timing": -0.027366630568409343
+    },
+    "scores": {
+      "movie": 1.0,
+      "eeg": 1.0,
+      "timing": 0.0
+    }
+  },
+  {
+    "category": "25_frog",
+    "panel": "new",
+    "sample": "B",
+    "first": "25_frog_00",
+    "second": "25_frog_03",
+    "target_difference": 0.21953155057774493,
+    "predictions": {
+      "movie": 0.1942604224633347,
+      "eeg": 0.3882023569242137,
+      "timing": -0.027366630568409343
+    },
+    "scores": {
+      "movie": 1.0,
+      "eeg": 1.0,
+      "timing": 0.0
+    }
+  },
+  {
+    "category": "26_giraffe",
+    "panel": "original",
+    "sample": "all",
+    "first": "26_giraffe_08",
+    "second": "26_giraffe_09",
+    "target_difference": -0.9658238660697989,
+    "predictions": {
+      "movie": -0.19494151956751876,
+      "eeg": -0.09272742328341188,
+      "timing": -0.03763837437730201
+    },
+    "scores": {
+      "movie": 1.0,
+      "eeg": 1.0,
+      "timing": 1.0
+    }
+  },
+  {
+    "category": "26_giraffe",
+    "panel": "original",
+    "sample": "A",
+    "first": "26_giraffe_08",
+    "second": "26_giraffe_09",
+    "target_difference": -0.9578865146995643,
+    "predictions": {
+      "movie": -0.19494151956751876,
+      "eeg": -0.09272742328341188,
+      "timing": -0.03763837437730201
+    },
+    "scores": {
+      "movie": 1.0,
+      "eeg": 1.0,
+      "timing": 1.0
+    }
+  },
+  {
+    "category": "26_giraffe",
+    "panel": "original",
+    "sample": "B",
+    "first": "26_giraffe_08",
+    "second": "26_giraffe_09",
+    "target_difference": -0.9540435213135003,
+    "predictions": {
+      "movie": -0.19494151956751876,
+      "eeg": -0.09272742328341188,
+      "timing": -0.03763837437730201
+    },
+    "scores": {
+      "movie": 1.0,
+      "eeg": 1.0,
+      "timing": 1.0
+    }
+  },
+  {
+    "category": "26_giraffe",
+    "panel": "new",
+    "sample": "all",
+    "first": "26_giraffe_02",
+    "second": "26_giraffe_04",
+    "target_difference": 0.16255464296618283,
+    "predictions": {
+      "movie": 0.07019620943945755,
+      "eeg": -0.14488682993832447,
+      "timing": -0.02231675576594712
+    },
+    "scores": {
+      "movie": 1.0,
+      "eeg": 0.0,
+      "timing": 0.0
+    }
+  },
+  {
+    "category": "26_giraffe",
+    "panel": "new",
+    "sample": "A",
+    "first": "26_giraffe_02",
+    "second": "26_giraffe_04",
+    "target_difference": 0.1702556984206236,
+    "predictions": {
+      "movie": 0.07019620943945755,
+      "eeg": -0.14488682993832447,
+      "timing": -0.02231675576594712
+    },
+    "scores": {
+      "movie": 1.0,
+      "eeg": 0.0,
+      "timing": 0.0
+    }
+  },
+  {
+    "category": "26_giraffe",
+    "panel": "new",
+    "sample": "B",
+    "first": "26_giraffe_02",
+    "second": "26_giraffe_04",
+    "target_difference": 0.15478432307333667,
+    "predictions": {
+      "movie": 0.07019620943945755,
+      "eeg": -0.14488682993832447,
+      "timing": -0.02231675576594712
+    },
+    "scores": {
+      "movie": 1.0,
+      "eeg": 0.0,
+      "timing": 0.0
+    }
+  },
+  {
+    "category": "27_guitar",
+    "panel": "original",
+    "sample": "all",
+    "first": "27_guitar_08",
+    "second": "27_guitar_09",
+    "target_difference": 0.13858244455094737,
+    "predictions": {
+      "movie": 0.08133507817862576,
+      "eeg": 0.0043844578209602456,
+      "timing": 0.024669554991853616
+    },
+    "scores": {
+      "movie": 1.0,
+      "eeg": 1.0,
+      "timing": 1.0
+    }
+  },
+  {
+    "category": "27_guitar",
+    "panel": "original",
+    "sample": "A",
+    "first": "27_guitar_08",
+    "second": "27_guitar_09",
+    "target_difference": 0.15702478730871738,
+    "predictions": {
+      "movie": 0.08133507817862576,
+      "eeg": 0.0043844578209602456,
+      "timing": 0.024669554991853616
+    },
+    "scores": {
+      "movie": 1.0,
+      "eeg": 1.0,
+      "timing": 1.0
+    }
+  },
+  {
+    "category": "27_guitar",
+    "panel": "original",
+    "sample": "B",
+    "first": "27_guitar_08",
+    "second": "27_guitar_09",
+    "target_difference": 0.11921093477877331,
+    "predictions": {
+      "movie": 0.08133507817862576,
+      "eeg": 0.0043844578209602456,
+      "timing": 0.024669554991853616
+    },
+    "scores": {
+      "movie": 1.0,
+      "eeg": 1.0,
+      "timing": 1.0
+    }
+  },
+  {
+    "category": "27_guitar",
+    "panel": "new",
+    "sample": "all",
+    "first": "27_guitar_04",
+    "second": "27_guitar_06",
+    "target_difference": 0.17171117532689184,
+    "predictions": {
+      "movie": 0.033939161579573995,
+      "eeg": -0.420287450142025,
+      "timing": 0.03584327134659362
+    },
+    "scores": {
+      "movie": 1.0,
+      "eeg": 0.0,
+      "timing": 1.0
+    }
+  },
+  {
+    "category": "27_guitar",
+    "panel": "new",
+    "sample": "A",
+    "first": "27_guitar_04",
+    "second": "27_guitar_06",
+    "target_difference": 0.17287392571507754,
+    "predictions": {
+      "movie": 0.033939161579573995,
+      "eeg": -0.420287450142025,
+      "timing": 0.03584327134659362
+    },
+    "scores": {
+      "movie": 1.0,
+      "eeg": 0.0,
+      "timing": 1.0
+    }
+  },
+  {
+    "category": "27_guitar",
+    "panel": "new",
+    "sample": "B",
+    "first": "27_guitar_04",
+    "second": "27_guitar_06",
+    "target_difference": 0.1708500760263254,
+    "predictions": {
+      "movie": 0.033939161579573995,
+      "eeg": -0.420287450142025,
+      "timing": 0.03584327134659362
+    },
+    "scores": {
+      "movie": 1.0,
+      "eeg": 0.0,
+      "timing": 1.0
+    }
+  },
+  {
+    "category": "28_gun",
+    "panel": "original",
+    "sample": "all",
+    "first": "28_gun_08",
+    "second": "28_gun_09",
+    "target_difference": 0.31833025491390765,
+    "predictions": {
+      "movie": 0.23977129060396557,
+      "eeg": 0.1615347347724643,
+      "timing": -0.015732724913484507
+    },
+    "scores": {
+      "movie": 1.0,
+      "eeg": 1.0,
+      "timing": 0.0
+    }
+  },
+  {
+    "category": "28_gun",
+    "panel": "original",
+    "sample": "A",
+    "first": "28_gun_08",
+    "second": "28_gun_09",
+    "target_difference": 0.3177170082761114,
+    "predictions": {
+      "movie": 0.23977129060396557,
+      "eeg": 0.1615347347724643,
+      "timing": -0.015732724913484507
+    },
+    "scores": {
+      "movie": 1.0,
+      "eeg": 1.0,
+      "timing": 0.0
+    }
+  },
+  {
+    "category": "28_gun",
+    "panel": "original",
+    "sample": "B",
+    "first": "28_gun_08",
+    "second": "28_gun_09",
+    "target_difference": 0.3188595509339439,
+    "predictions": {
+      "movie": 0.23977129060396557,
+      "eeg": 0.1615347347724643,
+      "timing": -0.015732724913484507
+    },
+    "scores": {
+      "movie": 1.0,
+      "eeg": 1.0,
+      "timing": 0.0
+    }
+  },
+  {
+    "category": "28_gun",
+    "panel": "new",
+    "sample": "all",
+    "first": "28_gun_00",
+    "second": "28_gun_05",
+    "target_difference": 0.05238389614314143,
+    "predictions": {
+      "movie": 0.2576286081763096,
+      "eeg": -0.220553041944742,
+      "timing": -0.02040440487649938
+    },
+    "scores": {
+      "movie": 1.0,
+      "eeg": 0.0,
+      "timing": 0.0
+    }
+  },
+  {
+    "category": "28_gun",
+    "panel": "new",
+    "sample": "A",
+    "first": "28_gun_00",
+    "second": "28_gun_05",
+    "target_difference": 0.04479000721833615,
+    "predictions": {
+      "movie": 0.2576286081763096,
+      "eeg": -0.220553041944742,
+      "timing": -0.02040440487649938
+    },
+    "scores": {
+      "movie": 1.0,
+      "eeg": 0.0,
+      "timing": 0.0
+    }
+  },
+  {
+    "category": "28_gun",
+    "panel": "new",
+    "sample": "B",
+    "first": "28_gun_00",
+    "second": "28_gun_05",
+    "target_difference": 0.059195288344003005,
+    "predictions": {
+      "movie": 0.2576286081763096,
+      "eeg": -0.220553041944742,
+      "timing": -0.02040440487649938
+    },
+    "scores": {
+      "movie": 1.0,
+      "eeg": 0.0,
+      "timing": 0.0
+    }
+  },
+  {
+    "category": "29_helicopter",
+    "panel": "original",
+    "sample": "all",
+    "first": "29_helicopter_08",
+    "second": "29_helicopter_09",
+    "target_difference": 0.15141501581678996,
+    "predictions": {
+      "movie": 0.04884876239272035,
+      "eeg": -0.21558184887803464,
+      "timing": -0.0213117581760121
+    },
+    "scores": {
+      "movie": 1.0,
+      "eeg": 0.0,
+      "timing": 0.0
+    }
+  },
+  {
+    "category": "29_helicopter",
+    "panel": "original",
+    "sample": "A",
+    "first": "29_helicopter_08",
+    "second": "29_helicopter_09",
+    "target_difference": 0.16094015958412566,
+    "predictions": {
+      "movie": 0.04884876239272035,
+      "eeg": -0.21558184887803464,
+      "timing": -0.0213117581760121
+    },
+    "scores": {
+      "movie": 1.0,
+      "eeg": 0.0,
+      "timing": 0.0
+    }
+  },
+  {
+    "category": "29_helicopter",
+    "panel": "original",
+    "sample": "B",
+    "first": "29_helicopter_08",
+    "second": "29_helicopter_09",
+    "target_difference": 0.1412577417228159,
+    "predictions": {
+      "movie": 0.04884876239272035,
+      "eeg": -0.21558184887803464,
+      "timing": -0.0213117581760121
+    },
+    "scores": {
+      "movie": 1.0,
+      "eeg": 0.0,
+      "timing": 0.0
+    }
+  },
+  {
+    "category": "29_helicopter",
+    "panel": "new",
+    "sample": "all",
+    "first": "29_helicopter_00",
+    "second": "29_helicopter_06",
+    "target_difference": 0.11503516201095887,
+    "predictions": {
+      "movie": 0.033985516392503815,
+      "eeg": -0.27768562214156794,
+      "timing": 0.01574057018094864
+    },
+    "scores": {
+      "movie": 1.0,
+      "eeg": 0.0,
+      "timing": 1.0
+    }
+  },
+  {
+    "category": "29_helicopter",
+    "panel": "new",
+    "sample": "A",
+    "first": "29_helicopter_00",
+    "second": "29_helicopter_06",
+    "target_difference": 0.10760606359121194,
+    "predictions": {
+      "movie": 0.033985516392503815,
+      "eeg": -0.27768562214156794,
+      "timing": 0.01574057018094864
+    },
+    "scores": {
+      "movie": 1.0,
+      "eeg": 0.0,
+      "timing": 1.0
+    }
+  },
+  {
+    "category": "29_helicopter",
+    "panel": "new",
+    "sample": "B",
+    "first": "29_helicopter_00",
+    "second": "29_helicopter_06",
+    "target_difference": 0.12283078676025372,
+    "predictions": {
+      "movie": 0.033985516392503815,
+      "eeg": -0.27768562214156794,
+      "timing": 0.01574057018094864
+    },
+    "scores": {
+      "movie": 1.0,
+      "eeg": 0.0,
+      "timing": 1.0
+    }
+  },
+  {
+    "category": "30_helmet",
+    "panel": "original",
+    "sample": "all",
+    "first": "30_helmet_08",
+    "second": "30_helmet_09",
+    "target_difference": -0.07697470354654222,
+    "predictions": {
+      "movie": -0.023738340429222626,
+      "eeg": -0.406055818143075,
+      "timing": -0.005334666600255922
+    },
+    "scores": {
+      "movie": 1.0,
+      "eeg": 1.0,
+      "timing": 1.0
+    }
+  },
+  {
+    "category": "30_helmet",
+    "panel": "original",
+    "sample": "A",
+    "first": "30_helmet_08",
+    "second": "30_helmet_09",
+    "target_difference": -0.062001793509265574,
+    "predictions": {
+      "movie": -0.023738340429222626,
+      "eeg": -0.406055818143075,
+      "timing": -0.005334666600255922
+    },
+    "scores": {
+      "movie": 1.0,
+      "eeg": 1.0,
+      "timing": 1.0
+    }
+  },
+  {
+    "category": "30_helmet",
+    "panel": "original",
+    "sample": "B",
+    "first": "30_helmet_08",
+    "second": "30_helmet_09",
+    "target_difference": -0.09117238560691183,
+    "predictions": {
+      "movie": -0.023738340429222626,
+      "eeg": -0.406055818143075,
+      "timing": -0.005334666600255922
+    },
+    "scores": {
+      "movie": 1.0,
+      "eeg": 1.0,
+      "timing": 1.0
+    }
+  },
+  {
+    "category": "30_helmet",
+    "panel": "new",
+    "sample": "all",
+    "first": "30_helmet_05",
+    "second": "30_helmet_06",
+    "target_difference": 0.12426023987332256,
+    "predictions": {
+      "movie": -0.028048039915085546,
+      "eeg": 0.07857213768060325,
+      "timing": -0.047945523742993656
+    },
+    "scores": {
+      "movie": 0.0,
+      "eeg": 1.0,
+      "timing": 0.0
+    }
+  },
+  {
+    "category": "30_helmet",
+    "panel": "new",
+    "sample": "A",
+    "first": "30_helmet_05",
+    "second": "30_helmet_06",
+    "target_difference": 0.10021326570833054,
+    "predictions": {
+      "movie": -0.028048039915085546,
+      "eeg": 0.07857213768060325,
+      "timing": -0.047945523742993656
+    },
+    "scores": {
+      "movie": 0.0,
+      "eeg": 1.0,
+      "timing": 0.0
+    }
+  },
+  {
+    "category": "30_helmet",
+    "panel": "new",
+    "sample": "B",
+    "first": "30_helmet_05",
+    "second": "30_helmet_06",
+    "target_difference": 0.1415736520023935,
+    "predictions": {
+      "movie": -0.028048039915085546,
+      "eeg": 0.07857213768060325,
+      "timing": -0.047945523742993656
+    },
+    "scores": {
+      "movie": 0.0,
+      "eeg": 1.0,
+      "timing": 0.0
+    }
+  },
+  {
+    "category": "32_icecream",
+    "panel": "original",
+    "sample": "all",
+    "first": "32_icecream_08",
+    "second": "32_icecream_09",
+    "target_difference": 0.19246285047420297,
+    "predictions": {
+      "movie": -0.03413378840633036,
+      "eeg": 0.39385119345051756,
+      "timing": -0.013555412073549853
+    },
+    "scores": {
+      "movie": 0.0,
+      "eeg": 1.0,
+      "timing": 0.0
+    }
+  },
+  {
+    "category": "32_icecream",
+    "panel": "original",
+    "sample": "A",
+    "first": "32_icecream_08",
+    "second": "32_icecream_09",
+    "target_difference": 0.19326628623520603,
+    "predictions": {
+      "movie": -0.03413378840633036,
+      "eeg": 0.39385119345051756,
+      "timing": -0.013555412073549853
+    },
+    "scores": {
+      "movie": 0.0,
+      "eeg": 1.0,
+      "timing": 0.0
+    }
+  },
+  {
+    "category": "32_icecream",
+    "panel": "original",
+    "sample": "B",
+    "first": "32_icecream_08",
+    "second": "32_icecream_09",
+    "target_difference": 0.19958127207088738,
+    "predictions": {
+      "movie": -0.03413378840633036,
+      "eeg": 0.39385119345051756,
+      "timing": -0.013555412073549853
+    },
+    "scores": {
+      "movie": 0.0,
+      "eeg": 1.0,
+      "timing": 0.0
+    }
+  },
+  {
+    "category": "32_icecream",
+    "panel": "new",
+    "sample": "all",
+    "first": "32_icecream_02",
+    "second": "32_icecream_03",
+    "target_difference": 0.2109564088943473,
+    "predictions": {
+      "movie": 0.24497655429108128,
+      "eeg": -0.09284218751572741,
+      "timing": 0.019538329732031803
+    },
+    "scores": {
+      "movie": 1.0,
+      "eeg": 0.0,
+      "timing": 1.0
+    }
+  },
+  {
+    "category": "32_icecream",
+    "panel": "new",
+    "sample": "A",
+    "first": "32_icecream_02",
+    "second": "32_icecream_03",
+    "target_difference": 0.20567851040634477,
+    "predictions": {
+      "movie": 0.24497655429108128,
+      "eeg": -0.09284218751572741,
+      "timing": 0.019538329732031803
+    },
+    "scores": {
+      "movie": 1.0,
+      "eeg": 0.0,
+      "timing": 1.0
+    }
+  },
+  {
+    "category": "32_icecream",
+    "panel": "new",
+    "sample": "B",
+    "first": "32_icecream_02",
+    "second": "32_icecream_03",
+    "target_difference": 0.21699632421259896,
+    "predictions": {
+      "movie": 0.24497655429108128,
+      "eeg": -0.09284218751572741,
+      "timing": 0.019538329732031803
+    },
+    "scores": {
+      "movie": 1.0,
+      "eeg": 0.0,
+      "timing": 1.0
+    }
+  },
+  {
+    "category": "33_jar",
+    "panel": "original",
+    "sample": "all",
+    "first": "33_jar_08",
+    "second": "33_jar_09",
+    "target_difference": 0.07766802223086683,
+    "predictions": {
+      "movie": 0.311448084073088,
+      "eeg": 0.06866072335137416,
+      "timing": 0.016298010359838577
+    },
+    "scores": {
+      "movie": 1.0,
+      "eeg": 1.0,
+      "timing": 1.0
+    }
+  },
+  {
+    "category": "33_jar",
+    "panel": "original",
+    "sample": "A",
+    "first": "33_jar_08",
+    "second": "33_jar_09",
+    "target_difference": 0.07767730302918413,
+    "predictions": {
+      "movie": 0.311448084073088,
+      "eeg": 0.06866072335137416,
+      "timing": 0.016298010359838577
+    },
+    "scores": {
+      "movie": 1.0,
+      "eeg": 1.0,
+      "timing": 1.0
+    }
+  },
+  {
+    "category": "33_jar",
+    "panel": "original",
+    "sample": "B",
+    "first": "33_jar_08",
+    "second": "33_jar_09",
+    "target_difference": 0.07364221960490952,
+    "predictions": {
+      "movie": 0.311448084073088,
+      "eeg": 0.06866072335137416,
+      "timing": 0.016298010359838577
+    },
+    "scores": {
+      "movie": 1.0,
+      "eeg": 1.0,
+      "timing": 1.0
+    }
+  },
+  {
+    "category": "33_jar",
+    "panel": "new",
+    "sample": "all",
+    "first": "33_jar_01",
+    "second": "33_jar_05",
+    "target_difference": 0.20927056295362167,
+    "predictions": {
+      "movie": 0.2599120959083994,
+      "eeg": 0.6343827869408406,
+      "timing": -0.014332807432348292
+    },
+    "scores": {
+      "movie": 1.0,
+      "eeg": 1.0,
+      "timing": 0.0
+    }
+  },
+  {
+    "category": "33_jar",
+    "panel": "new",
+    "sample": "A",
+    "first": "33_jar_01",
+    "second": "33_jar_05",
+    "target_difference": 0.21171785463890314,
+    "predictions": {
+      "movie": 0.2599120959083994,
+      "eeg": 0.6343827869408406,
+      "timing": -0.014332807432348292
+    },
+    "scores": {
+      "movie": 1.0,
+      "eeg": 1.0,
+      "timing": 0.0
+    }
+  },
+  {
+    "category": "33_jar",
+    "panel": "new",
+    "sample": "B",
+    "first": "33_jar_01",
+    "second": "33_jar_05",
+    "target_difference": 0.2127873687914179,
+    "predictions": {
+      "movie": 0.2599120959083994,
+      "eeg": 0.6343827869408406,
+      "timing": -0.014332807432348292
+    },
+    "scores": {
+      "movie": 1.0,
+      "eeg": 1.0,
+      "timing": 0.0
+    }
+  },
+  {
+    "category": "34_keg",
+    "panel": "original",
+    "sample": "all",
+    "first": "34_keg_08",
+    "second": "34_keg_09",
+    "target_difference": 0.21161989618365276,
+    "predictions": {
+      "movie": -0.026915248387143993,
+      "eeg": 0.23284397661113232,
+      "timing": 0.05091164322815432
+    },
+    "scores": {
+      "movie": 0.0,
+      "eeg": 1.0,
+      "timing": 1.0
+    }
+  },
+  {
+    "category": "34_keg",
+    "panel": "original",
+    "sample": "A",
+    "first": "34_keg_08",
+    "second": "34_keg_09",
+    "target_difference": 0.2157962242581276,
+    "predictions": {
+      "movie": -0.026915248387143993,
+      "eeg": 0.23284397661113232,
+      "timing": 0.05091164322815432
+    },
+    "scores": {
+      "movie": 0.0,
+      "eeg": 1.0,
+      "timing": 1.0
+    }
+  },
+  {
+    "category": "34_keg",
+    "panel": "original",
+    "sample": "B",
+    "first": "34_keg_08",
+    "second": "34_keg_09",
+    "target_difference": 0.20638543030682963,
+    "predictions": {
+      "movie": -0.026915248387143993,
+      "eeg": 0.23284397661113232,
+      "timing": 0.05091164322815432
+    },
+    "scores": {
+      "movie": 0.0,
+      "eeg": 1.0,
+      "timing": 1.0
+    }
+  },
+  {
+    "category": "34_keg",
+    "panel": "new",
+    "sample": "all",
+    "first": "34_keg_00",
+    "second": "34_keg_06",
+    "target_difference": 0.3083668045214597,
+    "predictions": {
+      "movie": 0.17848598485746364,
+      "eeg": 0.2858022398379482,
+      "timing": -0.042155284634409054
+    },
+    "scores": {
+      "movie": 1.0,
+      "eeg": 1.0,
+      "timing": 0.0
+    }
+  },
+  {
+    "category": "34_keg",
+    "panel": "new",
+    "sample": "A",
+    "first": "34_keg_00",
+    "second": "34_keg_06",
+    "target_difference": 0.301317279829183,
+    "predictions": {
+      "movie": 0.17848598485746364,
+      "eeg": 0.2858022398379482,
+      "timing": -0.042155284634409054
+    },
+    "scores": {
+      "movie": 1.0,
+      "eeg": 1.0,
+      "timing": 0.0
+    }
+  },
+  {
+    "category": "34_keg",
+    "panel": "new",
+    "sample": "B",
+    "first": "34_keg_00",
+    "second": "34_keg_06",
+    "target_difference": 0.31822923472292597,
+    "predictions": {
+      "movie": 0.17848598485746364,
+      "eeg": 0.2858022398379482,
+      "timing": -0.042155284634409054
+    },
+    "scores": {
+      "movie": 1.0,
+      "eeg": 1.0,
+      "timing": 0.0
+    }
+  },
+  {
+    "category": "35_key",
+    "panel": "original",
+    "sample": "all",
+    "first": "35_key_08",
+    "second": "35_key_09",
+    "target_difference": -0.3788644333372011,
+    "predictions": {
+      "movie": -0.10981009942583655,
+      "eeg": 0.6648937946243227,
+      "timing": -0.03840980267764133
+    },
+    "scores": {
+      "movie": 1.0,
+      "eeg": 0.0,
+      "timing": 1.0
+    }
+  },
+  {
+    "category": "35_key",
+    "panel": "original",
+    "sample": "A",
+    "first": "35_key_08",
+    "second": "35_key_09",
+    "target_difference": -0.3804397304087985,
+    "predictions": {
+      "movie": -0.10981009942583655,
+      "eeg": 0.6648937946243227,
+      "timing": -0.03840980267764133
+    },
+    "scores": {
+      "movie": 1.0,
+      "eeg": 0.0,
+      "timing": 1.0
+    }
+  },
+  {
+    "category": "35_key",
+    "panel": "original",
+    "sample": "B",
+    "first": "35_key_08",
+    "second": "35_key_09",
+    "target_difference": -0.37699563122419244,
+    "predictions": {
+      "movie": -0.10981009942583655,
+      "eeg": 0.6648937946243227,
+      "timing": -0.03840980267764133
+    },
+    "scores": {
+      "movie": 1.0,
+      "eeg": 0.0,
+      "timing": 1.0
+    }
+  },
+  {
+    "category": "35_key",
+    "panel": "new",
+    "sample": "all",
+    "first": "35_key_04",
+    "second": "35_key_06",
+    "target_difference": -0.052408708533324244,
+    "predictions": {
+      "movie": -0.18330819177627405,
+      "eeg": -0.004354011633755168,
+      "timing": -0.009074891188394574
+    },
+    "scores": {
+      "movie": 1.0,
+      "eeg": 1.0,
+      "timing": 1.0
+    }
+  },
+  {
+    "category": "35_key",
+    "panel": "new",
+    "sample": "A",
+    "first": "35_key_04",
+    "second": "35_key_06",
+    "target_difference": -0.052136132565596016,
+    "predictions": {
+      "movie": -0.18330819177627405,
+      "eeg": -0.004354011633755168,
+      "timing": -0.009074891188394574
+    },
+    "scores": {
+      "movie": 1.0,
+      "eeg": 1.0,
+      "timing": 1.0
+    }
+  },
+  {
+    "category": "35_key",
+    "panel": "new",
+    "sample": "B",
+    "first": "35_key_04",
+    "second": "35_key_06",
+    "target_difference": -0.05277412411683757,
+    "predictions": {
+      "movie": -0.18330819177627405,
+      "eeg": -0.004354011633755168,
+      "timing": -0.009074891188394574
+    },
+    "scores": {
+      "movie": 1.0,
+      "eeg": 1.0,
+      "timing": 1.0
+    }
+  },
+  {
+    "category": "36_kitten",
+    "panel": "original",
+    "sample": "all",
+    "first": "36_kitten_08",
+    "second": "36_kitten_09",
+    "target_difference": 0.12390113324747387,
+    "predictions": {
+      "movie": -0.14775505967523705,
+      "eeg": 0.36570968137674853,
+      "timing": 0.02701473251818956
+    },
+    "scores": {
+      "movie": 0.0,
+      "eeg": 1.0,
+      "timing": 1.0
+    }
+  },
+  {
+    "category": "36_kitten",
+    "panel": "original",
+    "sample": "A",
+    "first": "36_kitten_08",
+    "second": "36_kitten_09",
+    "target_difference": 0.1273531905963854,
+    "predictions": {
+      "movie": -0.14775505967523705,
+      "eeg": 0.36570968137674853,
+      "timing": 0.02701473251818956
+    },
+    "scores": {
+      "movie": 0.0,
+      "eeg": 1.0,
+      "timing": 1.0
+    }
+  },
+  {
+    "category": "36_kitten",
+    "panel": "original",
+    "sample": "B",
+    "first": "36_kitten_08",
+    "second": "36_kitten_09",
+    "target_difference": 0.1210738937284796,
+    "predictions": {
+      "movie": -0.14775505967523705,
+      "eeg": 0.36570968137674853,
+      "timing": 0.02701473251818956
+    },
+    "scores": {
+      "movie": 0.0,
+      "eeg": 1.0,
+      "timing": 1.0
+    }
+  },
+  {
+    "category": "36_kitten",
+    "panel": "new",
+    "sample": "all",
+    "first": "36_kitten_03",
+    "second": "36_kitten_05",
+    "target_difference": -0.009261873200325454,
+    "predictions": {
+      "movie": 0.07201436370443685,
+      "eeg": -0.2790923126654077,
+      "timing": 0.004246991177188482
+    },
+    "scores": {
+      "movie": 0.0,
+      "eeg": 1.0,
+      "timing": 0.0
+    }
+  },
+  {
+    "category": "36_kitten",
+    "panel": "new",
+    "sample": "A",
+    "first": "36_kitten_03",
+    "second": "36_kitten_05",
+    "target_difference": -0.025747350018033993,
+    "predictions": {
+      "movie": 0.07201436370443685,
+      "eeg": -0.2790923126654077,
+      "timing": 0.004246991177188482
+    },
+    "scores": {
+      "movie": 0.0,
+      "eeg": 1.0,
+      "timing": 0.0
+    }
+  },
+  {
+    "category": "36_kitten",
+    "panel": "new",
+    "sample": "B",
+    "first": "36_kitten_03",
+    "second": "36_kitten_05",
+    "target_difference": 0.0068592994743992275,
+    "predictions": {
+      "movie": 0.07201436370443685,
+      "eeg": -0.2790923126654077,
+      "timing": 0.004246991177188482
+    },
+    "scores": {
+      "movie": 1.0,
+      "eeg": 0.0,
+      "timing": 1.0
+    }
+  },
+  {
+    "category": "37_knife",
+    "panel": "original",
+    "sample": "all",
+    "first": "37_knife_08",
+    "second": "37_knife_09",
+    "target_difference": -0.10873970768211594,
+    "predictions": {
+      "movie": -0.03872217702054688,
+      "eeg": 0.1473875747443001,
+      "timing": -0.04193746012350216
+    },
+    "scores": {
+      "movie": 1.0,
+      "eeg": 0.0,
+      "timing": 1.0
+    }
+  },
+  {
+    "category": "37_knife",
+    "panel": "original",
+    "sample": "A",
+    "first": "37_knife_08",
+    "second": "37_knife_09",
+    "target_difference": -0.10119479605519777,
+    "predictions": {
+      "movie": -0.03872217702054688,
+      "eeg": 0.1473875747443001,
+      "timing": -0.04193746012350216
+    },
+    "scores": {
+      "movie": 1.0,
+      "eeg": 0.0,
+      "timing": 1.0
+    }
+  },
+  {
+    "category": "37_knife",
+    "panel": "original",
+    "sample": "B",
+    "first": "37_knife_08",
+    "second": "37_knife_09",
+    "target_difference": -0.11625321423619628,
+    "predictions": {
+      "movie": -0.03872217702054688,
+      "eeg": 0.1473875747443001,
+      "timing": -0.04193746012350216
+    },
+    "scores": {
+      "movie": 1.0,
+      "eeg": 0.0,
+      "timing": 1.0
+    }
+  },
+  {
+    "category": "37_knife",
+    "panel": "new",
+    "sample": "all",
+    "first": "37_knife_00",
+    "second": "37_knife_03",
+    "target_difference": 0.16216873407025445,
+    "predictions": {
+      "movie": -0.11507447859918657,
+      "eeg": 0.04385738081137716,
+      "timing": 0.018059240707162874
+    },
+    "scores": {
+      "movie": 0.0,
+      "eeg": 1.0,
+      "timing": 1.0
+    }
+  },
+  {
+    "category": "37_knife",
+    "panel": "new",
+    "sample": "A",
+    "first": "37_knife_00",
+    "second": "37_knife_03",
+    "target_difference": 0.1473361591115394,
+    "predictions": {
+      "movie": -0.11507447859918657,
+      "eeg": 0.04385738081137716,
+      "timing": 0.018059240707162874
+    },
+    "scores": {
+      "movie": 0.0,
+      "eeg": 1.0,
+      "timing": 1.0
+    }
+  },
+  {
+    "category": "37_knife",
+    "panel": "new",
+    "sample": "B",
+    "first": "37_knife_00",
+    "second": "37_knife_03",
+    "target_difference": 0.1767141504648002,
+    "predictions": {
+      "movie": -0.11507447859918657,
+      "eeg": 0.04385738081137716,
+      "timing": 0.018059240707162874
+    },
+    "scores": {
+      "movie": 0.0,
+      "eeg": 1.0,
+      "timing": 1.0
+    }
+  },
+  {
+    "category": "38_lampshade",
+    "panel": "original",
+    "sample": "all",
+    "first": "38_lampshade_08",
+    "second": "38_lampshade_09",
+    "target_difference": 0.3431514664122383,
+    "predictions": {
+      "movie": 0.1694658115120489,
+      "eeg": -0.05022705294607377,
+      "timing": -0.015074337713201645
+    },
+    "scores": {
+      "movie": 1.0,
+      "eeg": 0.0,
+      "timing": 0.0
+    }
+  },
+  {
+    "category": "38_lampshade",
+    "panel": "original",
+    "sample": "A",
+    "first": "38_lampshade_08",
+    "second": "38_lampshade_09",
+    "target_difference": 0.37426149107104545,
+    "predictions": {
+      "movie": 0.1694658115120489,
+      "eeg": -0.05022705294607377,
+      "timing": -0.015074337713201645
+    },
+    "scores": {
+      "movie": 1.0,
+      "eeg": 0.0,
+      "timing": 0.0
+    }
+  },
+  {
+    "category": "38_lampshade",
+    "panel": "original",
+    "sample": "B",
+    "first": "38_lampshade_08",
+    "second": "38_lampshade_09",
+    "target_difference": 0.3142017684800939,
+    "predictions": {
+      "movie": 0.1694658115120489,
+      "eeg": -0.05022705294607377,
+      "timing": -0.015074337713201645
+    },
+    "scores": {
+      "movie": 1.0,
+      "eeg": 0.0,
+      "timing": 0.0
+    }
+  },
+  {
+    "category": "38_lampshade",
+    "panel": "new",
+    "sample": "all",
+    "first": "38_lampshade_00",
+    "second": "38_lampshade_06",
+    "target_difference": 0.07120913666976103,
+    "predictions": {
+      "movie": 0.02225814863219701,
+      "eeg": 0.01744906835789574,
+      "timing": 0.014638125423228936
+    },
+    "scores": {
+      "movie": 1.0,
+      "eeg": 1.0,
+      "timing": 1.0
+    }
+  },
+  {
+    "category": "38_lampshade",
+    "panel": "new",
+    "sample": "A",
+    "first": "38_lampshade_00",
+    "second": "38_lampshade_06",
+    "target_difference": 0.08227416546606248,
+    "predictions": {
+      "movie": 0.02225814863219701,
+      "eeg": 0.01744906835789574,
+      "timing": 0.014638125423228936
+    },
+    "scores": {
+      "movie": 1.0,
+      "eeg": 1.0,
+      "timing": 1.0
+    }
+  },
+  {
+    "category": "38_lampshade",
+    "panel": "new",
+    "sample": "B",
+    "first": "38_lampshade_00",
+    "second": "38_lampshade_06",
+    "target_difference": 0.06310493078078272,
+    "predictions": {
+      "movie": 0.02225814863219701,
+      "eeg": 0.01744906835789574,
+      "timing": 0.014638125423228936
+    },
+    "scores": {
+      "movie": 1.0,
+      "eeg": 1.0,
+      "timing": 1.0
+    }
+  },
+  {
+    "category": "39_lightbulb",
+    "panel": "original",
+    "sample": "all",
+    "first": "39_lightbulb_08",
+    "second": "39_lightbulb_09",
+    "target_difference": -0.07766219028402077,
+    "predictions": {
+      "movie": 0.10416257277600299,
+      "eeg": -0.14262530636719997,
+      "timing": -0.023324115624112778
+    },
+    "scores": {
+      "movie": 0.0,
+      "eeg": 1.0,
+      "timing": 1.0
+    }
+  },
+  {
+    "category": "39_lightbulb",
+    "panel": "original",
+    "sample": "A",
+    "first": "39_lightbulb_08",
+    "second": "39_lightbulb_09",
+    "target_difference": -0.08698514207732366,
+    "predictions": {
+      "movie": 0.10416257277600299,
+      "eeg": -0.14262530636719997,
+      "timing": -0.023324115624112778
+    },
+    "scores": {
+      "movie": 0.0,
+      "eeg": 1.0,
+      "timing": 1.0
+    }
+  },
+  {
+    "category": "39_lightbulb",
+    "panel": "original",
+    "sample": "B",
+    "first": "39_lightbulb_08",
+    "second": "39_lightbulb_09",
+    "target_difference": -0.07355217996081165,
+    "predictions": {
+      "movie": 0.10416257277600299,
+      "eeg": -0.14262530636719997,
+      "timing": -0.023324115624112778
+    },
+    "scores": {
+      "movie": 0.0,
+      "eeg": 1.0,
+      "timing": 1.0
+    }
+  },
+  {
+    "category": "39_lightbulb",
+    "panel": "new",
+    "sample": "all",
+    "first": "39_lightbulb_01",
+    "second": "39_lightbulb_05",
+    "target_difference": -0.1973309319262988,
+    "predictions": {
+      "movie": -0.13601920337344417,
+      "eeg": -0.16951507615886138,
+      "timing": -0.023164258097858034
+    },
+    "scores": {
+      "movie": 1.0,
+      "eeg": 1.0,
+      "timing": 1.0
+    }
+  },
+  {
+    "category": "39_lightbulb",
+    "panel": "new",
+    "sample": "A",
+    "first": "39_lightbulb_01",
+    "second": "39_lightbulb_05",
+    "target_difference": -0.2127173781793703,
+    "predictions": {
+      "movie": -0.13601920337344417,
+      "eeg": -0.16951507615886138,
+      "timing": -0.023164258097858034
+    },
+    "scores": {
+      "movie": 1.0,
+      "eeg": 1.0,
+      "timing": 1.0
+    }
+  },
+  {
+    "category": "39_lightbulb",
+    "panel": "new",
+    "sample": "B",
+    "first": "39_lightbulb_01",
+    "second": "39_lightbulb_05",
+    "target_difference": -0.18520657260207984,
+    "predictions": {
+      "movie": -0.13601920337344417,
+      "eeg": -0.16951507615886138,
+      "timing": -0.023164258097858034
+    },
+    "scores": {
+      "movie": 1.0,
+      "eeg": 1.0,
+      "timing": 1.0
+    }
+  },
+  {
+    "category": "40_mallet",
+    "panel": "original",
+    "sample": "all",
+    "first": "40_mallet_08",
+    "second": "40_mallet_09",
+    "target_difference": -0.150428485638479,
+    "predictions": {
+      "movie": -0.10651884406397472,
+      "eeg": 0.1256033166677992,
+      "timing": -0.011064175959728978
+    },
+    "scores": {
+      "movie": 1.0,
+      "eeg": 0.0,
+      "timing": 1.0
+    }
+  },
+  {
+    "category": "40_mallet",
+    "panel": "original",
+    "sample": "A",
+    "first": "40_mallet_08",
+    "second": "40_mallet_09",
+    "target_difference": -0.15747066338723847,
+    "predictions": {
+      "movie": -0.10651884406397472,
+      "eeg": 0.1256033166677992,
+      "timing": -0.011064175959728978
+    },
+    "scores": {
+      "movie": 1.0,
+      "eeg": 0.0,
+      "timing": 1.0
+    }
+  },
+  {
+    "category": "40_mallet",
+    "panel": "original",
+    "sample": "B",
+    "first": "40_mallet_08",
+    "second": "40_mallet_09",
+    "target_difference": -0.14278032161701126,
+    "predictions": {
+      "movie": -0.10651884406397472,
+      "eeg": 0.1256033166677992,
+      "timing": -0.011064175959728978
+    },
+    "scores": {
+      "movie": 1.0,
+      "eeg": 0.0,
+      "timing": 1.0
+    }
+  },
+  {
+    "category": "40_mallet",
+    "panel": "new",
+    "sample": "all",
+    "first": "40_mallet_00",
+    "second": "40_mallet_04",
+    "target_difference": 0.23026121079439,
+    "predictions": {
+      "movie": 0.21977679819702878,
+      "eeg": -0.15524568049664525,
+      "timing": -0.0004329037712753033
+    },
+    "scores": {
+      "movie": 1.0,
+      "eeg": 0.0,
+      "timing": 0.0
+    }
+  },
+  {
+    "category": "40_mallet",
+    "panel": "new",
+    "sample": "A",
+    "first": "40_mallet_00",
+    "second": "40_mallet_04",
+    "target_difference": 0.25568296950653296,
+    "predictions": {
+      "movie": 0.21977679819702878,
+      "eeg": -0.15524568049664525,
+      "timing": -0.0004329037712753033
+    },
+    "scores": {
+      "movie": 1.0,
+      "eeg": 0.0,
+      "timing": 0.0
+    }
+  },
+  {
+    "category": "40_mallet",
+    "panel": "new",
+    "sample": "B",
+    "first": "40_mallet_00",
+    "second": "40_mallet_04",
+    "target_difference": 0.20492597097258236,
+    "predictions": {
+      "movie": 0.21977679819702878,
+      "eeg": -0.15524568049664525,
+      "timing": -0.0004329037712753033
+    },
+    "scores": {
+      "movie": 1.0,
+      "eeg": 0.0,
+      "timing": 0.0
+    }
+  },
+  {
+    "category": "42_microphone",
+    "panel": "original",
+    "sample": "all",
+    "first": "42_microphone_08",
+    "second": "42_microphone_09",
+    "target_difference": 0.46059120490445526,
+    "predictions": {
+      "movie": 0.24567587201050928,
+      "eeg": -0.31454220920623077,
+      "timing": -0.00952504711648335
+    },
+    "scores": {
+      "movie": 1.0,
+      "eeg": 0.0,
+      "timing": 0.0
+    }
+  },
+  {
+    "category": "42_microphone",
+    "panel": "original",
+    "sample": "A",
+    "first": "42_microphone_08",
+    "second": "42_microphone_09",
+    "target_difference": 0.44086349964062044,
+    "predictions": {
+      "movie": 0.24567587201050928,
+      "eeg": -0.31454220920623077,
+      "timing": -0.00952504711648335
+    },
+    "scores": {
+      "movie": 1.0,
+      "eeg": 0.0,
+      "timing": 0.0
+    }
+  },
+  {
+    "category": "42_microphone",
+    "panel": "original",
+    "sample": "B",
+    "first": "42_microphone_08",
+    "second": "42_microphone_09",
+    "target_difference": 0.46812593947910364,
+    "predictions": {
+      "movie": 0.24567587201050928,
+      "eeg": -0.31454220920623077,
+      "timing": -0.00952504711648335
+    },
+    "scores": {
+      "movie": 1.0,
+      "eeg": 0.0,
+      "timing": 0.0
+    }
+  },
+  {
+    "category": "42_microphone",
+    "panel": "new",
+    "sample": "all",
+    "first": "42_microphone_03",
+    "second": "42_microphone_05",
+    "target_difference": -0.21659744543191806,
+    "predictions": {
+      "movie": 0.0966207414676076,
+      "eeg": -0.23233693252523974,
+      "timing": 0.007749443472796518
+    },
+    "scores": {
+      "movie": 0.0,
+      "eeg": 1.0,
+      "timing": 0.0
+    }
+  },
+  {
+    "category": "42_microphone",
+    "panel": "new",
+    "sample": "A",
+    "first": "42_microphone_03",
+    "second": "42_microphone_05",
+    "target_difference": -0.2279037110466563,
+    "predictions": {
+      "movie": 0.0966207414676076,
+      "eeg": -0.23233693252523974,
+      "timing": 0.007749443472796518
+    },
+    "scores": {
+      "movie": 0.0,
+      "eeg": 1.0,
+      "timing": 0.0
+    }
+  },
+  {
+    "category": "42_microphone",
+    "panel": "new",
+    "sample": "B",
+    "first": "42_microphone_03",
+    "second": "42_microphone_05",
+    "target_difference": -0.20852535941935324,
+    "predictions": {
+      "movie": 0.0966207414676076,
+      "eeg": -0.23233693252523974,
+      "timing": 0.007749443472796518
+    },
+    "scores": {
+      "movie": 0.0,
+      "eeg": 1.0,
+      "timing": 0.0
+    }
+  },
+  {
+    "category": "43_motorcycle",
+    "panel": "original",
+    "sample": "all",
+    "first": "43_motorcycle_08",
+    "second": "43_motorcycle_09",
+    "target_difference": 0.03277608497768425,
+    "predictions": {
+      "movie": -0.024168199589343742,
+      "eeg": 0.09536833067013008,
+      "timing": 0.025364545788622583
+    },
+    "scores": {
+      "movie": 0.0,
+      "eeg": 1.0,
+      "timing": 1.0
+    }
+  },
+  {
+    "category": "43_motorcycle",
+    "panel": "original",
+    "sample": "A",
+    "first": "43_motorcycle_08",
+    "second": "43_motorcycle_09",
+    "target_difference": 0.02029465325903912,
+    "predictions": {
+      "movie": -0.024168199589343742,
+      "eeg": 0.09536833067013008,
+      "timing": 0.025364545788622583
+    },
+    "scores": {
+      "movie": 0.0,
+      "eeg": 1.0,
+      "timing": 1.0
+    }
+  },
+  {
+    "category": "43_motorcycle",
+    "panel": "original",
+    "sample": "B",
+    "first": "43_motorcycle_08",
+    "second": "43_motorcycle_09",
+    "target_difference": 0.044174841869608183,
+    "predictions": {
+      "movie": -0.024168199589343742,
+      "eeg": 0.09536833067013008,
+      "timing": 0.025364545788622583
+    },
+    "scores": {
+      "movie": 0.0,
+      "eeg": 1.0,
+      "timing": 1.0
+    }
+  },
+  {
+    "category": "43_motorcycle",
+    "panel": "new",
+    "sample": "all",
+    "first": "43_motorcycle_00",
+    "second": "43_motorcycle_01",
+    "target_difference": 0.17335705659789002,
+    "predictions": {
+      "movie": -0.17764767154839428,
+      "eeg": -0.18205875878115987,
+      "timing": -0.02449829404748128
+    },
+    "scores": {
+      "movie": 0.0,
+      "eeg": 0.0,
+      "timing": 0.0
+    }
+  },
+  {
+    "category": "43_motorcycle",
+    "panel": "new",
+    "sample": "A",
+    "first": "43_motorcycle_00",
+    "second": "43_motorcycle_01",
+    "target_difference": 0.17327897549984883,
+    "predictions": {
+      "movie": -0.17764767154839428,
+      "eeg": -0.18205875878115987,
+      "timing": -0.02449829404748128
+    },
+    "scores": {
+      "movie": 0.0,
+      "eeg": 0.0,
+      "timing": 0.0
+    }
+  },
+  {
+    "category": "43_motorcycle",
+    "panel": "new",
+    "sample": "B",
+    "first": "43_motorcycle_00",
+    "second": "43_motorcycle_01",
+    "target_difference": 0.17324987220426313,
+    "predictions": {
+      "movie": -0.17764767154839428,
+      "eeg": -0.18205875878115987,
+      "timing": -0.02449829404748128
+    },
+    "scores": {
+      "movie": 0.0,
+      "eeg": 0.0,
+      "timing": 0.0
+    }
+  },
+  {
+    "category": "44_mug",
+    "panel": "original",
+    "sample": "all",
+    "first": "44_mug_08",
+    "second": "44_mug_09",
+    "target_difference": 0.02714682269409459,
+    "predictions": {
+      "movie": 0.009201506634764095,
+      "eeg": 0.2921433311875481,
+      "timing": 0.011745451627527144
+    },
+    "scores": {
+      "movie": 1.0,
+      "eeg": 1.0,
+      "timing": 1.0
+    }
+  },
+  {
+    "category": "44_mug",
+    "panel": "original",
+    "sample": "A",
+    "first": "44_mug_08",
+    "second": "44_mug_09",
+    "target_difference": 0.036565348673163425,
+    "predictions": {
+      "movie": 0.009201506634764095,
+      "eeg": 0.2921433311875481,
+      "timing": 0.011745451627527144
+    },
+    "scores": {
+      "movie": 1.0,
+      "eeg": 1.0,
+      "timing": 1.0
+    }
+  },
+  {
+    "category": "44_mug",
+    "panel": "original",
+    "sample": "B",
+    "first": "44_mug_08",
+    "second": "44_mug_09",
+    "target_difference": 0.01495222809132174,
+    "predictions": {
+      "movie": 0.009201506634764095,
+      "eeg": 0.2921433311875481,
+      "timing": 0.011745451627527144
+    },
+    "scores": {
+      "movie": 1.0,
+      "eeg": 1.0,
+      "timing": 1.0
+    }
+  },
+  {
+    "category": "44_mug",
+    "panel": "new",
+    "sample": "all",
+    "first": "44_mug_01",
+    "second": "44_mug_04",
+    "target_difference": -0.03339484245256461,
+    "predictions": {
+      "movie": -0.19832658736754671,
+      "eeg": -0.40964093424007564,
+      "timing": 0.070511266456992
+    },
+    "scores": {
+      "movie": 1.0,
+      "eeg": 1.0,
+      "timing": 0.0
+    }
+  },
+  {
+    "category": "44_mug",
+    "panel": "new",
+    "sample": "A",
+    "first": "44_mug_01",
+    "second": "44_mug_04",
+    "target_difference": -0.04133787042328183,
+    "predictions": {
+      "movie": -0.19832658736754671,
+      "eeg": -0.40964093424007564,
+      "timing": 0.070511266456992
+    },
+    "scores": {
+      "movie": 1.0,
+      "eeg": 1.0,
+      "timing": 0.0
+    }
+  },
+  {
+    "category": "44_mug",
+    "panel": "new",
+    "sample": "B",
+    "first": "44_mug_01",
+    "second": "44_mug_04",
+    "target_difference": -0.02783404014186911,
+    "predictions": {
+      "movie": -0.19832658736754671,
+      "eeg": -0.40964093424007564,
+      "timing": 0.070511266456992
+    },
+    "scores": {
+      "movie": 1.0,
+      "eeg": 1.0,
+      "timing": 0.0
+    }
+  },
+  {
+    "category": "45_mushroom",
+    "panel": "original",
+    "sample": "all",
+    "first": "45_mushroom_08",
+    "second": "45_mushroom_09",
+    "target_difference": 0.2778839021613409,
+    "predictions": {
+      "movie": -0.1622831581280686,
+      "eeg": 0.08259036194210359,
+      "timing": -0.0255066162978168
+    },
+    "scores": {
+      "movie": 0.0,
+      "eeg": 1.0,
+      "timing": 0.0
+    }
+  },
+  {
+    "category": "45_mushroom",
+    "panel": "original",
+    "sample": "A",
+    "first": "45_mushroom_08",
+    "second": "45_mushroom_09",
+    "target_difference": 0.2512470886398969,
+    "predictions": {
+      "movie": -0.1622831581280686,
+      "eeg": 0.08259036194210359,
+      "timing": -0.0255066162978168
+    },
+    "scores": {
+      "movie": 0.0,
+      "eeg": 1.0,
+      "timing": 0.0
+    }
+  },
+  {
+    "category": "45_mushroom",
+    "panel": "original",
+    "sample": "B",
+    "first": "45_mushroom_08",
+    "second": "45_mushroom_09",
+    "target_difference": 0.2975150066310521,
+    "predictions": {
+      "movie": -0.1622831581280686,
+      "eeg": 0.08259036194210359,
+      "timing": -0.0255066162978168
+    },
+    "scores": {
+      "movie": 0.0,
+      "eeg": 1.0,
+      "timing": 0.0
+    }
+  },
+  {
+    "category": "45_mushroom",
+    "panel": "new",
+    "sample": "all",
+    "first": "45_mushroom_01",
+    "second": "45_mushroom_06",
+    "target_difference": -0.5090864055173766,
+    "predictions": {
+      "movie": -0.4203165567371222,
+      "eeg": -0.4642815808534419,
+      "timing": -0.0038874077302472184
+    },
+    "scores": {
+      "movie": 1.0,
+      "eeg": 1.0,
+      "timing": 1.0
+    }
+  },
+  {
+    "category": "45_mushroom",
+    "panel": "new",
+    "sample": "A",
+    "first": "45_mushroom_01",
+    "second": "45_mushroom_06",
+    "target_difference": -0.5023623503261457,
+    "predictions": {
+      "movie": -0.4203165567371222,
+      "eeg": -0.4642815808534419,
+      "timing": -0.0038874077302472184
+    },
+    "scores": {
+      "movie": 1.0,
+      "eeg": 1.0,
+      "timing": 1.0
+    }
+  },
+  {
+    "category": "45_mushroom",
+    "panel": "new",
+    "sample": "B",
+    "first": "45_mushroom_01",
+    "second": "45_mushroom_06",
+    "target_difference": -0.4985638456178889,
+    "predictions": {
+      "movie": -0.4203165567371222,
+      "eeg": -0.4642815808534419,
+      "timing": -0.0038874077302472184
+    },
+    "scores": {
+      "movie": 1.0,
+      "eeg": 1.0,
+      "timing": 1.0
+    }
+  },
+  {
+    "category": "47_pickup_truck",
+    "panel": "original",
+    "sample": "all",
+    "first": "47_pickup_truck_08",
+    "second": "47_pickup_truck_09",
+    "target_difference": 0.05017991461119131,
+    "predictions": {
+      "movie": 0.1283726443684327,
+      "eeg": 0.12317938756785221,
+      "timing": 0.0045945327334440955
+    },
+    "scores": {
+      "movie": 1.0,
+      "eeg": 1.0,
+      "timing": 1.0
+    }
+  },
+  {
+    "category": "47_pickup_truck",
+    "panel": "original",
+    "sample": "A",
+    "first": "47_pickup_truck_08",
+    "second": "47_pickup_truck_09",
+    "target_difference": 0.05323825295142759,
+    "predictions": {
+      "movie": 0.1283726443684327,
+      "eeg": 0.12317938756785221,
+      "timing": 0.0045945327334440955
+    },
+    "scores": {
+      "movie": 1.0,
+      "eeg": 1.0,
+      "timing": 1.0
+    }
+  },
+  {
+    "category": "47_pickup_truck",
+    "panel": "original",
+    "sample": "B",
+    "first": "47_pickup_truck_08",
+    "second": "47_pickup_truck_09",
+    "target_difference": 0.04693086425618609,
+    "predictions": {
+      "movie": 0.1283726443684327,
+      "eeg": 0.12317938756785221,
+      "timing": 0.0045945327334440955
+    },
+    "scores": {
+      "movie": 1.0,
+      "eeg": 1.0,
+      "timing": 1.0
+    }
+  },
+  {
+    "category": "47_pickup_truck",
+    "panel": "new",
+    "sample": "all",
+    "first": "47_pickup_truck_00",
+    "second": "47_pickup_truck_01",
+    "target_difference": -0.1962757252322227,
+    "predictions": {
+      "movie": -0.08506044934178117,
+      "eeg": -0.10667931327634775,
+      "timing": 0.009351554289506818
+    },
+    "scores": {
+      "movie": 1.0,
+      "eeg": 1.0,
+      "timing": 0.0
+    }
+  },
+  {
+    "category": "47_pickup_truck",
+    "panel": "new",
+    "sample": "A",
+    "first": "47_pickup_truck_00",
+    "second": "47_pickup_truck_01",
+    "target_difference": -0.20392513682467744,
+    "predictions": {
+      "movie": -0.08506044934178117,
+      "eeg": -0.10667931327634775,
+      "timing": 0.009351554289506818
+    },
+    "scores": {
+      "movie": 1.0,
+      "eeg": 1.0,
+      "timing": 0.0
+    }
+  },
+  {
+    "category": "47_pickup_truck",
+    "panel": "new",
+    "sample": "B",
+    "first": "47_pickup_truck_00",
+    "second": "47_pickup_truck_01",
+    "target_difference": -0.18817137366661568,
+    "predictions": {
+      "movie": -0.08506044934178117,
+      "eeg": -0.10667931327634775,
+      "timing": 0.009351554289506818
+    },
+    "scores": {
+      "movie": 1.0,
+      "eeg": 1.0,
+      "timing": 0.0
+    }
+  },
+  {
+    "category": "48_pillow",
+    "panel": "original",
+    "sample": "all",
+    "first": "48_pillow_08",
+    "second": "48_pillow_09",
+    "target_difference": -0.1484373898694491,
+    "predictions": {
+      "movie": -0.2985428831216088,
+      "eeg": -0.06966982610212533,
+      "timing": 0.011277466951802395
+    },
+    "scores": {
+      "movie": 1.0,
+      "eeg": 1.0,
+      "timing": 0.0
+    }
+  },
+  {
+    "category": "48_pillow",
+    "panel": "original",
+    "sample": "A",
+    "first": "48_pillow_08",
+    "second": "48_pillow_09",
+    "target_difference": -0.1455372443159721,
+    "predictions": {
+      "movie": -0.2985428831216088,
+      "eeg": -0.06966982610212533,
+      "timing": 0.011277466951802395
+    },
+    "scores": {
+      "movie": 1.0,
+      "eeg": 1.0,
+      "timing": 0.0
+    }
+  },
+  {
+    "category": "48_pillow",
+    "panel": "original",
+    "sample": "B",
+    "first": "48_pillow_08",
+    "second": "48_pillow_09",
+    "target_difference": -0.1507953846052179,
+    "predictions": {
+      "movie": -0.2985428831216088,
+      "eeg": -0.06966982610212533,
+      "timing": 0.011277466951802395
+    },
+    "scores": {
+      "movie": 1.0,
+      "eeg": 1.0,
+      "timing": 0.0
+    }
+  },
+  {
+    "category": "48_pillow",
+    "panel": "new",
+    "sample": "all",
+    "first": "48_pillow_01",
+    "second": "48_pillow_02",
+    "target_difference": -0.017062590176408068,
+    "predictions": {
+      "movie": 0.23125230289317855,
+      "eeg": -0.05278216935852863,
+      "timing": 0.033245217064704034
+    },
+    "scores": {
+      "movie": 0.0,
+      "eeg": 1.0,
+      "timing": 0.0
+    }
+  },
+  {
+    "category": "48_pillow",
+    "panel": "new",
+    "sample": "A",
+    "first": "48_pillow_01",
+    "second": "48_pillow_02",
+    "target_difference": -0.01522819605907716,
+    "predictions": {
+      "movie": 0.23125230289317855,
+      "eeg": -0.05278216935852863,
+      "timing": 0.033245217064704034
+    },
+    "scores": {
+      "movie": 0.0,
+      "eeg": 1.0,
+      "timing": 0.0
+    }
+  },
+  {
+    "category": "48_pillow",
+    "panel": "new",
+    "sample": "B",
+    "first": "48_pillow_01",
+    "second": "48_pillow_02",
+    "target_difference": -0.016616274185474716,
+    "predictions": {
+      "movie": 0.23125230289317855,
+      "eeg": -0.05278216935852863,
+      "timing": 0.033245217064704034
+    },
+    "scores": {
+      "movie": 0.0,
+      "eeg": 1.0,
+      "timing": 0.0
+    }
+  },
+  {
+    "category": "49_pliers",
+    "panel": "original",
+    "sample": "all",
+    "first": "49_pliers_08",
+    "second": "49_pliers_09",
+    "target_difference": 0.42927170254846436,
+    "predictions": {
+      "movie": -0.016944612550721612,
+      "eeg": -0.4898926488237717,
+      "timing": 0.01286425151329262
+    },
+    "scores": {
+      "movie": 0.0,
+      "eeg": 0.0,
+      "timing": 1.0
+    }
+  },
+  {
+    "category": "49_pliers",
+    "panel": "original",
+    "sample": "A",
+    "first": "49_pliers_08",
+    "second": "49_pliers_09",
+    "target_difference": 0.39646960638026396,
+    "predictions": {
+      "movie": -0.016944612550721612,
+      "eeg": -0.4898926488237717,
+      "timing": 0.01286425151329262
+    },
+    "scores": {
+      "movie": 0.0,
+      "eeg": 0.0,
+      "timing": 1.0
+    }
+  },
+  {
+    "category": "49_pliers",
+    "panel": "original",
+    "sample": "B",
+    "first": "49_pliers_08",
+    "second": "49_pliers_09",
+    "target_difference": 0.4640927791233129,
+    "predictions": {
+      "movie": -0.016944612550721612,
+      "eeg": -0.4898926488237717,
+      "timing": 0.01286425151329262
+    },
+    "scores": {
+      "movie": 0.0,
+      "eeg": 0.0,
+      "timing": 1.0
+    }
+  },
+  {
+    "category": "49_pliers",
+    "panel": "new",
+    "sample": "all",
+    "first": "49_pliers_01",
+    "second": "49_pliers_06",
+    "target_difference": -0.3922186753440501,
+    "predictions": {
+      "movie": -0.021430463765626927,
+      "eeg": 0.16904336184625912,
+      "timing": -0.05496060602772063
+    },
+    "scores": {
+      "movie": 1.0,
+      "eeg": 0.0,
+      "timing": 1.0
+    }
+  },
+  {
+    "category": "49_pliers",
+    "panel": "new",
+    "sample": "A",
+    "first": "49_pliers_01",
+    "second": "49_pliers_06",
+    "target_difference": -0.4065576572519367,
+    "predictions": {
+      "movie": -0.021430463765626927,
+      "eeg": 0.16904336184625912,
+      "timing": -0.05496060602772063
+    },
+    "scores": {
+      "movie": 1.0,
+      "eeg": 0.0,
+      "timing": 1.0
+    }
+  },
+  {
+    "category": "49_pliers",
+    "panel": "new",
+    "sample": "B",
+    "first": "49_pliers_01",
+    "second": "49_pliers_06",
+    "target_difference": -0.3784496751026898,
+    "predictions": {
+      "movie": -0.021430463765626927,
+      "eeg": 0.16904336184625912,
+      "timing": -0.05496060602772063
+    },
+    "scores": {
+      "movie": 1.0,
+      "eeg": 0.0,
+      "timing": 1.0
+    }
+  },
+  {
+    "category": "50_pottery",
+    "panel": "original",
+    "sample": "all",
+    "first": "50_pottery_08",
+    "second": "50_pottery_09",
+    "target_difference": -0.10524487655447759,
+    "predictions": {
+      "movie": -0.13577159155245286,
+      "eeg": -0.2188797280096916,
+      "timing": -0.03489370575151375
+    },
+    "scores": {
+      "movie": 1.0,
+      "eeg": 1.0,
+      "timing": 1.0
+    }
+  },
+  {
+    "category": "50_pottery",
+    "panel": "original",
+    "sample": "A",
+    "first": "50_pottery_08",
+    "second": "50_pottery_09",
+    "target_difference": -0.09327786456090106,
+    "predictions": {
+      "movie": -0.13577159155245286,
+      "eeg": -0.2188797280096916,
+      "timing": -0.03489370575151375
+    },
+    "scores": {
+      "movie": 1.0,
+      "eeg": 1.0,
+      "timing": 1.0
+    }
+  },
+  {
+    "category": "50_pottery",
+    "panel": "original",
+    "sample": "B",
+    "first": "50_pottery_08",
+    "second": "50_pottery_09",
+    "target_difference": -0.11422510832886555,
+    "predictions": {
+      "movie": -0.13577159155245286,
+      "eeg": -0.2188797280096916,
+      "timing": -0.03489370575151375
+    },
+    "scores": {
+      "movie": 1.0,
+      "eeg": 1.0,
+      "timing": 1.0
+    }
+  },
+  {
+    "category": "50_pottery",
+    "panel": "new",
+    "sample": "all",
+    "first": "50_pottery_01",
+    "second": "50_pottery_06",
+    "target_difference": 0.49347956620267275,
+    "predictions": {
+      "movie": -0.005885369997577175,
+      "eeg": -0.06017935323533667,
+      "timing": 0.02959627465741321
+    },
+    "scores": {
+      "movie": 0.0,
+      "eeg": 0.0,
+      "timing": 1.0
+    }
+  },
+  {
+    "category": "50_pottery",
+    "panel": "new",
+    "sample": "A",
+    "first": "50_pottery_01",
+    "second": "50_pottery_06",
+    "target_difference": 0.4764067912791064,
+    "predictions": {
+      "movie": -0.005885369997577175,
+      "eeg": -0.06017935323533667,
+      "timing": 0.02959627465741321
+    },
+    "scores": {
+      "movie": 0.0,
+      "eeg": 0.0,
+      "timing": 1.0
+    }
+  },
+  {
+    "category": "50_pottery",
+    "panel": "new",
+    "sample": "B",
+    "first": "50_pottery_01",
+    "second": "50_pottery_06",
+    "target_difference": 0.4820404476516117,
+    "predictions": {
+      "movie": -0.005885369997577175,
+      "eeg": -0.06017935323533667,
+      "timing": 0.02959627465741321
+    },
+    "scores": {
+      "movie": 0.0,
+      "eeg": 0.0,
+      "timing": 1.0
+    }
+  },
+  {
+    "category": "51_race_car",
+    "panel": "original",
+    "sample": "all",
+    "first": "51_race_car_08",
+    "second": "51_race_car_09",
+    "target_difference": 0.17018807449029338,
+    "predictions": {
+      "movie": -0.015158022946754453,
+      "eeg": -0.2806484172997754,
+      "timing": 0.014679332224658614
+    },
+    "scores": {
+      "movie": 0.0,
+      "eeg": 0.0,
+      "timing": 1.0
+    }
+  },
+  {
+    "category": "51_race_car",
+    "panel": "original",
+    "sample": "A",
+    "first": "51_race_car_08",
+    "second": "51_race_car_09",
+    "target_difference": 0.17250490161547827,
+    "predictions": {
+      "movie": -0.015158022946754453,
+      "eeg": -0.2806484172997754,
+      "timing": 0.014679332224658614
+    },
+    "scores": {
+      "movie": 0.0,
+      "eeg": 0.0,
+      "timing": 1.0
+    }
+  },
+  {
+    "category": "51_race_car",
+    "panel": "original",
+    "sample": "B",
+    "first": "51_race_car_08",
+    "second": "51_race_car_09",
+    "target_difference": 0.16869841384260909,
+    "predictions": {
+      "movie": -0.015158022946754453,
+      "eeg": -0.2806484172997754,
+      "timing": 0.014679332224658614
+    },
+    "scores": {
+      "movie": 0.0,
+      "eeg": 0.0,
+      "timing": 1.0
+    }
+  },
+  {
+    "category": "51_race_car",
+    "panel": "new",
+    "sample": "all",
+    "first": "51_race_car_03",
+    "second": "51_race_car_06",
+    "target_difference": -0.09969122923283413,
+    "predictions": {
+      "movie": -0.05926973219455903,
+      "eeg": 0.5860331676891279,
+      "timing": 0.008701792386476809
+    },
+    "scores": {
+      "movie": 1.0,
+      "eeg": 0.0,
+      "timing": 0.0
+    }
+  },
+  {
+    "category": "51_race_car",
+    "panel": "new",
+    "sample": "A",
+    "first": "51_race_car_03",
+    "second": "51_race_car_06",
+    "target_difference": -0.10387421885423831,
+    "predictions": {
+      "movie": -0.05926973219455903,
+      "eeg": 0.5860331676891279,
+      "timing": 0.008701792386476809
+    },
+    "scores": {
+      "movie": 1.0,
+      "eeg": 0.0,
+      "timing": 0.0
+    }
+  },
+  {
+    "category": "51_race_car",
+    "panel": "new",
+    "sample": "B",
+    "first": "51_race_car_03",
+    "second": "51_race_car_06",
+    "target_difference": -0.09521029894528832,
+    "predictions": {
+      "movie": -0.05926973219455903,
+      "eeg": 0.5860331676891279,
+      "timing": 0.008701792386476809
+    },
+    "scores": {
+      "movie": 1.0,
+      "eeg": 0.0,
+      "timing": 0.0
+    }
+  },
+  {
+    "category": "52_ring",
+    "panel": "original",
+    "sample": "all",
+    "first": "52_ring_08",
+    "second": "52_ring_09",
+    "target_difference": -0.26351757864898423,
+    "predictions": {
+      "movie": 0.12499362822737617,
+      "eeg": 0.29945165669244145,
+      "timing": 0.04176993249914314
+    },
+    "scores": {
+      "movie": 0.0,
+      "eeg": 0.0,
+      "timing": 0.0
+    }
+  },
+  {
+    "category": "52_ring",
+    "panel": "original",
+    "sample": "A",
+    "first": "52_ring_08",
+    "second": "52_ring_09",
+    "target_difference": -0.2628796861478989,
+    "predictions": {
+      "movie": 0.12499362822737617,
+      "eeg": 0.29945165669244145,
+      "timing": 0.04176993249914314
+    },
+    "scores": {
+      "movie": 0.0,
+      "eeg": 0.0,
+      "timing": 0.0
+    }
+  },
+  {
+    "category": "52_ring",
+    "panel": "original",
+    "sample": "B",
+    "first": "52_ring_08",
+    "second": "52_ring_09",
+    "target_difference": -0.255578903128688,
+    "predictions": {
+      "movie": 0.12499362822737617,
+      "eeg": 0.29945165669244145,
+      "timing": 0.04176993249914314
+    },
+    "scores": {
+      "movie": 0.0,
+      "eeg": 0.0,
+      "timing": 0.0
+    }
+  },
+  {
+    "category": "52_ring",
+    "panel": "new",
+    "sample": "all",
+    "first": "52_ring_03",
+    "second": "52_ring_06",
+    "target_difference": 0.26571925804336294,
+    "predictions": {
+      "movie": 0.42779152324790276,
+      "eeg": -0.6171726427077335,
+      "timing": 0.009350624595634564
+    },
+    "scores": {
+      "movie": 1.0,
+      "eeg": 0.0,
+      "timing": 1.0
+    }
+  },
+  {
+    "category": "52_ring",
+    "panel": "new",
+    "sample": "A",
+    "first": "52_ring_03",
+    "second": "52_ring_06",
+    "target_difference": 0.2546591533463393,
+    "predictions": {
+      "movie": 0.42779152324790276,
+      "eeg": -0.6171726427077335,
+      "timing": 0.009350624595634564
+    },
+    "scores": {
+      "movie": 1.0,
+      "eeg": 0.0,
+      "timing": 1.0
+    }
+  },
+  {
+    "category": "52_ring",
+    "panel": "new",
+    "sample": "B",
+    "first": "52_ring_03",
+    "second": "52_ring_06",
+    "target_difference": 0.27383351754676094,
+    "predictions": {
+      "movie": 0.42779152324790276,
+      "eeg": -0.6171726427077335,
+      "timing": 0.009350624595634564
+    },
+    "scores": {
+      "movie": 1.0,
+      "eeg": 0.0,
+      "timing": 1.0
+    }
+  },
+  {
+    "category": "53_shark",
+    "panel": "original",
+    "sample": "all",
+    "first": "53_shark_08",
+    "second": "53_shark_09",
+    "target_difference": 0.02099717114926336,
+    "predictions": {
+      "movie": 0.004935906539935538,
+      "eeg": 0.23000279873376295,
+      "timing": 0.018873138191778806
+    },
+    "scores": {
+      "movie": 1.0,
+      "eeg": 1.0,
+      "timing": 1.0
+    }
+  },
+  {
+    "category": "53_shark",
+    "panel": "original",
+    "sample": "A",
+    "first": "53_shark_08",
+    "second": "53_shark_09",
+    "target_difference": 0.016266919349331888,
+    "predictions": {
+      "movie": 0.004935906539935538,
+      "eeg": 0.23000279873376295,
+      "timing": 0.018873138191778806
+    },
+    "scores": {
+      "movie": 1.0,
+      "eeg": 1.0,
+      "timing": 1.0
+    }
+  },
+  {
+    "category": "53_shark",
+    "panel": "original",
+    "sample": "B",
+    "first": "53_shark_08",
+    "second": "53_shark_09",
+    "target_difference": 0.029218386991953782,
+    "predictions": {
+      "movie": 0.004935906539935538,
+      "eeg": 0.23000279873376295,
+      "timing": 0.018873138191778806
+    },
+    "scores": {
+      "movie": 1.0,
+      "eeg": 1.0,
+      "timing": 1.0
+    }
+  },
+  {
+    "category": "53_shark",
+    "panel": "new",
+    "sample": "all",
+    "first": "53_shark_00",
+    "second": "53_shark_01",
+    "target_difference": -0.7533653453683694,
+    "predictions": {
+      "movie": -0.25328707313856524,
+      "eeg": -0.20696682174499476,
+      "timing": -0.006903912788152602
+    },
+    "scores": {
+      "movie": 1.0,
+      "eeg": 1.0,
+      "timing": 1.0
+    }
+  },
+  {
+    "category": "53_shark",
+    "panel": "new",
+    "sample": "A",
+    "first": "53_shark_00",
+    "second": "53_shark_01",
+    "target_difference": -0.7488989257390415,
+    "predictions": {
+      "movie": -0.25328707313856524,
+      "eeg": -0.20696682174499476,
+      "timing": -0.006903912788152602
+    },
+    "scores": {
+      "movie": 1.0,
+      "eeg": 1.0,
+      "timing": 1.0
+    }
+  },
+  {
+    "category": "53_shark",
+    "panel": "new",
+    "sample": "B",
+    "first": "53_shark_00",
+    "second": "53_shark_01",
+    "target_difference": -0.757471388398169,
+    "predictions": {
+      "movie": -0.25328707313856524,
+      "eeg": -0.20696682174499476,
+      "timing": -0.006903912788152602
+    },
+    "scores": {
+      "movie": 1.0,
+      "eeg": 1.0,
+      "timing": 1.0
+    }
+  },
+  {
+    "category": "54_shield",
+    "panel": "original",
+    "sample": "all",
+    "first": "54_shield_08",
+    "second": "54_shield_09",
+    "target_difference": 0.2712001400276111,
+    "predictions": {
+      "movie": 0.15919902558568122,
+      "eeg": 0.30229625129678384,
+      "timing": -0.0029293600301157747
+    },
+    "scores": {
+      "movie": 1.0,
+      "eeg": 1.0,
+      "timing": 0.0
+    }
+  },
+  {
+    "category": "54_shield",
+    "panel": "original",
+    "sample": "A",
+    "first": "54_shield_08",
+    "second": "54_shield_09",
+    "target_difference": 0.26626037471382663,
+    "predictions": {
+      "movie": 0.15919902558568122,
+      "eeg": 0.30229625129678384,
+      "timing": -0.0029293600301157747
+    },
+    "scores": {
+      "movie": 1.0,
+      "eeg": 1.0,
+      "timing": 0.0
+    }
+  },
+  {
+    "category": "54_shield",
+    "panel": "original",
+    "sample": "B",
+    "first": "54_shield_08",
+    "second": "54_shield_09",
+    "target_difference": 0.2748020435643655,
+    "predictions": {
+      "movie": 0.15919902558568122,
+      "eeg": 0.30229625129678384,
+      "timing": -0.0029293600301157747
+    },
+    "scores": {
+      "movie": 1.0,
+      "eeg": 1.0,
+      "timing": 0.0
+    }
+  },
+  {
+    "category": "54_shield",
+    "panel": "new",
+    "sample": "all",
+    "first": "54_shield_03",
+    "second": "54_shield_05",
+    "target_difference": 0.14875054286284758,
+    "predictions": {
+      "movie": 0.3178860469837131,
+      "eeg": 0.12026576358583332,
+      "timing": -0.0140077491732051
+    },
+    "scores": {
+      "movie": 1.0,
+      "eeg": 1.0,
+      "timing": 0.0
+    }
+  },
+  {
+    "category": "54_shield",
+    "panel": "new",
+    "sample": "A",
+    "first": "54_shield_03",
+    "second": "54_shield_05",
+    "target_difference": 0.14186677944775353,
+    "predictions": {
+      "movie": 0.3178860469837131,
+      "eeg": 0.12026576358583332,
+      "timing": -0.0140077491732051
+    },
+    "scores": {
+      "movie": 1.0,
+      "eeg": 1.0,
+      "timing": 0.0
+    }
+  },
+  {
+    "category": "54_shield",
+    "panel": "new",
+    "sample": "B",
+    "first": "54_shield_03",
+    "second": "54_shield_05",
+    "target_difference": 0.15617328464964214,
+    "predictions": {
+      "movie": 0.3178860469837131,
+      "eeg": 0.12026576358583332,
+      "timing": -0.0140077491732051
+    },
+    "scores": {
+      "movie": 1.0,
+      "eeg": 1.0,
+      "timing": 0.0
+    }
+  },
+  {
+    "category": "55_shoe",
+    "panel": "original",
+    "sample": "all",
+    "first": "55_shoe_08",
+    "second": "55_shoe_09",
+    "target_difference": 0.6736745267392109,
+    "predictions": {
+      "movie": -0.155858776049189,
+      "eeg": -2.872967864536724e-05,
+      "timing": -0.01642360590226255
+    },
+    "scores": {
+      "movie": 0.0,
+      "eeg": 0.0,
+      "timing": 0.0
+    }
+  },
+  {
+    "category": "55_shoe",
+    "panel": "original",
+    "sample": "A",
+    "first": "55_shoe_08",
+    "second": "55_shoe_09",
+    "target_difference": 0.6741542085328498,
+    "predictions": {
+      "movie": -0.155858776049189,
+      "eeg": -2.872967864536724e-05,
+      "timing": -0.01642360590226255
+    },
+    "scores": {
+      "movie": 0.0,
+      "eeg": 0.0,
+      "timing": 0.0
+    }
+  },
+  {
+    "category": "55_shoe",
+    "panel": "original",
+    "sample": "B",
+    "first": "55_shoe_08",
+    "second": "55_shoe_09",
+    "target_difference": 0.6680960691615758,
+    "predictions": {
+      "movie": -0.155858776049189,
+      "eeg": -2.872967864536724e-05,
+      "timing": -0.01642360590226255
+    },
+    "scores": {
+      "movie": 0.0,
+      "eeg": 0.0,
+      "timing": 0.0
+    }
+  },
+  {
+    "category": "55_shoe",
+    "panel": "new",
+    "sample": "all",
+    "first": "55_shoe_00",
+    "second": "55_shoe_04",
+    "target_difference": -0.005052673794571194,
+    "predictions": {
+      "movie": -0.07580511848120594,
+      "eeg": -0.18133797883454045,
+      "timing": 0.02970220282786694
+    },
+    "scores": {
+      "movie": 1.0,
+      "eeg": 1.0,
+      "timing": 0.0
+    }
+  },
+  {
+    "category": "55_shoe",
+    "panel": "new",
+    "sample": "A",
+    "first": "55_shoe_00",
+    "second": "55_shoe_04",
+    "target_difference": 0.01126991998636151,
+    "predictions": {
+      "movie": -0.07580511848120594,
+      "eeg": -0.18133797883454045,
+      "timing": 0.02970220282786694
+    },
+    "scores": {
+      "movie": 0.0,
+      "eeg": 0.0,
+      "timing": 1.0
+    }
+  },
+  {
+    "category": "55_shoe",
+    "panel": "new",
+    "sample": "B",
+    "first": "55_shoe_00",
+    "second": "55_shoe_04",
+    "target_difference": -0.020820108096237355,
+    "predictions": {
+      "movie": -0.07580511848120594,
+      "eeg": -0.18133797883454045,
+      "timing": 0.02970220282786694
+    },
+    "scores": {
+      "movie": 1.0,
+      "eeg": 1.0,
+      "timing": 0.0
+    }
+  },
+  {
+    "category": "56_skateboard",
+    "panel": "original",
+    "sample": "all",
+    "first": "56_skateboard_08",
+    "second": "56_skateboard_09",
+    "target_difference": 0.23074570497585145,
+    "predictions": {
+      "movie": 0.06588534220094061,
+      "eeg": 0.48764060144214055,
+      "timing": -0.009773688497116378
+    },
+    "scores": {
+      "movie": 1.0,
+      "eeg": 1.0,
+      "timing": 0.0
+    }
+  },
+  {
+    "category": "56_skateboard",
+    "panel": "original",
+    "sample": "A",
+    "first": "56_skateboard_08",
+    "second": "56_skateboard_09",
+    "target_difference": 0.22602186906627564,
+    "predictions": {
+      "movie": 0.06588534220094061,
+      "eeg": 0.48764060144214055,
+      "timing": -0.009773688497116378
+    },
+    "scores": {
+      "movie": 1.0,
+      "eeg": 1.0,
+      "timing": 0.0
+    }
+  },
+  {
+    "category": "56_skateboard",
+    "panel": "original",
+    "sample": "B",
+    "first": "56_skateboard_08",
+    "second": "56_skateboard_09",
+    "target_difference": 0.23593783896542475,
+    "predictions": {
+      "movie": 0.06588534220094061,
+      "eeg": 0.48764060144214055,
+      "timing": -0.009773688497116378
+    },
+    "scores": {
+      "movie": 1.0,
+      "eeg": 1.0,
+      "timing": 0.0
+    }
+  },
+  {
+    "category": "56_skateboard",
+    "panel": "new",
+    "sample": "all",
+    "first": "56_skateboard_02",
+    "second": "56_skateboard_04",
+    "target_difference": 0.29041125252561617,
+    "predictions": {
+      "movie": 0.013551733683387836,
+      "eeg": 0.21870886305403808,
+      "timing": -0.009062014846794012
+    },
+    "scores": {
+      "movie": 1.0,
+      "eeg": 1.0,
+      "timing": 0.0
+    }
+  },
+  {
+    "category": "56_skateboard",
+    "panel": "new",
+    "sample": "A",
+    "first": "56_skateboard_02",
+    "second": "56_skateboard_04",
+    "target_difference": 0.28937881895923767,
+    "predictions": {
+      "movie": 0.013551733683387836,
+      "eeg": 0.21870886305403808,
+      "timing": -0.009062014846794012
+    },
+    "scores": {
+      "movie": 1.0,
+      "eeg": 1.0,
+      "timing": 0.0
+    }
+  },
+  {
+    "category": "56_skateboard",
+    "panel": "new",
+    "sample": "B",
+    "first": "56_skateboard_02",
+    "second": "56_skateboard_04",
+    "target_difference": 0.29141209855174544,
+    "predictions": {
+      "movie": 0.013551733683387836,
+      "eeg": 0.21870886305403808,
+      "timing": -0.009062014846794012
+    },
+    "scores": {
+      "movie": 1.0,
+      "eeg": 1.0,
+      "timing": 0.0
+    }
+  },
+  {
+    "category": "57_snowman",
+    "panel": "original",
+    "sample": "all",
+    "first": "57_snowman_08",
+    "second": "57_snowman_09",
+    "target_difference": -0.39037163513194406,
+    "predictions": {
+      "movie": -0.019126539870879318,
+      "eeg": -0.2884055033338869,
+      "timing": 0.03759078308879076
+    },
+    "scores": {
+      "movie": 1.0,
+      "eeg": 1.0,
+      "timing": 0.0
+    }
+  },
+  {
+    "category": "57_snowman",
+    "panel": "original",
+    "sample": "A",
+    "first": "57_snowman_08",
+    "second": "57_snowman_09",
+    "target_difference": -0.38326680818722036,
+    "predictions": {
+      "movie": -0.019126539870879318,
+      "eeg": -0.2884055033338869,
+      "timing": 0.03759078308879076
+    },
+    "scores": {
+      "movie": 1.0,
+      "eeg": 1.0,
+      "timing": 0.0
+    }
+  },
+  {
+    "category": "57_snowman",
+    "panel": "original",
+    "sample": "B",
+    "first": "57_snowman_08",
+    "second": "57_snowman_09",
+    "target_difference": -0.3981438726402925,
+    "predictions": {
+      "movie": -0.019126539870879318,
+      "eeg": -0.2884055033338869,
+      "timing": 0.03759078308879076
+    },
+    "scores": {
+      "movie": 1.0,
+      "eeg": 1.0,
+      "timing": 0.0
+    }
+  },
+  {
+    "category": "57_snowman",
+    "panel": "new",
+    "sample": "all",
+    "first": "57_snowman_01",
+    "second": "57_snowman_06",
+    "target_difference": -0.3146777685544657,
+    "predictions": {
+      "movie": -0.13293660523666628,
+      "eeg": -0.09347203694329227,
+      "timing": -0.009624705571993814
+    },
+    "scores": {
+      "movie": 1.0,
+      "eeg": 1.0,
+      "timing": 1.0
+    }
+  },
+  {
+    "category": "57_snowman",
+    "panel": "new",
+    "sample": "A",
+    "first": "57_snowman_01",
+    "second": "57_snowman_06",
+    "target_difference": -0.30981630536128335,
+    "predictions": {
+      "movie": -0.13293660523666628,
+      "eeg": -0.09347203694329227,
+      "timing": -0.009624705571993814
+    },
+    "scores": {
+      "movie": 1.0,
+      "eeg": 1.0,
+      "timing": 1.0
+    }
+  },
+  {
+    "category": "57_snowman",
+    "panel": "new",
+    "sample": "B",
+    "first": "57_snowman_01",
+    "second": "57_snowman_06",
+    "target_difference": -0.31917939401437556,
+    "predictions": {
+      "movie": -0.13293660523666628,
+      "eeg": -0.09347203694329227,
+      "timing": -0.009624705571993814
+    },
+    "scores": {
+      "movie": 1.0,
+      "eeg": 1.0,
+      "timing": 1.0
+    }
+  },
+  {
+    "category": "59_sofa",
+    "panel": "original",
+    "sample": "all",
+    "first": "59_sofa_08",
+    "second": "59_sofa_09",
+    "target_difference": -0.0007185960966065164,
+    "predictions": {
+      "movie": -0.13233830785826903,
+      "eeg": -0.044291952636322865,
+      "timing": -0.014126703416864242
+    },
+    "scores": {
+      "movie": 1.0,
+      "eeg": 1.0,
+      "timing": 1.0
+    }
+  },
+  {
+    "category": "59_sofa",
+    "panel": "original",
+    "sample": "A",
+    "first": "59_sofa_08",
+    "second": "59_sofa_09",
+    "target_difference": 0.010554077799550532,
+    "predictions": {
+      "movie": -0.13233830785826903,
+      "eeg": -0.044291952636322865,
+      "timing": -0.014126703416864242
+    },
+    "scores": {
+      "movie": 0.0,
+      "eeg": 0.0,
+      "timing": 0.0
+    }
+  },
+  {
+    "category": "59_sofa",
+    "panel": "original",
+    "sample": "B",
+    "first": "59_sofa_08",
+    "second": "59_sofa_09",
+    "target_difference": -0.012019149155374054,
+    "predictions": {
+      "movie": -0.13233830785826903,
+      "eeg": -0.044291952636322865,
+      "timing": -0.014126703416864242
+    },
+    "scores": {
+      "movie": 1.0,
+      "eeg": 1.0,
+      "timing": 1.0
+    }
+  },
+  {
+    "category": "59_sofa",
+    "panel": "new",
+    "sample": "all",
+    "first": "59_sofa_01",
+    "second": "59_sofa_06",
+    "target_difference": -0.04494776257986366,
+    "predictions": {
+      "movie": 0.17061743535724305,
+      "eeg": -0.3405990980579141,
+      "timing": -0.0006025721424651196
+    },
+    "scores": {
+      "movie": 0.0,
+      "eeg": 1.0,
+      "timing": 1.0
+    }
+  },
+  {
+    "category": "59_sofa",
+    "panel": "new",
+    "sample": "A",
+    "first": "59_sofa_01",
+    "second": "59_sofa_06",
+    "target_difference": -0.054026687164511644,
+    "predictions": {
+      "movie": 0.17061743535724305,
+      "eeg": -0.3405990980579141,
+      "timing": -0.0006025721424651196
+    },
+    "scores": {
+      "movie": 0.0,
+      "eeg": 1.0,
+      "timing": 1.0
+    }
+  },
+  {
+    "category": "59_sofa",
+    "panel": "new",
+    "sample": "B",
+    "first": "59_sofa_01",
+    "second": "59_sofa_06",
+    "target_difference": -0.03508688799943116,
+    "predictions": {
+      "movie": 0.17061743535724305,
+      "eeg": -0.3405990980579141,
+      "timing": -0.0006025721424651196
+    },
+    "scores": {
+      "movie": 0.0,
+      "eeg": 1.0,
+      "timing": 1.0
+    }
+  },
+  {
+    "category": "62_sword",
+    "panel": "original",
+    "sample": "all",
+    "first": "62_sword_08",
+    "second": "62_sword_09",
+    "target_difference": -0.3907071411699705,
+    "predictions": {
+      "movie": 0.02412816365582407,
+      "eeg": 0.1267317811673818,
+      "timing": 0.00390048914808385
+    },
+    "scores": {
+      "movie": 0.0,
+      "eeg": 0.0,
+      "timing": 0.0
+    }
+  },
+  {
+    "category": "62_sword",
+    "panel": "original",
+    "sample": "A",
+    "first": "62_sword_08",
+    "second": "62_sword_09",
+    "target_difference": -0.33202236128418217,
+    "predictions": {
+      "movie": 0.02412816365582407,
+      "eeg": 0.1267317811673818,
+      "timing": 0.00390048914808385
+    },
+    "scores": {
+      "movie": 0.0,
+      "eeg": 0.0,
+      "timing": 0.0
+    }
+  },
+  {
+    "category": "62_sword",
+    "panel": "original",
+    "sample": "B",
+    "first": "62_sword_08",
+    "second": "62_sword_09",
+    "target_difference": -0.44671831405547646,
+    "predictions": {
+      "movie": 0.02412816365582407,
+      "eeg": 0.1267317811673818,
+      "timing": 0.00390048914808385
+    },
+    "scores": {
+      "movie": 0.0,
+      "eeg": 0.0,
+      "timing": 0.0
+    }
+  },
+  {
+    "category": "62_sword",
+    "panel": "new",
+    "sample": "all",
+    "first": "62_sword_02",
+    "second": "62_sword_05",
+    "target_difference": 0.21857409991227184,
+    "predictions": {
+      "movie": -0.03602580856487016,
+      "eeg": -0.27982682054179375,
+      "timing": 0.03169704295369552
+    },
+    "scores": {
+      "movie": 0.0,
+      "eeg": 0.0,
+      "timing": 1.0
+    }
+  },
+  {
+    "category": "62_sword",
+    "panel": "new",
+    "sample": "A",
+    "first": "62_sword_02",
+    "second": "62_sword_05",
+    "target_difference": 0.2542059735635682,
+    "predictions": {
+      "movie": -0.03602580856487016,
+      "eeg": -0.27982682054179375,
+      "timing": 0.03169704295369552
+    },
+    "scores": {
+      "movie": 0.0,
+      "eeg": 0.0,
+      "timing": 1.0
+    }
+  },
+  {
+    "category": "62_sword",
+    "panel": "new",
+    "sample": "B",
+    "first": "62_sword_02",
+    "second": "62_sword_05",
+    "target_difference": 0.1823343646820732,
+    "predictions": {
+      "movie": -0.03602580856487016,
+      "eeg": -0.27982682054179375,
+      "timing": 0.03169704295369552
+    },
+    "scores": {
+      "movie": 0.0,
+      "eeg": 0.0,
+      "timing": 1.0
+    }
+  },
+  {
+    "category": "63_table",
+    "panel": "original",
+    "sample": "all",
+    "first": "63_table_08",
+    "second": "63_table_09",
+    "target_difference": -0.179024263834332,
+    "predictions": {
+      "movie": 0.1361190028734742,
+      "eeg": 0.00017948770367780253,
+      "timing": 0.009006741927954691
+    },
+    "scores": {
+      "movie": 0.0,
+      "eeg": 0.0,
+      "timing": 0.0
+    }
+  },
+  {
+    "category": "63_table",
+    "panel": "original",
+    "sample": "A",
+    "first": "63_table_08",
+    "second": "63_table_09",
+    "target_difference": -0.18326352528573409,
+    "predictions": {
+      "movie": 0.1361190028734742,
+      "eeg": 0.00017948770367780253,
+      "timing": 0.009006741927954691
+    },
+    "scores": {
+      "movie": 0.0,
+      "eeg": 0.0,
+      "timing": 0.0
+    }
+  },
+  {
+    "category": "63_table",
+    "panel": "original",
+    "sample": "B",
+    "first": "63_table_08",
+    "second": "63_table_09",
+    "target_difference": -0.17592922436765746,
+    "predictions": {
+      "movie": 0.1361190028734742,
+      "eeg": 0.00017948770367780253,
+      "timing": 0.009006741927954691
+    },
+    "scores": {
+      "movie": 0.0,
+      "eeg": 0.0,
+      "timing": 0.0
+    }
+  },
+  {
+    "category": "63_table",
+    "panel": "new",
+    "sample": "all",
+    "first": "63_table_02",
+    "second": "63_table_05",
+    "target_difference": 0.3656756249300823,
+    "predictions": {
+      "movie": -0.12101736580139573,
+      "eeg": -0.14374154219819557,
+      "timing": -0.026457675079467974
+    },
+    "scores": {
+      "movie": 0.0,
+      "eeg": 0.0,
+      "timing": 0.0
+    }
+  },
+  {
+    "category": "63_table",
+    "panel": "new",
+    "sample": "A",
+    "first": "63_table_02",
+    "second": "63_table_05",
+    "target_difference": 0.362951271309679,
+    "predictions": {
+      "movie": -0.12101736580139573,
+      "eeg": -0.14374154219819557,
+      "timing": -0.026457675079467974
+    },
+    "scores": {
+      "movie": 0.0,
+      "eeg": 0.0,
+      "timing": 0.0
+    }
+  },
+  {
+    "category": "63_table",
+    "panel": "new",
+    "sample": "B",
+    "first": "63_table_02",
+    "second": "63_table_05",
+    "target_difference": 0.3688033966390686,
+    "predictions": {
+      "movie": -0.12101736580139573,
+      "eeg": -0.14374154219819557,
+      "timing": -0.026457675079467974
+    },
+    "scores": {
+      "movie": 0.0,
+      "eeg": 0.0,
+      "timing": 0.0
+    }
+  },
+  {
+    "category": "65_telephone",
+    "panel": "original",
+    "sample": "all",
+    "first": "65_telephone_08",
+    "second": "65_telephone_09",
+    "target_difference": 0.5333021280665139,
+    "predictions": {
+      "movie": -0.052255545977446624,
+      "eeg": 0.15851002778686918,
+      "timing": -0.019565700403883068
+    },
+    "scores": {
+      "movie": 0.0,
+      "eeg": 1.0,
+      "timing": 0.0
+    }
+  },
+  {
+    "category": "65_telephone",
+    "panel": "original",
+    "sample": "A",
+    "first": "65_telephone_08",
+    "second": "65_telephone_09",
+    "target_difference": 0.5396755072368198,
+    "predictions": {
+      "movie": -0.052255545977446624,
+      "eeg": 0.15851002778686918,
+      "timing": -0.019565700403883068
+    },
+    "scores": {
+      "movie": 0.0,
+      "eeg": 1.0,
+      "timing": 0.0
+    }
+  },
+  {
+    "category": "65_telephone",
+    "panel": "original",
+    "sample": "B",
+    "first": "65_telephone_08",
+    "second": "65_telephone_09",
+    "target_difference": 0.5224983373845731,
+    "predictions": {
+      "movie": -0.052255545977446624,
+      "eeg": 0.15851002778686918,
+      "timing": -0.019565700403883068
+    },
+    "scores": {
+      "movie": 0.0,
+      "eeg": 1.0,
+      "timing": 0.0
+    }
+  },
+  {
+    "category": "65_telephone",
+    "panel": "new",
+    "sample": "all",
+    "first": "65_telephone_02",
+    "second": "65_telephone_05",
+    "target_difference": -0.259984476071379,
+    "predictions": {
+      "movie": -0.2669934488243205,
+      "eeg": -0.37664053061150427,
+      "timing": -0.025055617404393302
+    },
+    "scores": {
+      "movie": 1.0,
+      "eeg": 1.0,
+      "timing": 1.0
+    }
+  },
+  {
+    "category": "65_telephone",
+    "panel": "new",
+    "sample": "A",
+    "first": "65_telephone_02",
+    "second": "65_telephone_05",
+    "target_difference": -0.2666867270724363,
+    "predictions": {
+      "movie": -0.2669934488243205,
+      "eeg": -0.37664053061150427,
+      "timing": -0.025055617404393302
+    },
+    "scores": {
+      "movie": 1.0,
+      "eeg": 1.0,
+      "timing": 1.0
+    }
+  },
+  {
+    "category": "65_telephone",
+    "panel": "new",
+    "sample": "B",
+    "first": "65_telephone_02",
+    "second": "65_telephone_05",
+    "target_difference": -0.25271969413231654,
+    "predictions": {
+      "movie": -0.2669934488243205,
+      "eeg": -0.37664053061150427,
+      "timing": -0.025055617404393302
+    },
+    "scores": {
+      "movie": 1.0,
+      "eeg": 1.0,
+      "timing": 1.0
+    }
+  },
+  {
+    "category": "66_television_set",
+    "panel": "original",
+    "sample": "all",
+    "first": "66_television_set_08",
+    "second": "66_television_set_09",
+    "target_difference": -0.3726364106237189,
+    "predictions": {
+      "movie": -0.1415470151004505,
+      "eeg": 0.5694445317102489,
+      "timing": -0.03294649057125215
+    },
+    "scores": {
+      "movie": 1.0,
+      "eeg": 0.0,
+      "timing": 1.0
+    }
+  },
+  {
+    "category": "66_television_set",
+    "panel": "original",
+    "sample": "A",
+    "first": "66_television_set_08",
+    "second": "66_television_set_09",
+    "target_difference": -0.377936140518331,
+    "predictions": {
+      "movie": -0.1415470151004505,
+      "eeg": 0.5694445317102489,
+      "timing": -0.03294649057125215
+    },
+    "scores": {
+      "movie": 1.0,
+      "eeg": 0.0,
+      "timing": 1.0
+    }
+  },
+  {
+    "category": "66_television_set",
+    "panel": "original",
+    "sample": "B",
+    "first": "66_television_set_08",
+    "second": "66_television_set_09",
+    "target_difference": -0.36707494414900804,
+    "predictions": {
+      "movie": -0.1415470151004505,
+      "eeg": 0.5694445317102489,
+      "timing": -0.03294649057125215
+    },
+    "scores": {
+      "movie": 1.0,
+      "eeg": 0.0,
+      "timing": 1.0
+    }
+  },
+  {
+    "category": "66_television_set",
+    "panel": "new",
+    "sample": "all",
+    "first": "66_television_set_03",
+    "second": "66_television_set_05",
+    "target_difference": -0.08902185952368658,
+    "predictions": {
+      "movie": -0.08525293008293758,
+      "eeg": 0.041653554711910734,
+      "timing": 0.006001004066357087
+    },
+    "scores": {
+      "movie": 1.0,
+      "eeg": 0.0,
+      "timing": 0.0
+    }
+  },
+  {
+    "category": "66_television_set",
+    "panel": "new",
+    "sample": "A",
+    "first": "66_television_set_03",
+    "second": "66_television_set_05",
+    "target_difference": -0.08447358326845925,
+    "predictions": {
+      "movie": -0.08525293008293758,
+      "eeg": 0.041653554711910734,
+      "timing": 0.006001004066357087
+    },
+    "scores": {
+      "movie": 1.0,
+      "eeg": 0.0,
+      "timing": 0.0
+    }
+  },
+  {
+    "category": "66_television_set",
+    "panel": "new",
+    "sample": "B",
+    "first": "66_television_set_03",
+    "second": "66_television_set_05",
+    "target_difference": -0.09532287654679386,
+    "predictions": {
+      "movie": -0.08525293008293758,
+      "eeg": 0.041653554711910734,
+      "timing": 0.006001004066357087
+    },
+    "scores": {
+      "movie": 1.0,
+      "eeg": 0.0,
+      "timing": 0.0
+    }
+  },
+  {
+    "category": "68_trophy_cup",
+    "panel": "original",
+    "sample": "all",
+    "first": "68_trophy_cup_08",
+    "second": "68_trophy_cup_09",
+    "target_difference": 0.5739711601487065,
+    "predictions": {
+      "movie": 0.18545863459792328,
+      "eeg": 0.8607408271210318,
+      "timing": 0.03134484199649273
+    },
+    "scores": {
+      "movie": 1.0,
+      "eeg": 1.0,
+      "timing": 1.0
+    }
+  },
+  {
+    "category": "68_trophy_cup",
+    "panel": "original",
+    "sample": "A",
+    "first": "68_trophy_cup_08",
+    "second": "68_trophy_cup_09",
+    "target_difference": 0.5650716989009833,
+    "predictions": {
+      "movie": 0.18545863459792328,
+      "eeg": 0.8607408271210318,
+      "timing": 0.03134484199649273
+    },
+    "scores": {
+      "movie": 1.0,
+      "eeg": 1.0,
+      "timing": 1.0
+    }
+  },
+  {
+    "category": "68_trophy_cup",
+    "panel": "original",
+    "sample": "B",
+    "first": "68_trophy_cup_08",
+    "second": "68_trophy_cup_09",
+    "target_difference": 0.5848398029593807,
+    "predictions": {
+      "movie": 0.18545863459792328,
+      "eeg": 0.8607408271210318,
+      "timing": 0.03134484199649273
+    },
+    "scores": {
+      "movie": 1.0,
+      "eeg": 1.0,
+      "timing": 1.0
+    }
+  },
+  {
+    "category": "68_trophy_cup",
+    "panel": "new",
+    "sample": "all",
+    "first": "68_trophy_cup_01",
+    "second": "68_trophy_cup_05",
+    "target_difference": 0.11380218714255408,
+    "predictions": {
+      "movie": 0.009358607703984227,
+      "eeg": -0.09906423880313205,
+      "timing": -0.003366540499855024
+    },
+    "scores": {
+      "movie": 1.0,
+      "eeg": 0.0,
+      "timing": 0.0
+    }
+  },
+  {
+    "category": "68_trophy_cup",
+    "panel": "new",
+    "sample": "A",
+    "first": "68_trophy_cup_01",
+    "second": "68_trophy_cup_05",
+    "target_difference": 0.13183625000247645,
+    "predictions": {
+      "movie": 0.009358607703984227,
+      "eeg": -0.09906423880313205,
+      "timing": -0.003366540499855024
+    },
+    "scores": {
+      "movie": 1.0,
+      "eeg": 0.0,
+      "timing": 0.0
+    }
+  },
+  {
+    "category": "68_trophy_cup",
+    "panel": "new",
+    "sample": "B",
+    "first": "68_trophy_cup_01",
+    "second": "68_trophy_cup_05",
+    "target_difference": 0.09814992611923778,
+    "predictions": {
+      "movie": 0.009358607703984227,
+      "eeg": -0.09906423880313205,
+      "timing": -0.003366540499855024
+    },
+    "scores": {
+      "movie": 1.0,
+      "eeg": 0.0,
+      "timing": 0.0
+    }
+  },
+  {
+    "category": "69_vase",
+    "panel": "original",
+    "sample": "all",
+    "first": "69_vase_08",
+    "second": "69_vase_09",
+    "target_difference": -0.16962136132302497,
+    "predictions": {
+      "movie": -0.33429142730325073,
+      "eeg": -0.20977792147371138,
+      "timing": -0.0007187796414043525
+    },
+    "scores": {
+      "movie": 1.0,
+      "eeg": 1.0,
+      "timing": 1.0
+    }
+  },
+  {
+    "category": "69_vase",
+    "panel": "original",
+    "sample": "A",
+    "first": "69_vase_08",
+    "second": "69_vase_09",
+    "target_difference": -0.1696415311182301,
+    "predictions": {
+      "movie": -0.33429142730325073,
+      "eeg": -0.20977792147371138,
+      "timing": -0.0007187796414043525
+    },
+    "scores": {
+      "movie": 1.0,
+      "eeg": 1.0,
+      "timing": 1.0
+    }
+  },
+  {
+    "category": "69_vase",
+    "panel": "original",
+    "sample": "B",
+    "first": "69_vase_08",
+    "second": "69_vase_09",
+    "target_difference": -0.16891656409422984,
+    "predictions": {
+      "movie": -0.33429142730325073,
+      "eeg": -0.20977792147371138,
+      "timing": -0.0007187796414043525
+    },
+    "scores": {
+      "movie": 1.0,
+      "eeg": 1.0,
+      "timing": 1.0
+    }
+  },
+  {
+    "category": "69_vase",
+    "panel": "new",
+    "sample": "all",
+    "first": "69_vase_01",
+    "second": "69_vase_05",
+    "target_difference": -0.031110495555672912,
+    "predictions": {
+      "movie": -0.08640541416127058,
+      "eeg": 0.04931886612455575,
+      "timing": -0.04199201931943184
+    },
+    "scores": {
+      "movie": 1.0,
+      "eeg": 0.0,
+      "timing": 1.0
+    }
+  },
+  {
+    "category": "69_vase",
+    "panel": "new",
+    "sample": "A",
+    "first": "69_vase_01",
+    "second": "69_vase_05",
+    "target_difference": 0.006725525274514754,
+    "predictions": {
+      "movie": -0.08640541416127058,
+      "eeg": 0.04931886612455575,
+      "timing": -0.04199201931943184
+    },
+    "scores": {
+      "movie": 0.0,
+      "eeg": 1.0,
+      "timing": 0.0
+    }
+  },
+  {
+    "category": "69_vase",
+    "panel": "new",
+    "sample": "B",
+    "first": "69_vase_01",
+    "second": "69_vase_05",
+    "target_difference": -0.06701705248478962,
+    "predictions": {
+      "movie": -0.08640541416127058,
+      "eeg": 0.04931886612455575,
+      "timing": -0.04199201931943184
+    },
+    "scores": {
+      "movie": 1.0,
+      "eeg": 0.0,
+      "timing": 1.0
+    }
+  },
+  {
+    "category": "70_violin",
+    "panel": "original",
+    "sample": "all",
+    "first": "70_violin_08",
+    "second": "70_violin_09",
+    "target_difference": 0.3215129970414087,
+    "predictions": {
+      "movie": -0.0899391435682747,
+      "eeg": -0.2498738811708423,
+      "timing": 0.010567016563287603
+    },
+    "scores": {
+      "movie": 0.0,
+      "eeg": 0.0,
+      "timing": 1.0
+    }
+  },
+  {
+    "category": "70_violin",
+    "panel": "original",
+    "sample": "A",
+    "first": "70_violin_08",
+    "second": "70_violin_09",
+    "target_difference": 0.288253121721708,
+    "predictions": {
+      "movie": -0.0899391435682747,
+      "eeg": -0.2498738811708423,
+      "timing": 0.010567016563287603
+    },
+    "scores": {
+      "movie": 0.0,
+      "eeg": 0.0,
+      "timing": 1.0
+    }
+  },
+  {
+    "category": "70_violin",
+    "panel": "original",
+    "sample": "B",
+    "first": "70_violin_08",
+    "second": "70_violin_09",
+    "target_difference": 0.35460693663698684,
+    "predictions": {
+      "movie": -0.0899391435682747,
+      "eeg": -0.2498738811708423,
+      "timing": 0.010567016563287603
+    },
+    "scores": {
+      "movie": 0.0,
+      "eeg": 0.0,
+      "timing": 1.0
+    }
+  },
+  {
+    "category": "70_violin",
+    "panel": "new",
+    "sample": "all",
+    "first": "70_violin_00",
+    "second": "70_violin_01",
+    "target_difference": 0.15182627047176933,
+    "predictions": {
+      "movie": -0.10990710520295183,
+      "eeg": 0.18410504869323854,
+      "timing": -0.02279413321307199
+    },
+    "scores": {
+      "movie": 0.0,
+      "eeg": 1.0,
+      "timing": 0.0
+    }
+  },
+  {
+    "category": "70_violin",
+    "panel": "new",
+    "sample": "A",
+    "first": "70_violin_00",
+    "second": "70_violin_01",
+    "target_difference": 0.1448380038388396,
+    "predictions": {
+      "movie": -0.10990710520295183,
+      "eeg": 0.18410504869323854,
+      "timing": -0.02279413321307199
+    },
+    "scores": {
+      "movie": 0.0,
+      "eeg": 1.0,
+      "timing": 0.0
+    }
+  },
+  {
+    "category": "70_violin",
+    "panel": "new",
+    "sample": "B",
+    "first": "70_violin_00",
+    "second": "70_violin_01",
+    "target_difference": 0.15843943772793545,
+    "predictions": {
+      "movie": -0.10990710520295183,
+      "eeg": 0.18410504869323854,
+      "timing": -0.02279413321307199
+    },
+    "scores": {
+      "movie": 0.0,
+      "eeg": 1.0,
+      "timing": 0.0
+    }
+  },
+  {
+    "category": "72_wineglass",
+    "panel": "original",
+    "sample": "all",
+    "first": "72_wineglass_08",
+    "second": "72_wineglass_09",
+    "target_difference": 0.17044990554752593,
+    "predictions": {
+      "movie": 0.12496899154207688,
+      "eeg": 0.1318687798230679,
+      "timing": 0.03810725537901116
+    },
+    "scores": {
+      "movie": 1.0,
+      "eeg": 1.0,
+      "timing": 1.0
+    }
+  },
+  {
+    "category": "72_wineglass",
+    "panel": "original",
+    "sample": "A",
+    "first": "72_wineglass_08",
+    "second": "72_wineglass_09",
+    "target_difference": 0.15227111316688346,
+    "predictions": {
+      "movie": 0.12496899154207688,
+      "eeg": 0.1318687798230679,
+      "timing": 0.03810725537901116
+    },
+    "scores": {
+      "movie": 1.0,
+      "eeg": 1.0,
+      "timing": 1.0
+    }
+  },
+  {
+    "category": "72_wineglass",
+    "panel": "original",
+    "sample": "B",
+    "first": "72_wineglass_08",
+    "second": "72_wineglass_09",
+    "target_difference": 0.1884875315944443,
+    "predictions": {
+      "movie": 0.12496899154207688,
+      "eeg": 0.1318687798230679,
+      "timing": 0.03810725537901116
+    },
+    "scores": {
+      "movie": 1.0,
+      "eeg": 1.0,
+      "timing": 1.0
+    }
+  },
+  {
+    "category": "72_wineglass",
+    "panel": "new",
+    "sample": "all",
+    "first": "72_wineglass_00",
+    "second": "72_wineglass_01",
+    "target_difference": 0.2446560478909312,
+    "predictions": {
+      "movie": 0.007826928197796573,
+      "eeg": -0.2994891576055503,
+      "timing": 0.001635403333354951
+    },
+    "scores": {
+      "movie": 1.0,
+      "eeg": 0.0,
+      "timing": 1.0
+    }
+  },
+  {
+    "category": "72_wineglass",
+    "panel": "new",
+    "sample": "A",
+    "first": "72_wineglass_00",
+    "second": "72_wineglass_01",
+    "target_difference": 0.24039867084656807,
+    "predictions": {
+      "movie": 0.007826928197796573,
+      "eeg": -0.2994891576055503,
+      "timing": 0.001635403333354951
+    },
+    "scores": {
+      "movie": 1.0,
+      "eeg": 0.0,
+      "timing": 1.0
+    }
+  },
+  {
+    "category": "72_wineglass",
+    "panel": "new",
+    "sample": "B",
+    "first": "72_wineglass_00",
+    "second": "72_wineglass_01",
+    "target_difference": 0.251772342852415,
+    "predictions": {
+      "movie": 0.007826928197796573,
+      "eeg": -0.2994891576055503,
+      "timing": 0.001635403333354951
+    },
+    "scores": {
+      "movie": 1.0,
+      "eeg": 0.0,
+      "timing": 1.0
+    }
+  }
+]

@@ -1,0 +1,99 @@
+{
+  "same": 39,
+  "opposite": 22,
+  "zero": 0,
+  "identity": {
+    "wins": 13,
+    "non_ties": 22,
+    "ties": 0,
+    "p": 0.5234670639038086,
+    "ci99": [
+      0.3045567029416353,
+      0.8382496047527248
+    ]
+  },
+  "primary_squared": {
+    "surface": {
+      "wins": 15,
+      "non_ties": 22,
+      "ties": 0,
+      "p": 0.13380050659179688,
+      "ci99": [
+        0.38771275767477276,
+        0.8976416915555531
+      ]
+    },
+    "gain": 2.3181786891765386,
+    "loo_range": [
+      0.4045631353318156,
+      2.5206678537926597
+    ],
+    "largest": "45_mushroom",
+    "without_largest": 0.4045631353318156,
+    "correct_id_surface_wins": 12,
+    "wrong_id_surface_wins": 3
+  },
+  "primary_unsquared": {
+    "surface": {
+      "wins": 14,
+      "non_ties": 22,
+      "ties": 0,
+      "p": 0.28627872467041016,
+      "ci99": [
+        0.34510073614618997,
+        0.8690306662961055
+      ]
+    },
+    "gain": 1.2253098658423918,
+    "loo_range": [
+      0.5527527412215386,
+      1.2885493060520612
+    ],
+    "largest": "45_mushroom",
+    "without_largest": 0.5527527412215386,
+    "correct_id_surface_wins": 12,
+    "wrong_id_surface_wins": 2
+  },
+  "second_squared": {
+    "surface": {
+      "wins": 14,
+      "non_ties": 22,
+      "ties": 0,
+      "p": 0.28627872467041016,
+      "ci99": [
+        0.34510073614618997,
+        0.8690306662961055
+      ]
+    },
+    "gain": 2.320845271634176,
+    "loo_range": [
+      0.42507407742366704,
+      2.5207578543439766
+    ],
+    "largest": "45_mushroom",
+    "without_largest": 0.42507407742366704,
+    "correct_id_surface_wins": 12,
+    "wrong_id_surface_wins": 2
+  },
+  "second_unsquared": {
+    "surface": {
+      "wins": 14,
+      "non_ties": 22,
+      "ties": 0,
+      "p": 0.28627872467041016,
+      "ci99": [
+        0.34510073614618997,
+        0.8690306662961055
+      ]
+    },
+    "gain": 1.2284223493674307,
+    "loo_range": [
+      0.561570664094701,
+      1.2912367072135444
+    ],
+    "largest": "45_mushroom",
+    "without_largest": 0.561570664094701,
+    "correct_id_surface_wins": 12,
+    "wrong_id_surface_wins": 2
+  }
+}

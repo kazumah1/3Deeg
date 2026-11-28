@@ -1,0 +1,30 @@
+{
+  "0": {
+    "analog_max_residual": 0.0,
+    "digital_mismatch": 0.0,
+    "left_accuracy": 0.5,
+    "right_accuracy": 0.5,
+    "stereo_rows": 1.0
+  },
+  "0.005": {
+    "analog_max_residual": 1.7053025658242404e-13,
+    "digital_mismatch": 0.24311319986979166,
+    "left_accuracy": 1.0,
+    "right_accuracy": 1.0,
+    "stereo_rows": 1.0
+  },
+  "0.01": {
+    "analog_max_residual": 1.9895196601282805e-13,
+    "digital_mismatch": 0.2566426595052083,
+    "left_accuracy": 1.0,
+    "right_accuracy": 1.0,
+    "stereo_rows": 1.0
+  },
+  "0.05": {
+    "analog_max_residual": 1.8474111129762605e-13,
+    "digital_mismatch": 0.21238199869791666,
+    "left_accuracy": 1.0,
+    "right_accuracy": 1.0,
+    "stereo_rows": 1.0
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "primary": {
+    "movie": {
+      "best_objects": 93,
+      "unique_best_groups": 11,
+      "median_rank": 4.0,
+      "gain_vs_uniform": 10.169401820323444
+    },
+    "eeg": {
+      "best_objects": 74,
+      "unique_best_groups": 1,
+      "median_rank": 9.0,
+      "gain_vs_uniform": 1.4938425831571345
+    },
+    "movie_vs_eeg": [
+      5.703595026231268,
+      2.8594775657550033,
+      8.472041745908705
+    ],
+    "movie_vs_unchanged": [
+      7.484532466951377,
+      4.486500767359707,
+      10.331274485665263
+    ]
+  },
+  "second": {
+    "movie": {
+      "best_objects": 93,
+      "unique_best_groups": 12,
+      "median_rank": 4.0,
+      "gain_vs_uniform": 10.217469308072303
+    },
+    "eeg": {
+      "best_objects": 73,
+      "unique_best_groups": 1,
+      "median_rank": 9.0,
+      "gain_vs_uniform": 1.4994053082362568
+    },
+    "movie_vs_eeg": [
+      5.728740389362963,
+      2.8906725817984604,
+      8.517171032116426
+    ],
+    "movie_vs_unchanged": [
+      7.508716160059059,
+      4.532037151427925,
+      10.344133626204925
+    ]
+  }
+}

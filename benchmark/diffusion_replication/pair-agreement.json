@@ -1,0 +1,66 @@
+{
+  "new": {
+    "eeg": {
+      "rho": 0.3185616076150185,
+      "interval_99": [
+        -0.058271406902670686,
+        0.6242780658979159
+      ],
+      "both_positive": 25,
+      "outline_positive": 47,
+      "method_positive": 29
+    },
+    "movie": {
+      "rho": 0.15288207297726067,
+      "interval_99": [
+        -0.22195222475101495,
+        0.5080602852039029
+      ],
+      "both_positive": 33,
+      "outline_positive": 47,
+      "method_positive": 44
+    },
+    "timing": {
+      "rho": -0.08270756213643574,
+      "interval_99": [
+        -0.40545914185159154,
+        0.24974487661209918
+      ],
+      "both_positive": 20,
+      "outline_positive": 47,
+      "method_positive": 25
+    }
+  },
+  "original": {
+    "eeg": {
+      "rho": 0.2892649391856161,
+      "interval_99": [
+        -0.03182784300222843,
+        0.5680207041799819
+      ],
+      "both_positive": 34,
+      "outline_positive": 48,
+      "method_positive": 41
+    },
+    "movie": {
+      "rho": 0.15790586991010044,
+      "interval_99": [
+        -0.19864108195266544,
+        0.47131682995140484
+      ],
+      "both_positive": 31,
+      "outline_positive": 48,
+      "method_positive": 41
+    },
+    "timing": {
+      "rho": 0.09053410893707031,
+      "interval_99": [
+        -0.22141390481753492,
+        0.39395788049182584
+      ],
+      "both_positive": 33,
+      "outline_positive": 48,
+      "method_positive": 38
+    }
+  }
+}

@@ -1,0 +1,3 @@
+# Follow-up after the visual transfer missed its criterion
+
+Keep the same prior, pairs, edit, samples and category bootstrap. Supply the true native-y quartile x,z spans measured from 2,048 target points selected by seed 291514 without replacement from the points outside both grading samples. Compare against unchanged and exchanging these widths on the primary and secondary samples. Require both lower 99% bounds above zero on primary points and favorable secondary estimates for a measured geometry opportunity. This is a privileged paired diagnostic. It cannot distinguish errors of silhouette extraction from errors of regression.

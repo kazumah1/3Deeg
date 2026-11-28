@@ -1,0 +1,11 @@
+{
+  "historical_scores_checked": 432,
+  "maximum_errors": {
+    "correct": 9.71445146547012e-17,
+    "swapped": 9.80118763926896e-17,
+    "medoid": 9.71445146547012e-17
+  },
+  "point_clouds_checked": 1440,
+  "distinct_noise_hashes": 5,
+  "batches": 6
+}

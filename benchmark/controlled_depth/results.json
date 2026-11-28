@@ -1,0 +1,7 @@
+{
+  "seeds": 64,
+  "paired_rows": 6144,
+  "matched_exact": 1.0,
+  "unrelated_exact": 0.14339192708333334,
+  "zero_disparity_exact": 1.0
+}

@@ -1,0 +1,5 @@
+# Can a previously scored category pair predict when a visual edit will help?
+
+Test one fixed gate. For each category, average the two original objects' primary losses. Enable the local movie edit for the second pair only if the original edit strictly improved on unchanged; otherwise keep the unchanged surface. Apply the same gate on both second-panel point samples. All 61 categories remain in all comparisons. Treat the correct stimulus movies as available. This diagnostic measures transfer of category-level routing across different objects, conditional on the trained model and known categories. Both panels were previously studied.
+
+Compare gated loss with always editing and never editing. Use category-paired bootstrap 99% intervals (10,000 resamples, seed 291540) for relative reduction in mean loss. Promote the gate only if both primary lower bounds exceed zero and both secondary estimates are positive. Report the Spearman association between per-category relative gains on the two panels, plus sign agreement and the naive accuracy of predicting every second-panel category benefits. No threshold adjustment or new neural fitting.

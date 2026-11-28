@@ -1,0 +1,38 @@
+{
+  "new": {
+    "skipped": {
+      "n": 42,
+      "both_correct": 14,
+      "eeg_only": 9,
+      "schedule_only": 8,
+      "both_wrong": 11,
+      "exact_p": 1.0
+    },
+    "retained": {
+      "n": 19,
+      "both_correct": 13,
+      "eeg_only": 4,
+      "schedule_only": 1,
+      "both_wrong": 1,
+      "exact_p": 0.375
+    }
+  },
+  "original": {
+    "skipped": {
+      "n": 49,
+      "both_correct": 15,
+      "eeg_only": 17,
+      "schedule_only": 8,
+      "both_wrong": 9,
+      "exact_p": 0.10775214433670044
+    },
+    "retained": {
+      "n": 12,
+      "both_correct": 7,
+      "eeg_only": 3,
+      "schedule_only": 0,
+      "both_wrong": 2,
+      "exact_p": 0.25
+    }
+  }
+}

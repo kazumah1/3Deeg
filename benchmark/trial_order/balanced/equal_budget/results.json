@@ -1,0 +1,27 @@
+{
+  "accuracy_percent_five": 60.863908404892,
+  "accuracy_percent_ten": 61.778440631803925,
+  "accuracy_difference_pp": [
+    0.9145322269119077,
+    -2.487863432824409,
+    4.234325532022304
+  ],
+  "primary": {
+    "gain_ten_vs_five": [
+      0.6082172256529406,
+      -0.3013207587287178,
+      1.6621909035837856
+    ],
+    "gain_vs_unchanged_five": 1.6654344108074315,
+    "gain_vs_unchanged_ten": 2.2635221774918945
+  },
+  "second": {
+    "gain_ten_vs_five": [
+      0.6113892861330572,
+      -0.30347322596441717,
+      1.662472991846874
+    ],
+    "gain_vs_unchanged_five": 1.702761125687069,
+    "gain_vs_unchanged_ten": 2.3037399127292413
+  }
+}

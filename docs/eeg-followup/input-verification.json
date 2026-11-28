@@ -1,0 +1,25 @@
+{
+  "roles": {
+    "new": 122,
+    "train": 305,
+    "validation": 61,
+    "original": 122,
+    "excluded": 110
+  },
+  "calibrated_viewers": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    8,
+    10,
+    11,
+    12
+  ],
+  "unique_records_per_stream": 17280,
+  "paired_categories_per_panel": 61,
+  "code_vectors_per_source": 244,
+  "verification": "Exact role/ID joins, disjoint fitting targets, source hashes and movie identity passed."
+}

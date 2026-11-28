@@ -1,0 +1,30 @@
+{
+  "primary_all": {
+    "gain": 1.4938425831571123,
+    "draws_as_good": 105,
+    "tail": 0.001059989400105999,
+    "best_in_categories": 1,
+    "categories": 61
+  },
+  "primary_within_panel": {
+    "gain": 1.0249033149096198,
+    "draws_as_good": 1599,
+    "tail": 0.015999840001599985,
+    "best_in_categories": 15,
+    "categories": 61
+  },
+  "second_all": {
+    "gain": 1.4994053082362901,
+    "draws_as_good": 102,
+    "tail": 0.001029989700102999,
+    "best_in_categories": 1,
+    "categories": 61
+  },
+  "second_within_panel": {
+    "gain": 1.0270527914072347,
+    "draws_as_good": 1615,
+    "tail": 0.016159838401615983,
+    "best_in_categories": 14,
+    "categories": 61
+  }
+}

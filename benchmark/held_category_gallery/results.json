@@ -1,0 +1,29 @@
+{
+  "replay_correct": 75,
+  "replay_total": 122,
+  "categories": 11,
+  "objects": 42,
+  "correct": {
+    "eeg": 23.0,
+    "timing": 21.0
+  },
+  "category_means": {
+    "eeg": 0.5681818181818182,
+    "timing": 0.5,
+    "difference": 0.06818181818181818
+  },
+  "intervals": {
+    "eeg": [
+      0.4318181818181818,
+      0.75
+    ],
+    "timing": [
+      0.5,
+      0.5
+    ],
+    "difference": [
+      -0.06818181818181818,
+      0.25
+    ]
+  }
+}

@@ -29,6 +29,7 @@ import torch.nn.functional as F
 from torch.utils.data import DataLoader
 
 from . import config
+from .paired_split import paired_splits
 from .data import EEG3D, Bundle, load_bundle, make_splits
 from .ckpt import atomic_save, load_resume, log_line, save_resume, save_snapshot
 from .upstream import build_encoder
@@ -141,7 +142,7 @@ def score(e: dict, b: Bundle, eval_objs: np.ndarray, scale: float = 1.0) -> dict
     pos = np.array([np.flatnonzero(eval_objs == o)[0] for o in e["obj"]])
     out["retr_inst_top1"] = topk(inst_logits, pos, 1)
     out["retr_inst_top5"] = topk(inst_logits, pos, 5)
-    out["chance_shape_top1"] = 1.0 / len(cats)
+    out["chance_shape_top1"] = 1.0 / e["shape_logits"].shape[1]
     out["chance_inst_top1"] = 1.0 / len(eval_objs)
     lg = e["shape_logits"] - e["shape_logits"].max(1, keepdims=True)
     logp = lg - np.log(np.exp(lg).sum(1, keepdims=True))
@@ -170,23 +171,35 @@ def common_args(ap: argparse.ArgumentParser):
     ap.add_argument("--data-root", type=Path, default=None)
     ap.add_argument("--participants", nargs="+", default=["sub01"])
     ap.add_argument("--geometry", default="point_cloud_simple")
-    ap.add_argument("--split", default="ours", choices=list(config.SPLITS))
+    ap.add_argument("--split", default="ours", choices=[*config.SPLITS, "paired"])
     ap.add_argument("--tiny", action="store_true", help="4 categories; overfit / smoke test")
     ap.add_argument("--seed", type=int, default=0)
 
 
 def setup(args):
     b = load_bundle(args.data_root, tuple(args.participants), args.geometry)
+    if args.split == "paired":
+        if args.tiny:
+            raise ValueError("The paired benchmark uses its full locked roster.")
+        return b, paired_splits(b.objects)
     cats = [0, 14, 26, 51] if args.tiny else None  # airplane, chair, guitar, ring
     return b, make_splits(b, args.split, categories=cats)
 
 
-def train(args):
+def train(args, prepared=None):
     if args.zero_stream != "none":
         ZERO_STREAM[f"{args.zero_stream}_scale"] = 0.0
     set_seed(args.seed)
     dev, out_dir = device(), run_dir(args.run)
-    b, splits = setup(args)
+    cfg = out_dir / "config.json"
+    previous = json.loads(cfg.read_text()) if cfg.exists() else {}
+    if (args.split == "paired" or previous.get("split") == "paired") and any(out_dir.iterdir()):
+        if previous.get("split") != args.split or previous.get("participants") != args.participants or args.restart:
+            raise ValueError("Use a fresh run name for a new paired fit or a changed cohort.")
+    b, splits = setup(args) if prepared is None else prepared
+    if args.split == "paired":
+        (out_dir / "object-splits.json").write_text(json.dumps(
+            {stage:[b.objects[i] for i in indices] for stage,indices in splits.items()}, indent=1))
     if args.shuffle_train:  # permutation null: each train object's EEG trials relabelled as another train object
         tr = np.asarray(splits["train"])
         m = dict(zip(tr.tolist(), tr[np.random.default_rng(args.seed + 999).permutation(len(tr))].tolist()))
@@ -196,7 +209,7 @@ def train(args):
     train_ds = EEG3D(b, splits["train"], train=True, seed=args.seed)
     sel_name = "val" if len(splits["val"]) else "test"
     sel_ds = EEG3D(b, splits[sel_name], train=False)
-    test_ds = EEG3D(b, splits["test"], train=False)
+    test_ds = None if args.split == "paired" else EEG3D(b, splits["test"], train=False)
     bs = min(args.batch_size, len(train_ds))
     loader = DataLoader(train_ds, batch_size=bs, shuffle=True, drop_last=True, num_workers=2,
                         persistent_workers=True, worker_init_fn=seed_worker)
@@ -241,7 +254,7 @@ def train(args):
             scale = model.logit_scale.item()  # upstream multiplies by logit_scale directly (no exp)
             sel = score(embed(model, sel_ds, dev), b, splits[sel_name], scale)
             rec |= {f"{sel_name}_{k}": v for k, v in sel.items()}
-            if sel_name != "test":
+            if sel_name != "test" and test_ds is not None:
                 rec |= {f"test_{k}": v for k, v in score(embed(model, test_ds, dev), b, splits["test"], scale).items()}
             tr = score(embed(model, train_eval_ds, dev), b, splits["train"], scale)
             rec |= {f"trainset_{k}": tr[k] for k in ("shape_top1", "shape_top5", "retr_cat_top1", "shape_nll")}

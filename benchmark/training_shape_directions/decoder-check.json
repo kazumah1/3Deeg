@@ -1,0 +1,7 @@
+{
+  "objects": 144,
+  "numbers_per_output": 6,
+  "paired_surface_costs": 576,
+  "maximum_absolute_error": 9.974659986866641e-17,
+  "zero_rank_case": "passed"
+}

@@ -1,0 +1,6 @@
+17_computer_keyboard
+24_fish
+34_keg
+50_pottery
+58_soccer_ball
+64_teddy_bear

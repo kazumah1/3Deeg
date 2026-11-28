@@ -1,0 +1,5 @@
+# Replace four movie-derived width profiles with measured candidate widths
+
+Use all 40 locked targets, support priors, EEG and schedule weights, centering, clipping and interpolation from the four-movie omitted-category test. Replace only the eight predicted log spans of each candidate with measured spans from 2,048 mesh points disjoint from both grading sets (existing seed 291514). The candidate meshes and evaluator-supplied correct identity are privileged inputs. Grading on disjoint points controls sampling reuse and does not make these inputs available to an EEG decoder.
+
+Compare (a) correct identity plus measured widths against unchanged and against correct identity plus movie widths, and (b) EEG-weighted measured proposals against unchanged, exchanged EEG, schedule, equal weighting and the original EEG-weighted movie proposals. Require positive lower 99% category-bootstrap bounds in each respective set and favorable secondary signs for that stage's criterion. Resample ten categories 10,000 times, seed 291552. Report both stages even if either misses. This is a diagnostic on reused targets, with no new fit or choice of width multiplier.

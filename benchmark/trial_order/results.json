@@ -1,0 +1,101 @@
+{
+  "source_sha256": "2ecfe623dc333de10c35f85fce815e237c20d2f7cc0d166620bdedaeca2bf13a",
+  "viewers": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    8,
+    10,
+    11,
+    12
+  ],
+  "distinct_full_sequences": 4,
+  "same_row_object_fraction_other_viewers": {
+    "2": 0.0023148148148148147,
+    "3": 0.001736111111111111,
+    "4": 0.0011574074074074073,
+    "5": 0.0023148148148148147,
+    "6": 0.0023148148148148147,
+    "8": 0.0023148148148148147,
+    "10": 0.0011574074074074073,
+    "11": 0.0023148148148148147,
+    "12": 0.0011574074074074073
+  },
+  "per_viewer_range": {
+    "new_repeat1_vs_2": {
+      "order_flip": [
+        29,
+        34
+      ],
+      "slot_order_flip": [
+        28,
+        37
+      ],
+      "slot_changed_count": [
+        120,
+        122
+      ],
+      "block_changed_count": [
+        122,
+        122
+      ]
+    },
+    "original_repeat1_vs_2": {
+      "order_flip": [
+        28,
+        35
+      ],
+      "slot_order_flip": [
+        25,
+        36
+      ],
+      "slot_changed_count": [
+        117,
+        122
+      ],
+      "block_changed_count": [
+        122,
+        122
+      ]
+    },
+    "original_repeat1_vs_3": {
+      "order_flip": [
+        26,
+        33
+      ],
+      "slot_order_flip": [
+        21,
+        38
+      ],
+      "slot_changed_count": [
+        117,
+        122
+      ],
+      "block_changed_count": [
+        122,
+        122
+      ]
+    },
+    "original_repeat1_vs_4": {
+      "order_flip": [
+        25,
+        35
+      ],
+      "slot_order_flip": [
+        29,
+        31
+      ],
+      "slot_changed_count": [
+        119,
+        122
+      ],
+      "block_changed_count": [
+        122,
+        122
+      ]
+    }
+  }
+}

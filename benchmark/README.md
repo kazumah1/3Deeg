@@ -1,9 +1,15 @@
 # Benchmark assets
 
-This directory is the single home for primitive-fitting benchmark inputs, methods, results, and visual previews. It contains derived benchmark artifacts only; the downloaded Neuro-3D source data remains under `data/neuro-3d/`.
+[Explore the paired EEG swap result offline](height_profiles/movies/gallery/walkthrough.html). Choose an object pair and a control to see how the two surface losses contribute to the full-panel result. The HTML file can be shared on its own.
+
+[Replay the symposium results](symposium_claims/README.md) from real category-level scores. The portable package checks 28 reported comparisons across eight claims on CPU.
+
+This directory contains primitive-fitting benchmarks and a CPU benchmark for object-specific decoder predictions. It contains derived benchmark artifacts only; the downloaded Neuro-3D source data remains under `data/neuro-3d/`.
 
 | Path | Contents |
 | --- | --- |
+| [Training-shape directions](training_shape_directions/README.md) | Decode a category-conditioned shape from a few coefficients and replay the historical EEG comparison. |
+| [Within-category surface evaluation](within_category_surface/README.md) | Compare correct, swapped and reference surfaces in native and standardized coordinates. |
 | `primitive_10_objects.csv` | Fixed held-out ten-object manifest. |
 | `primitive_10_objects.npz` | The corresponding XYZ and RGB point clouds. |
 | `scripts/prepare_primitive_benchmark.py` | Rebuilds the fixed subset. |
@@ -28,3 +34,9 @@ Run the k=4 comparison with:
 .venv/bin/python benchmark/scripts/benchmark_k_oriented_cuboids.py \
   --manifest benchmark/primitive_10_objects.csv
 ```
+
+[Historical EEG diffusion swap](diffusion_swap/README.md) compares one generation draw with five pooled draws using 144 objects. A teammate can reproduce the surface-error reductions and uncertainty offline from the bundled scores.
+
+[EEG research checkpoint and learning packet](../docs/eeg-followup/README.md) collects the locked object-disjoint diffusion test, the historical object-level audit and the two-family geometry pilot.
+
+[Locked diffusion replication](diffusion_replication/README.md) includes both object panels, numerical replay, geometric sensitivity and the direct movie-versus-outline diagnostic.

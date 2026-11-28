@@ -1,0 +1,486 @@
+{
+  "claims": {
+    "silhouette": {
+      "title": "Filmed silhouettes improve shape on both object panels",
+      "input_budget": "Two same-category stimulus movies supply measured widths and heights in ten views. The starting surface averages five training meshes. No neural input.",
+      "comparisons": [
+        {
+          "id": "silhouette.new.average",
+          "panel": "new",
+          "control": "average",
+          "categories": 61,
+          "objects": 122,
+          "bootstrap_seed": 261201,
+          "archived_estimate_99": [
+            8.059521066673959,
+            1.474169177342745,
+            15.337263782726538
+          ],
+          "ledger": "eeg-learned-category-average/direct-video/fusion-losses.csv",
+          "reference": "eeg-learned-category-average/direct-video/fusion-results.json"
+        },
+        {
+          "id": "silhouette.new.outline_swap",
+          "panel": "new",
+          "control": "outline_swap",
+          "categories": 61,
+          "objects": 122,
+          "bootstrap_seed": 261201,
+          "archived_estimate_99": [
+            22.182072902253893,
+            10.180378651438696,
+            34.34053959135137
+          ],
+          "ledger": "eeg-learned-category-average/direct-video/fusion-losses.csv",
+          "reference": "eeg-learned-category-average/direct-video/fusion-results.json"
+        },
+        {
+          "id": "silhouette.original.average",
+          "panel": "original",
+          "control": "average",
+          "categories": 61,
+          "objects": 122,
+          "bootstrap_seed": 261201,
+          "archived_estimate_99": [
+            11.283482545481572,
+            3.7200935739061647,
+            19.38584394479984
+          ],
+          "ledger": "eeg-learned-category-average/direct-video/fusion-losses.csv",
+          "reference": "eeg-learned-category-average/direct-video/fusion-results.json"
+        },
+        {
+          "id": "silhouette.original.outline_swap",
+          "panel": "original",
+          "control": "outline_swap",
+          "categories": 61,
+          "objects": 122,
+          "bootstrap_seed": 261201,
+          "archived_estimate_99": [
+            27.94588564976097,
+            13.361376924736652,
+            41.516694257312444
+          ],
+          "ledger": "eeg-learned-category-average/direct-video/fusion-losses.csv",
+          "reference": "eeg-learned-category-average/direct-video/fusion-results.json"
+        }
+      ]
+    },
+    "diffusion_swap": {
+      "title": "Historical diffusion benefits from the correct EEG assignment",
+      "input_budget": "Pooled EEG, category medoid and same-category sibling, archived diffusion weights and matched noise. Surface estimates are adjusted medoids. Alignment is fitted independently toward the training medoid.",
+      "comparisons": [
+        {
+          "id": "diffusion_swap.historical.swapped",
+          "panel": "historical",
+          "control": "swapped",
+          "categories": 72,
+          "objects": 144,
+          "bootstrap_seed": 261128,
+          "archived_estimate_99": [
+            10.166699813550972,
+            4.461742294757862,
+            17.21115848198098
+          ],
+          "ledger": "global-local-surface/proportions/surfaces.csv.gz",
+          "reference": "global-local-surface/proportions/results.json"
+        },
+        {
+          "id": "diffusion_swap.historical.aligned_swapped",
+          "panel": "historical",
+          "control": "aligned_swapped",
+          "categories": 72,
+          "objects": 144,
+          "bootstrap_seed": 261128,
+          "archived_estimate_99": [
+            6.853513492218488,
+            1.7164284379501897,
+            12.362218499805426
+          ],
+          "ledger": "global-local-surface/proportions/surfaces.csv.gz",
+          "reference": "global-local-surface/proportions/results.json"
+        }
+      ]
+    },
+    "diffusion_average": {
+      "title": "Historical diffusion improves the learned category average",
+      "input_budget": "Two pooled same-category EEGs, learned training-category average and matched noise. Paired edit evaluated on the original diffusion objects.",
+      "comparisons": [
+        {
+          "id": "diffusion_average.historical.average",
+          "panel": "historical",
+          "control": "average",
+          "categories": 72,
+          "objects": 144,
+          "bootstrap_seed": 261130,
+          "archived_estimate_99": [
+            3.404327919237693,
+            0.2479689406628572,
+            7.000440935569443
+          ],
+          "ledger": "eeg-learned-category-average/contrast-losses.csv",
+          "reference": "diffusion-resplit/distribution/results.json"
+        },
+        {
+          "id": "diffusion_average.historical.swap",
+          "panel": "historical",
+          "control": "swap",
+          "categories": 72,
+          "objects": 144,
+          "bootstrap_seed": 261130,
+          "archived_estimate_99": [
+            9.9593248948058,
+            4.0734963883603745,
+            16.555262525294427
+          ],
+          "ledger": "eeg-learned-category-average/contrast-losses.csv",
+          "reference": "diffusion-resplit/distribution/results.json"
+        }
+      ]
+    },
+    "boxes": {
+      "title": "The two-box edit improves both panels",
+      "input_budget": "Two pooled same-category EEGs and a training-category average. Both original and newer objects were excluded from this two-box fit. Two fitting seeds share the same objects.",
+      "comparisons": [
+        {
+          "id": "boxes.new.average",
+          "panel": "new",
+          "control": "average",
+          "categories": 61,
+          "objects": 122,
+          "bootstrap_seed": 261130,
+          "archived_estimate_99": [
+            -3.159985315293734,
+            -6.853494787779482,
+            0.5476928897811014
+          ],
+          "ledger": "eeg-learned-category-average/contrast-losses.csv",
+          "reference": "diffusion-resplit/distribution/results.json"
+        },
+        {
+          "id": "boxes.new.swap",
+          "panel": "new",
+          "control": "swap",
+          "categories": 61,
+          "objects": 122,
+          "bootstrap_seed": 261130,
+          "archived_estimate_99": [
+            0.7827227790196956,
+            -6.563659640431685,
+            9.053701916340952
+          ],
+          "ledger": "eeg-learned-category-average/contrast-losses.csv",
+          "reference": "diffusion-resplit/distribution/results.json"
+        },
+        {
+          "id": "boxes.original.average",
+          "panel": "original",
+          "control": "average",
+          "categories": 61,
+          "objects": 122,
+          "bootstrap_seed": 261130,
+          "archived_estimate_99": [
+            1.661918829532394,
+            -1.3304248055518837,
+            5.027626970054665
+          ],
+          "ledger": "eeg-learned-category-average/contrast-losses.csv",
+          "reference": "diffusion-resplit/distribution/results.json"
+        },
+        {
+          "id": "boxes.original.swap",
+          "panel": "original",
+          "control": "swap",
+          "categories": 61,
+          "objects": 122,
+          "bootstrap_seed": 261130,
+          "archived_estimate_99": [
+            7.973786478682587,
+            1.9777203397058565,
+            15.034577717297216
+          ],
+          "ledger": "eeg-learned-category-average/contrast-losses.csv",
+          "reference": "diffusion-resplit/distribution/results.json"
+        }
+      ]
+    },
+    "geometry": {
+      "title": "True proportions improve the stronger EEG-3D category shape",
+      "input_budget": "Two true mesh measurements from points disjoint from grading, known category and a shape chosen once using training-category proportions. Privileged geometric control.",
+      "comparisons": [
+        {
+          "id": "geometry.new.prior",
+          "panel": "new",
+          "control": "prior",
+          "categories": 61,
+          "objects": 122,
+          "bootstrap_seed": 261130,
+          "archived_estimate_99": [
+            6.938490629842309,
+            4.1136728536394385,
+            10.082231785441836
+          ],
+          "ledger": "eeg-paired-proportions/surface-costs.csv.gz",
+          "reference": "eeg-paired-proportions/summary.csv"
+        },
+        {
+          "id": "geometry.new.reverse",
+          "panel": "new",
+          "control": "reverse",
+          "categories": 61,
+          "objects": 122,
+          "bootstrap_seed": 261130,
+          "archived_estimate_99": [
+            24.094391379354786,
+            16.247201464081584,
+            32.09371783538989
+          ],
+          "ledger": "eeg-paired-proportions/surface-costs.csv.gz",
+          "reference": "eeg-paired-proportions/summary.csv"
+        },
+        {
+          "id": "geometry.original.prior",
+          "panel": "original",
+          "control": "prior",
+          "categories": 61,
+          "objects": 122,
+          "bootstrap_seed": 261130,
+          "archived_estimate_99": [
+            9.797568116891696,
+            6.35983278247867,
+            13.592138235307182
+          ],
+          "ledger": "eeg-paired-proportions/surface-costs.csv.gz",
+          "reference": "eeg-paired-proportions/summary.csv"
+        },
+        {
+          "id": "geometry.original.reverse",
+          "panel": "original",
+          "control": "reverse",
+          "categories": 61,
+          "objects": 122,
+          "bootstrap_seed": 261130,
+          "archived_estimate_99": [
+            28.92759531027368,
+            19.96358472714913,
+            36.54372590978745
+          ],
+          "ledger": "eeg-paired-proportions/surface-costs.csv.gz",
+          "reference": "eeg-paired-proportions/summary.csv"
+        }
+      ]
+    },
+    "eeg_proportions": {
+      "title": "Direct EEG predicts a useful proportion edit on both panels",
+      "input_budget": "Two query objects, two EEG observations per object from each of ten screened viewers, known category and the fixed category shape. Timing control receives order features.",
+      "comparisons": [
+        {
+          "id": "eeg_proportions.new.prior",
+          "panel": "new",
+          "control": "prior",
+          "categories": 61,
+          "objects": 122,
+          "bootstrap_seed": 261130,
+          "archived_estimate_99": [
+            -1.6856587672281045,
+            -4.089765448621917,
+            0.5860337103191372
+          ],
+          "ledger": "eeg-paired-proportions/surface-costs.csv.gz",
+          "reference": "eeg-paired-proportions/summary.csv"
+        },
+        {
+          "id": "eeg_proportions.new.reverse",
+          "panel": "new",
+          "control": "reverse",
+          "categories": 61,
+          "objects": 122,
+          "bootstrap_seed": 261130,
+          "archived_estimate_99": [
+            -1.2830942157581626,
+            -5.020963206690795,
+            2.1919843939707593
+          ],
+          "ledger": "eeg-paired-proportions/surface-costs.csv.gz",
+          "reference": "eeg-paired-proportions/summary.csv"
+        },
+        {
+          "id": "eeg_proportions.new.timing",
+          "panel": "new",
+          "control": "timing",
+          "categories": 61,
+          "objects": 122,
+          "bootstrap_seed": 261130,
+          "archived_estimate_99": [
+            -1.1419765939147286,
+            -3.844538916616995,
+            1.4728513026860048
+          ],
+          "ledger": "eeg-paired-proportions/surface-costs.csv.gz",
+          "reference": "eeg-paired-proportions/summary.csv"
+        },
+        {
+          "id": "eeg_proportions.original.prior",
+          "panel": "original",
+          "control": "prior",
+          "categories": 61,
+          "objects": 122,
+          "bootstrap_seed": 261130,
+          "archived_estimate_99": [
+            -2.141813051678265,
+            -4.624243197270892,
+            0.1022429323316185
+          ],
+          "ledger": "eeg-paired-proportions/surface-costs.csv.gz",
+          "reference": "eeg-paired-proportions/summary.csv"
+        },
+        {
+          "id": "eeg_proportions.original.reverse",
+          "panel": "original",
+          "control": "reverse",
+          "categories": 61,
+          "objects": 122,
+          "bootstrap_seed": 261130,
+          "archived_estimate_99": [
+            -1.7066472980307612,
+            -6.560500298650528,
+            2.7623553800979472
+          ],
+          "ledger": "eeg-paired-proportions/surface-costs.csv.gz",
+          "reference": "eeg-paired-proportions/summary.csv"
+        },
+        {
+          "id": "eeg_proportions.original.timing",
+          "panel": "original",
+          "control": "timing",
+          "categories": 61,
+          "objects": 122,
+          "bootstrap_seed": 261130,
+          "archived_estimate_99": [
+            -1.061127664673811,
+            -3.135725386130288,
+            0.9879582951398058
+          ],
+          "ledger": "eeg-paired-proportions/surface-costs.csv.gz",
+          "reference": "eeg-paired-proportions/summary.csv"
+        }
+      ]
+    },
+    "fmri_known": {
+      "title": "Repeated fMRI improves shape in known categories",
+      "input_budget": "Pooled same-run differences from two query objects across repeated fMRI scans and disjoint viewer groups. The starting shape averages 56 independent training examples per category.",
+      "comparisons": [
+        {
+          "id": "fmri_known.known.prior",
+          "panel": "known",
+          "control": "prior",
+          "categories": 10,
+          "objects": 40,
+          "bootstrap_seed": 261130,
+          "archived_estimate_99": [
+            0.9807772727769336,
+            0.1394607919804549,
+            2.6561723877886534
+          ],
+          "ledger": "fmri-shape-proportions/edits.csv.gz",
+          "reference": "fmri-shape-proportions/edit-summary.csv"
+        },
+        {
+          "id": "fmri_known.known.swap",
+          "panel": "known",
+          "control": "swap",
+          "categories": 10,
+          "objects": 40,
+          "bootstrap_seed": 261130,
+          "archived_estimate_99": [
+            2.9947472818715903,
+            1.5317359795963794,
+            6.058172949310234
+          ],
+          "ledger": "fmri-shape-proportions/edits.csv.gz",
+          "reference": "fmri-shape-proportions/edit-summary.csv"
+        },
+        {
+          "id": "fmri_known.known.scrambled",
+          "panel": "known",
+          "control": "scrambled",
+          "categories": 10,
+          "objects": 40,
+          "bootstrap_seed": 261130,
+          "archived_estimate_99": [
+            1.341297991409529,
+            0.5556210177327134,
+            2.8536160125703085
+          ],
+          "ledger": "fmri-shape-proportions/edits.csv.gz",
+          "reference": "fmri-shape-proportions/edit-summary.csv"
+        }
+      ]
+    },
+    "fmri_new": {
+      "title": "Repeated fMRI improves shape in new categories",
+      "input_budget": "Pooled same-run differences from two query objects across repeated fMRI scans and disjoint viewer groups. The starting shape averages two labeled examples from each new category, both disjoint from the target pair.",
+      "comparisons": [
+        {
+          "id": "fmri_new.new_categories.prior",
+          "panel": "new_categories",
+          "control": "prior",
+          "categories": 10,
+          "objects": 40,
+          "bootstrap_seed": 261130,
+          "archived_estimate_99": [
+            -0.1083675398848127,
+            -1.4327703691460638,
+            1.6100819764468046
+          ],
+          "ledger": "fmri-shape-proportions/transport-losses.csv.gz",
+          "reference": "fmri-shape-proportions/transport-summary.csv"
+        },
+        {
+          "id": "fmri_new.new_categories.swap",
+          "panel": "new_categories",
+          "control": "swap",
+          "categories": 10,
+          "objects": 40,
+          "bootstrap_seed": 261130,
+          "archived_estimate_99": [
+            0.9423786126402822,
+            -1.492527044017996,
+            4.2733153808651885
+          ],
+          "ledger": "fmri-shape-proportions/transport-losses.csv.gz",
+          "reference": "fmri-shape-proportions/transport-summary.csv"
+        },
+        {
+          "id": "fmri_new.new_categories.scrambled",
+          "panel": "new_categories",
+          "control": "scrambled",
+          "categories": 10,
+          "objects": 40,
+          "bootstrap_seed": 261130,
+          "archived_estimate_99": [
+            0.1667880036236857,
+            -1.0557235308829127,
+            1.844125671265782
+          ],
+          "ledger": "fmri-shape-proportions/transport-losses.csv.gz",
+          "reference": "fmri-shape-proportions/transport-summary.csv"
+        }
+      ]
+    }
+  },
+  "source_sha256": {
+    "eeg-learned-category-average/direct-video/fusion-losses.csv": "1ee2767eecfa9d48d469bdd5182a6b5400380cbf28f468bcaa6a8f8d57c4a657",
+    "eeg-learned-category-average/direct-video/fusion-results.json": "a16a0ee8556aa688aaa9a91d165c60dd695cf77211eca45fa33c0c74acde4a9a",
+    "global-local-surface/proportions/surfaces.csv.gz": "6fd7e90848161e97649619fb947cf3c4b58cf8aac37b80d451256ee73c777bc5",
+    "global-local-surface/proportions/results.json": "984b3337b9e90ca069237fe874cad922742e8d9562965eb398c0fd00feadae0d",
+    "eeg-learned-category-average/contrast-losses.csv": "d760c7f7a5690934aacaccbeee3eae6e4692f3036a7a91dd58220ea79c17bc86",
+    "diffusion-resplit/distribution/results.json": "e9869484cbad7e5d1e6e5e138776f7d454c377f796ce2d36a2848bc69799da9f",
+    "eeg-paired-proportions/surface-costs.csv.gz": "afa7e25148dcafd8298d9fa797e1fa332c895553cc27caa083252e9ada18182a",
+    "eeg-paired-proportions/summary.csv": "dc1036eba08c3c31c50722ccb5e955c0c1c378a00fac99a7fa9673c4ccf15c84",
+    "fmri-shape-proportions/edits.csv.gz": "37934567b03161af5124f221ae17171c6a8f8cd376a2c5f2805c1638c95d8434",
+    "fmri-shape-proportions/edit-summary.csv": "32bb1a2dc1d42a06dbb27890d32894589dc2370bbf519fd602f374f93a4ebdbd",
+    "fmri-shape-proportions/transport-losses.csv.gz": "741f66a121c68b1a6ba198514c617638de373b68b36d8654009235eddaca1c6c",
+    "fmri-shape-proportions/transport-summary.csv": "712eb3c6de093cdfea4be0f694f7c3af046c0548420919ef38ab9d126ff4935a"
+  }
+}

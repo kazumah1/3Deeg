@@ -1,0 +1,106 @@
+{
+  "represented_primary": {
+    "categories": 61,
+    "wins_against_both": 27,
+    "peer": {
+      "wins": 40,
+      "ties": 0,
+      "median_pct": 0.48642534404445387,
+      "full_pct": 1.9819211833424206,
+      "loo_range": [
+        1.589314375386116,
+        2.0986388272961
+      ],
+      "without_top_three_pct": 1.0693747746330469
+    },
+    "unchanged": {
+      "wins": 35,
+      "ties": 0,
+      "median_pct": 0.8877892770433711,
+      "full_pct": 1.8886588955491834,
+      "loo_range": [
+        1.5938751358123315,
+        2.133023249392897
+      ],
+      "without_top_three_pct": 1.075418513006427
+    }
+  },
+  "represented_second": {
+    "categories": 61,
+    "wins_against_both": 27,
+    "peer": {
+      "wins": 40,
+      "ties": 0,
+      "median_pct": 0.4831762946564589,
+      "full_pct": 1.9892646974920307,
+      "loo_range": [
+        1.5908806198387515,
+        2.1107700795106594
+      ],
+      "without_top_three_pct": 1.0747784839959578
+    },
+    "unchanged": {
+      "wins": 34,
+      "ties": 0,
+      "median_pct": 0.8493950375498303,
+      "full_pct": 1.8881425559049667,
+      "loo_range": [
+        1.58554885243264,
+        2.1306260558795516
+      ],
+      "without_top_three_pct": 1.0625890068100001
+    }
+  },
+  "omitted_primary": {
+    "categories": 10,
+    "wins_against_both": 4,
+    "peer": {
+      "wins": 6,
+      "ties": 0,
+      "median_pct": 0.06497271725834342,
+      "full_pct": 0.038198894570617516,
+      "loo_range": [
+        -0.10908242430759253,
+        0.27015996800561093
+      ],
+      "without_top_three_pct": -0.4023773593413509
+    },
+    "unchanged": {
+      "wins": 4,
+      "ties": 0,
+      "median_pct": -0.8741238781557055,
+      "full_pct": 0.6847069029918001,
+      "loo_range": [
+        -0.9603159902234254,
+        1.8020158571543603
+      ],
+      "without_top_three_pct": -3.184615255619586
+    }
+  },
+  "omitted_second": {
+    "categories": 10,
+    "wins_against_both": 4,
+    "peer": {
+      "wins": 6,
+      "ties": 0,
+      "median_pct": 0.06747390585553914,
+      "full_pct": 0.01940233365793122,
+      "loo_range": [
+        -0.11861155229670423,
+        0.26033081753778364
+      ],
+      "without_top_three_pct": -0.40983227310681475
+    },
+    "unchanged": {
+      "wins": 4,
+      "ties": 0,
+      "median_pct": -0.8067585263387467,
+      "full_pct": 0.7163157536098098,
+      "loo_range": [
+        -0.9385560329010121,
+        1.8368067409009292
+      ],
+      "without_top_three_pct": -3.175039917817816
+    }
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "new": {
+    "retained": 19,
+    "correct_retained": 17,
+    "skipped": 42,
+    "correct_skipped": 23,
+    "retained_mean_forecast": 0.8217826764452024,
+    "brier": 0.20878935827812803,
+    "constant_brier": 0.2276775956284153,
+    "brier_gain": [
+      0.018888237350287284,
+      -0.01163015279399412,
+      0.048411355864077146
+    ]
+  },
+  "original": {
+    "retained": 12,
+    "correct_retained": 10,
+    "skipped": 49,
+    "correct_skipped": 32,
+    "retained_mean_forecast": 0.8184924121669331,
+    "brier": 0.20592581496130882,
+    "constant_brier": 0.21639344262295085,
+    "brier_gain": [
+      0.010467627661642014,
+      -0.019563795570465347,
+      0.04016343972141758
+    ]
+  }
+}

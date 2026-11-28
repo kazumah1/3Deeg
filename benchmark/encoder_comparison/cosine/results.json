@@ -1,0 +1,46 @@
+{
+  "objects": 244,
+  "correct": 88,
+  "baseline_correct": 87,
+  "corrected": 4,
+  "previously_correct_lost": 3,
+  "primary": {
+    "corrections_lowering_error": 2,
+    "corrections_raising_error": 2,
+    "existing_encoder": [
+      -0.16155240307336172,
+      -1.4036163442688605,
+      0.7884045069742984
+    ],
+    "exchanged_queries": [
+      4.202254150391315,
+      0.002474512601862092,
+      8.637755966376268
+    ],
+    "unchanged_shape": [
+      1.508937427886048,
+      -2.769181292990514,
+      5.148392857750433
+    ]
+  },
+  "second": {
+    "corrections_lowering_error": 2,
+    "corrections_raising_error": 2,
+    "existing_encoder": [
+      -0.17210904647511072,
+      -1.4226329661143553,
+      0.7816427413547923
+    ],
+    "exchanged_queries": [
+      4.227924257238447,
+      0.02076441176834974,
+      8.6964840343477
+    ],
+    "unchanged_shape": [
+      1.5077714766589478,
+      -2.8054798222846227,
+      5.167626592499766
+    ]
+  },
+  "choices_changed": 17
+}

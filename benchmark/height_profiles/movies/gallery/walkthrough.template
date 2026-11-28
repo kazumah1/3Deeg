@@ -1,0 +1,34 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>How much does EEG change the shape?</title>
+<style>body{font:17px/1.5 system-ui,sans-serif;background:#f7f7f1;color:#182f32;max-width:48rem;margin:auto;padding:2rem 1rem}h1,h2{line-height:1.15}h1{font-size:clamp(2rem,6vw,3.5rem)}label{display:inline-block;margin:.3rem 1rem .5rem 0}select{display:block;font:inherit;padding:.3rem;max-width:100%}table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums}td,th{text-align:right;padding:.45rem;border-bottom:1px solid #c5cfcb}th:first-child,td:first-child{text-align:left}output{display:block;font-size:1.25rem;font-weight:650;color:#185951}section{border-top:2px solid #275d60;margin-top:1.6rem}small{display:block}</style>
+<h1>How much does EEG change the shape?</h1>
+<p>Ten calibrated viewers saw two objects from the same category. The decoder received both candidate movies and both pooled EEG responses. Their match determined which way to adjust a category-average shape. A stronger match produced a larger edit.</p>
+<label>Comparison<select id="arm"></select></label><label>Surface sample<select id="sample"><option value="primary">Primary points</option><option value="second">Second set of points</option></select></label>
+<section><h2>One pair of objects</h2><label>Category<select id="category"></select></label><p id="explain"></p>
+<table><thead><tr><th>Object</th><th>EEG loss</th><th>Control loss</th></tr></thead><tbody id="rows"></tbody></table><p id="pair"></p></section>
+<section><h2>Across all 61 pairs</h2><output id="pooled" aria-live="polite"></output><p id="bounds"></p>
+<p>Loss measures squared distances between predicted and target surfaces in both directions. Smaller is better. Average the two objects, then average all 61 categories equally. Percent gain is 100 × (1 − mean EEG loss / mean control loss).</p>
+<p>Each interval resamples whole categories. Both point samples grade the same predictions and objects. The recording-order comparison gives both rules the same edit size, isolating their choice of direction.</p></section>
+<script>
+const data=DATA_PAYLOAD;
+const el=id=>document.getElementById(id);
+const descriptions={unchanged:'The control returns the category-average shape.',reversed:'The control exchanges the two EEG inputs while keeping the candidate movies and edit size fixed.',timing_sign_eeg_size:'The control uses recording order to choose the direction and takes its edit size from EEG.'};
+function options(id,entries){for(const [value,label] of entries){el(id).add(new Option(label,value));}}
+options('arm',Object.entries(data.arms));el('arm').value='reversed';
+options('category',Object.keys(data.scores.primary).sort().map(k=>[k,k]));
+function render(){
+ const arm=el('arm').value,sample=el('sample').value,groups=data.scores[sample];
+ const objects=groups[el('category').value], body=el('rows');body.replaceChildren();
+ const means=pair=>Object.values(pair).reduce(([x,y],r)=>[x+r.eeg/2,y+r[arm]/2],[0,0]);
+ function row(values){const tr=body.insertRow();for(const value of values)tr.insertCell().textContent=value;}
+ for(const [id,r] of Object.entries(objects))row([id,r.eeg.toFixed(6),r[arm].toFixed(6)]);
+ const [x,y]=means(objects);row(['Pair mean',x.toFixed(6),y.toFixed(6)]);
+ const [a,b]=Object.values(groups).map(means).reduce(([x,y],[p,q])=>[x+p,y+q],[0,0]);
+ function gain(x,y){const g=100*(1-x/y);return Math.abs(g).toFixed(2)+'% '+(g>=0?'lower':'higher')+' surface loss with EEG';}
+ el('explain').textContent=descriptions[arm];el('pair').textContent=gain(x,y)+' for this pair.';
+ el('pooled').textContent=gain(a,b)+' across the full panel.';
+ const [,lo,hi]=data.intervals[sample][arm];
+ el('bounds').textContent='Archived 99% interval for percent reduction: '+lo.toFixed(2)+'% to '+hi.toFixed(2)+'%. '+(lo<=0 && hi>=0?'The interval includes zero.':'The interval favors the matched EEG inputs.');
+}
+for(const id of ['arm','sample','category'])el(id).addEventListener('change',render);
+render();
+</script></html>

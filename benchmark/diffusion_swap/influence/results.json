@@ -1,0 +1,53 @@
+{
+  "objects_beating_both_controls": 66,
+  "swapped": {
+    "relative_reduction_pct": 10.166699813550958,
+    "target_win_counts_per_category": {
+      "0": 11,
+      "1": 36,
+      "2": 25
+    },
+    "target_ties": 0,
+    "categories_positive_on_average": 47,
+    "drop_one_range_pct": [
+      8.151610791145545,
+      10.863241232303626
+    ],
+    "drop_seven_reduction_pct": 4.570159210341227,
+    "seven_share_of_positive_benefit_pct": 56.64514300035921,
+    "seven_categories": [
+      "71_watch",
+      "49_pliers",
+      "68_trophy_cup",
+      "43_motorcycle",
+      "40_mallet",
+      "17_computer_keyboard",
+      "14_cat"
+    ]
+  },
+  "medoid": {
+    "relative_reduction_pct": 10.046948668159791,
+    "target_win_counts_per_category": {
+      "0": 16,
+      "1": 26,
+      "2": 30
+    },
+    "target_ties": 0,
+    "categories_positive_on_average": 44,
+    "drop_one_range_pct": [
+      7.66822581102175,
+      10.705247880630116
+    ],
+    "drop_seven_reduction_pct": 3.564617494984465,
+    "seven_share_of_positive_benefit_pct": 53.00619159513188,
+    "seven_categories": [
+      "71_watch",
+      "49_pliers",
+      "14_cat",
+      "37_knife",
+      "43_motorcycle",
+      "68_trophy_cup",
+      "03_army_tank"
+    ]
+  }
+}

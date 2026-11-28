@@ -7,3 +7,6 @@ __pycache__/
 *.zip.part
 .DS_Store
 /runs/
+
+# Local Modal console output can include account or token identifiers.
+/benchmark/encoder_comparison/paired/refit/*.log

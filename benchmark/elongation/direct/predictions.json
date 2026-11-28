@@ -1,0 +1,490 @@
+[
+  {
+    "category": "01_airplane",
+    "first": "01_airplane_00",
+    "second": "01_airplane_06",
+    "eeg": -0.2615450106951509,
+    "movie": 0.019589606707137587,
+    "timing": 0.1447893114628849
+  },
+  {
+    "category": "02_apple",
+    "first": "02_apple_01",
+    "second": "02_apple_03",
+    "eeg": 0.039045234216253694,
+    "movie": 0.037820069750183254,
+    "timing": 0.05974859494676736
+  },
+  {
+    "category": "03_army_tank",
+    "first": "03_army_tank_01",
+    "second": "03_army_tank_05",
+    "eeg": 0.07716038286655874,
+    "movie": 0.15104582022314542,
+    "timing": 0.18863872997695252
+  },
+  {
+    "category": "05_basket",
+    "first": "05_basket_00",
+    "second": "05_basket_03",
+    "eeg": 0.061859314855798826,
+    "movie": 0.09037650273581026,
+    "timing": -0.1751058390150767
+  },
+  {
+    "category": "06_bathtub",
+    "first": "06_bathtub_00",
+    "second": "06_bathtub_02",
+    "eeg": -0.08028199197314113,
+    "movie": -0.11836740848323567,
+    "timing": 0.006578547907624863
+  },
+  {
+    "category": "07_bed",
+    "first": "07_bed_01",
+    "second": "07_bed_02",
+    "eeg": -0.045123613809728985,
+    "movie": -0.23513441201300572,
+    "timing": 0.006960086781121617
+  },
+  {
+    "category": "08_bench",
+    "first": "08_bench_01",
+    "second": "08_bench_04",
+    "eeg": 0.16138057822122648,
+    "movie": -0.15253832892867286,
+    "timing": 0.11524880500154595
+  },
+  {
+    "category": "09_birdhouse",
+    "first": "09_birdhouse_00",
+    "second": "09_birdhouse_06",
+    "eeg": -0.1424486704437567,
+    "movie": -0.07754663321923293,
+    "timing": -0.11010173813358264
+  },
+  {
+    "category": "10_bottle",
+    "first": "10_bottle_00",
+    "second": "10_bottle_03",
+    "eeg": -0.05266764618161347,
+    "movie": 0.08853579226244253,
+    "timing": -0.01214986477663752
+  },
+  {
+    "category": "11_cabinet",
+    "first": "11_cabinet_02",
+    "second": "11_cabinet_03",
+    "eeg": 0.0018934550969199881,
+    "movie": 0.021448771601304463,
+    "timing": 0.029695940561584346
+  },
+  {
+    "category": "12_camera",
+    "first": "12_camera_05",
+    "second": "12_camera_06",
+    "eeg": -0.029160493321302276,
+    "movie": -0.0014835342084974102,
+    "timing": 0.12567841151691336
+  },
+  {
+    "category": "13_can",
+    "first": "13_can_02",
+    "second": "13_can_04",
+    "eeg": 0.05002988880070691,
+    "movie": 0.16290522972138216,
+    "timing": 0.23373347910957815
+  },
+  {
+    "category": "14_cat",
+    "first": "14_cat_02",
+    "second": "14_cat_06",
+    "eeg": 0.0960098382341674,
+    "movie": 0.10298659437894027,
+    "timing": 0.16415385170403224
+  },
+  {
+    "category": "15_chair",
+    "first": "15_chair_02",
+    "second": "15_chair_04",
+    "eeg": -0.11802578487233656,
+    "movie": -0.06586674124206257,
+    "timing": 0.15201478434825347
+  },
+  {
+    "category": "16_Christmas_tree",
+    "first": "16_Christmas_tree_03",
+    "second": "16_Christmas_tree_04",
+    "eeg": 0.27957138105446644,
+    "movie": -0.01528542154523524,
+    "timing": -0.04019850390209144
+  },
+  {
+    "category": "17_computer_keyboard",
+    "first": "17_computer_keyboard_05",
+    "second": "17_computer_keyboard_06",
+    "eeg": 0.003617097872487929,
+    "movie": -0.01633192445008161,
+    "timing": -0.011357378435401584
+  },
+  {
+    "category": "18_cone",
+    "first": "18_cone_03",
+    "second": "18_cone_04",
+    "eeg": 0.004135989034614862,
+    "movie": 0.027910979067689454,
+    "timing": 0.004882352703575525
+  },
+  {
+    "category": "19_control",
+    "first": "19_control_03",
+    "second": "19_control_05",
+    "eeg": 0.18540260450073154,
+    "movie": 0.020829299773921783,
+    "timing": 0.05926904398623169
+  },
+  {
+    "category": "20_earphone",
+    "first": "20_earphone_04",
+    "second": "20_earphone_05",
+    "eeg": 0.09063397551934088,
+    "movie": 0.12678020043987154,
+    "timing": 0.16171394578392226
+  },
+  {
+    "category": "21_elephant",
+    "first": "21_elephant_01",
+    "second": "21_elephant_02",
+    "eeg": -0.19056799810057662,
+    "movie": 0.0007867707542475247,
+    "timing": -0.02742546879558938
+  },
+  {
+    "category": "22_fire_extinguisher",
+    "first": "22_fire_extinguisher_00",
+    "second": "22_fire_extinguisher_03",
+    "eeg": -0.06252865020946813,
+    "movie": -0.05347561116749616,
+    "timing": -0.08506557371236942
+  },
+  {
+    "category": "23_fireplug",
+    "first": "23_fireplug_00",
+    "second": "23_fireplug_06",
+    "eeg": 0.045075985161642,
+    "movie": 0.05007526605592133,
+    "timing": 0.12151756731839705
+  },
+  {
+    "category": "25_frog",
+    "first": "25_frog_00",
+    "second": "25_frog_03",
+    "eeg": 0.10559428749927899,
+    "movie": 0.20878419253412653,
+    "timing": -0.011891392067841778
+  },
+  {
+    "category": "26_giraffe",
+    "first": "26_giraffe_02",
+    "second": "26_giraffe_04",
+    "eeg": 0.04874627389680915,
+    "movie": 0.06200886535558167,
+    "timing": -0.04277614413321788
+  },
+  {
+    "category": "27_guitar",
+    "first": "27_guitar_04",
+    "second": "27_guitar_06",
+    "eeg": 0.050601127561481,
+    "movie": 0.06575674434131089,
+    "timing": 0.08545143746136105
+  },
+  {
+    "category": "28_gun",
+    "first": "28_gun_00",
+    "second": "28_gun_05",
+    "eeg": 0.13094530130601462,
+    "movie": 0.07547921688989745,
+    "timing": 0.052964148836352386
+  },
+  {
+    "category": "29_helicopter",
+    "first": "29_helicopter_00",
+    "second": "29_helicopter_06",
+    "eeg": -0.16730706437419837,
+    "movie": 0.03641139561927047,
+    "timing": 0.2746848608124951
+  },
+  {
+    "category": "30_helmet",
+    "first": "30_helmet_05",
+    "second": "30_helmet_06",
+    "eeg": 0.1342786946504665,
+    "movie": -0.040165389964869486,
+    "timing": -0.2388978364539468
+  },
+  {
+    "category": "32_icecream",
+    "first": "32_icecream_02",
+    "second": "32_icecream_03",
+    "eeg": 0.049589001988603915,
+    "movie": 0.18581406923049476,
+    "timing": -0.0707109429704323
+  },
+  {
+    "category": "33_jar",
+    "first": "33_jar_01",
+    "second": "33_jar_05",
+    "eeg": 0.10548213333685688,
+    "movie": 0.1896643611734083,
+    "timing": -0.17179029336745819
+  },
+  {
+    "category": "34_keg",
+    "first": "34_keg_00",
+    "second": "34_keg_06",
+    "eeg": -0.004092319494759737,
+    "movie": 0.2717525888876433,
+    "timing": -0.044273716591169576
+  },
+  {
+    "category": "35_key",
+    "first": "35_key_04",
+    "second": "35_key_06",
+    "eeg": 0.2107770011487363,
+    "movie": -0.01842621021568755,
+    "timing": -0.1374312336320276
+  },
+  {
+    "category": "36_kitten",
+    "first": "36_kitten_03",
+    "second": "36_kitten_05",
+    "eeg": -0.19711359840791737,
+    "movie": 0.11347007111652394,
+    "timing": 0.054131863786168556
+  },
+  {
+    "category": "37_knife",
+    "first": "37_knife_00",
+    "second": "37_knife_03",
+    "eeg": -0.14741430723345275,
+    "movie": 0.09715603339437114,
+    "timing": 0.0786670993614035
+  },
+  {
+    "category": "38_lampshade",
+    "first": "38_lampshade_00",
+    "second": "38_lampshade_06",
+    "eeg": 0.022843133805718112,
+    "movie": 0.2003025229779616,
+    "timing": 0.12095432720272158
+  },
+  {
+    "category": "39_lightbulb",
+    "first": "39_lightbulb_01",
+    "second": "39_lightbulb_05",
+    "eeg": -0.19438995678386373,
+    "movie": 0.06408923643377643,
+    "timing": 0.03728849903079477
+  },
+  {
+    "category": "40_mallet",
+    "first": "40_mallet_00",
+    "second": "40_mallet_04",
+    "eeg": 0.10663340439598226,
+    "movie": 0.15538669065172062,
+    "timing": -0.031829374702377816
+  },
+  {
+    "category": "42_microphone",
+    "first": "42_microphone_03",
+    "second": "42_microphone_05",
+    "eeg": -0.018557173058861405,
+    "movie": 0.0711675922298129,
+    "timing": 0.018181010188791855
+  },
+  {
+    "category": "43_motorcycle",
+    "first": "43_motorcycle_00",
+    "second": "43_motorcycle_01",
+    "eeg": -0.009642451344529571,
+    "movie": -0.09554173838309792,
+    "timing": 0.06545817085268653
+  },
+  {
+    "category": "44_mug",
+    "first": "44_mug_01",
+    "second": "44_mug_04",
+    "eeg": 0.08139433881471263,
+    "movie": -0.04915067788132365,
+    "timing": 0.08161918048972878
+  },
+  {
+    "category": "45_mushroom",
+    "first": "45_mushroom_01",
+    "second": "45_mushroom_06",
+    "eeg": -0.1949554315056573,
+    "movie": -0.4139978224945702,
+    "timing": -0.17081914416832678
+  },
+  {
+    "category": "47_pickup_truck",
+    "first": "47_pickup_truck_00",
+    "second": "47_pickup_truck_01",
+    "eeg": -0.04068978307338912,
+    "movie": 0.07902105615048223,
+    "timing": 0.028362662791961122
+  },
+  {
+    "category": "48_pillow",
+    "first": "48_pillow_01",
+    "second": "48_pillow_02",
+    "eeg": -0.1721892284907075,
+    "movie": 0.09462670044016713,
+    "timing": -0.13880667559945048
+  },
+  {
+    "category": "49_pliers",
+    "first": "49_pliers_01",
+    "second": "49_pliers_06",
+    "eeg": -0.0998881434339386,
+    "movie": 0.04880307623523897,
+    "timing": -0.03099143007918577
+  },
+  {
+    "category": "50_pottery",
+    "first": "50_pottery_01",
+    "second": "50_pottery_06",
+    "eeg": -0.05689785998380065,
+    "movie": 0.12463953255210712,
+    "timing": 0.08963602011180263
+  },
+  {
+    "category": "51_race_car",
+    "first": "51_race_car_03",
+    "second": "51_race_car_06",
+    "eeg": -0.23127658841119186,
+    "movie": 0.002969242442735734,
+    "timing": -0.0634026432593889
+  },
+  {
+    "category": "52_ring",
+    "first": "52_ring_03",
+    "second": "52_ring_06",
+    "eeg": 0.03190138554304458,
+    "movie": 0.15958163122771657,
+    "timing": -0.03209454158440703
+  },
+  {
+    "category": "53_shark",
+    "first": "53_shark_00",
+    "second": "53_shark_01",
+    "eeg": -0.1008004658873734,
+    "movie": -0.06654218022119295,
+    "timing": -0.005173934852564392
+  },
+  {
+    "category": "54_shield",
+    "first": "54_shield_03",
+    "second": "54_shield_05",
+    "eeg": -0.04349270265347076,
+    "movie": 0.09142787262273427,
+    "timing": -0.004435291388069862
+  },
+  {
+    "category": "55_shoe",
+    "first": "55_shoe_00",
+    "second": "55_shoe_04",
+    "eeg": 0.12138062923677903,
+    "movie": 0.026353059525057402,
+    "timing": -0.07472336563690546
+  },
+  {
+    "category": "56_skateboard",
+    "first": "56_skateboard_02",
+    "second": "56_skateboard_04",
+    "eeg": 0.08542332061526865,
+    "movie": -0.025142759464317835,
+    "timing": -0.16609345770918646
+  },
+  {
+    "category": "57_snowman",
+    "first": "57_snowman_01",
+    "second": "57_snowman_06",
+    "eeg": -0.06072579961739902,
+    "movie": -0.08039831300835439,
+    "timing": -0.06490448364353892
+  },
+  {
+    "category": "59_sofa",
+    "first": "59_sofa_01",
+    "second": "59_sofa_06",
+    "eeg": 0.2523755375913113,
+    "movie": 0.13352890001759812,
+    "timing": 0.03748300958915486
+  },
+  {
+    "category": "62_sword",
+    "first": "62_sword_02",
+    "second": "62_sword_05",
+    "eeg": 0.0020313321439137475,
+    "movie": -0.026812672940494997,
+    "timing": 0.0714827773695968
+  },
+  {
+    "category": "63_table",
+    "first": "63_table_02",
+    "second": "63_table_05",
+    "eeg": -0.09659847014073769,
+    "movie": -0.06977750374558271,
+    "timing": -0.03602525159489675
+  },
+  {
+    "category": "65_telephone",
+    "first": "65_telephone_02",
+    "second": "65_telephone_05",
+    "eeg": -0.11678068559262698,
+    "movie": -0.21889158240696538,
+    "timing": 0.002367123041430509
+  },
+  {
+    "category": "66_television_set",
+    "first": "66_television_set_03",
+    "second": "66_television_set_05",
+    "eeg": 0.019847684131904506,
+    "movie": 0.03293401933351796,
+    "timing": -0.17115036692068752
+  },
+  {
+    "category": "68_trophy_cup",
+    "first": "68_trophy_cup_01",
+    "second": "68_trophy_cup_05",
+    "eeg": 0.018576476489395907,
+    "movie": -0.006001763923832969,
+    "timing": 0.033700669887673826
+  },
+  {
+    "category": "69_vase",
+    "first": "69_vase_01",
+    "second": "69_vase_05",
+    "eeg": 0.03340182366933219,
+    "movie": 0.13253754006148136,
+    "timing": 0.07639982178472499
+  },
+  {
+    "category": "70_violin",
+    "first": "70_violin_00",
+    "second": "70_violin_01",
+    "eeg": 0.032980606336262666,
+    "movie": -0.00480937080235142,
+    "timing": -0.14924991553342815
+  },
+  {
+    "category": "72_wineglass",
+    "first": "72_wineglass_00",
+    "second": "72_wineglass_01",
+    "eeg": -0.020197067627007917,
+    "movie": 0.1188718912317154,
+    "timing": 0.1431375729732955
+  }
+]

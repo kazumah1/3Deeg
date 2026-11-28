@@ -1,0 +1,242 @@
+{
+  "04_banana": {
+    "pairs": [
+      [
+        "04_banana_09",
+        "04_banana_06"
+      ],
+      [
+        "04_banana_01",
+        "04_banana_03"
+      ]
+    ],
+    "support": [
+      "04_banana_08",
+      "04_banana_00",
+      "04_banana_02",
+      "04_banana_07"
+    ],
+    "flagged": [
+      "04_banana_04",
+      "04_banana_05"
+    ]
+  },
+  "24_fish": {
+    "pairs": [
+      [
+        "24_fish_06",
+        "24_fish_07"
+      ]
+    ],
+    "support": [
+      "24_fish_05",
+      "24_fish_04",
+      "24_fish_00"
+    ],
+    "flagged": [
+      "24_fish_01",
+      "24_fish_02",
+      "24_fish_03",
+      "24_fish_08",
+      "24_fish_09"
+    ]
+  },
+  "31_horse": {
+    "pairs": [
+      [
+        "31_horse_04",
+        "31_horse_08"
+      ],
+      [
+        "31_horse_09",
+        "31_horse_07"
+      ]
+    ],
+    "support": [
+      "31_horse_02",
+      "31_horse_01",
+      "31_horse_05",
+      "31_horse_06"
+    ],
+    "flagged": [
+      "31_horse_00",
+      "31_horse_03"
+    ]
+  },
+  "41_mascot": {
+    "pairs": [
+      [
+        "41_mascot_08",
+        "41_mascot_04"
+      ],
+      [
+        "41_mascot_06",
+        "41_mascot_00"
+      ]
+    ],
+    "support": [
+      "41_mascot_07",
+      "41_mascot_09",
+      "41_mascot_02"
+    ],
+    "flagged": [
+      "41_mascot_01",
+      "41_mascot_03",
+      "41_mascot_05"
+    ]
+  },
+  "46_oil_lamp": {
+    "pairs": [
+      [
+        "46_oil_lamp_02",
+        "46_oil_lamp_08"
+      ],
+      [
+        "46_oil_lamp_06",
+        "46_oil_lamp_01"
+      ]
+    ],
+    "support": [
+      "46_oil_lamp_05",
+      "46_oil_lamp_09",
+      "46_oil_lamp_03",
+      "46_oil_lamp_07"
+    ],
+    "flagged": [
+      "46_oil_lamp_00",
+      "46_oil_lamp_04"
+    ]
+  },
+  "58_soccer_ball": {
+    "pairs": [
+      [
+        "58_soccer_ball_08",
+        "58_soccer_ball_02"
+      ],
+      [
+        "58_soccer_ball_00",
+        "58_soccer_ball_09"
+      ]
+    ],
+    "support": [
+      "58_soccer_ball_01",
+      "58_soccer_ball_05"
+    ],
+    "flagged": [
+      "58_soccer_ball_03",
+      "58_soccer_ball_04",
+      "58_soccer_ball_06",
+      "58_soccer_ball_07"
+    ]
+  },
+  "60_spectacles": {
+    "pairs": [
+      [
+        "60_spectacles_08",
+        "60_spectacles_09"
+      ],
+      [
+        "60_spectacles_00",
+        "60_spectacles_04"
+      ]
+    ],
+    "support": [
+      "60_spectacles_05",
+      "60_spectacles_03",
+      "60_spectacles_02",
+      "60_spectacles_06"
+    ],
+    "flagged": [
+      "60_spectacles_01",
+      "60_spectacles_07"
+    ]
+  },
+  "61_spider": {
+    "pairs": [
+      [
+        "61_spider_02",
+        "61_spider_04"
+      ],
+      [
+        "61_spider_00",
+        "61_spider_05"
+      ]
+    ],
+    "support": [
+      "61_spider_08",
+      "61_spider_09",
+      "61_spider_06",
+      "61_spider_03"
+    ],
+    "flagged": [
+      "61_spider_01",
+      "61_spider_07"
+    ]
+  },
+  "64_teddy_bear": {
+    "pairs": [
+      [
+        "64_teddy_bear_06",
+        "64_teddy_bear_01"
+      ],
+      [
+        "64_teddy_bear_00",
+        "64_teddy_bear_02"
+      ]
+    ],
+    "support": [
+      "64_teddy_bear_03",
+      "64_teddy_bear_07",
+      "64_teddy_bear_05",
+      "64_teddy_bear_09"
+    ],
+    "flagged": [
+      "64_teddy_bear_04",
+      "64_teddy_bear_08"
+    ]
+  },
+  "67_toilet": {
+    "pairs": [
+      [
+        "67_toilet_02",
+        "67_toilet_04"
+      ],
+      [
+        "67_toilet_03",
+        "67_toilet_09"
+      ]
+    ],
+    "support": [
+      "67_toilet_06",
+      "67_toilet_00",
+      "67_toilet_08",
+      "67_toilet_01"
+    ],
+    "flagged": [
+      "67_toilet_05",
+      "67_toilet_07"
+    ]
+  },
+  "71_watch": {
+    "pairs": [
+      [
+        "71_watch_07",
+        "71_watch_04"
+      ],
+      [
+        "71_watch_08",
+        "71_watch_03"
+      ]
+    ],
+    "support": [
+      "71_watch_09",
+      "71_watch_00",
+      "71_watch_01"
+    ],
+    "flagged": [
+      "71_watch_02",
+      "71_watch_05",
+      "71_watch_06"
+    ]
+  }
+}

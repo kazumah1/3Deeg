@@ -1,9 +1,11 @@
 # 3Deeg: EEG and 3D object explorer
+
+**Symposium research update (November 27).** Start with the [team brief](docs/team-research-update-2026-11-27.md) for the findings since November 20, the presentation claim, and the downloadable scoring kit.
 Inspect Neuro-3D / EEG-3D recordings alongside their corresponding 3D objects. The dashboard lets you rotate colored point clouds, view EEG channels and heatmaps, and compare repeated trials and recording windows.
 
 ## Packed training data: Hugging Face (recommended for Colab and local runs)
 
-The private [packed-data repository](https://huggingface.co/datasets/kazumah/3deeg-packed) contains all 12 EEG subjects, object labels, video embeddings, and both point-cloud arrays. Access requires an authorized Hugging Face account. Raw archives, trained checkpoints, and experiment outputs are separate.
+The private [packed-data repository](https://huggingface.co/datasets/kazumah/3deeg-packed) contains all 12 EEG subjects, object labels, video embeddings, and both point-cloud arrays. Access requires an authorized Hugging Face account. The packed loader uses its original pinned revision. The [team brief](docs/team-research-update-2026-11-27.md) links a separate private archive of trained checkpoints and research runs.
 
 Use the `codex/hf-packed-data` code branch. Local CPU setup (Python 3.12+):
 

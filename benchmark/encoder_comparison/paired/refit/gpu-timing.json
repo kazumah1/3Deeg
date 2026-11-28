@@ -1,0 +1,11 @@
+{
+  "mode": "gpu timing",
+  "setup_seconds": 3.6955445480000004,
+  "step_seconds": 0.09216210508333338,
+  "validation_seconds": 1.5207429920000006,
+  "validation_examples": 610,
+  "training_readout_seconds": 1.4552616189999998,
+  "training_readout_examples": 3050,
+  "estimated_core_training_hours": 0.40597908610648165,
+  "peak_torch_reserved_bytes": 6671040512
+}
