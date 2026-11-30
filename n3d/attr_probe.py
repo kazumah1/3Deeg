@@ -750,6 +750,93 @@ def select(a):
     (out / f"probe_select_{a.stream}_{a.target}.json").write_text(json.dumps(res, indent=1))
 
 
+def loso(a):
+    """Decoding a participant the model never saw: ridge on the grand-averaged EEG of all other participants
+    (alpha on their val objects), applied to the held-out participant's repeat-averaged test EEG. Features are
+    z-scored per participant with that participant's own training-trial statistics (no labels used). Compared with
+    within-participant decoding of the same person. Group null: same label permutation across folds."""
+    from types import SimpleNamespace
+    b, splits, T = load(a.participants)
+    F = full_features(b) if a.stream == "full" else window_features(b, a.stream, a.start, a.width)
+    F = _zscore_per_sub(F, b, splits["train"])
+    Y, tr, va, te = T["clip"], splits["train"], splits["val"], splits["test"]
+    subs = np.unique(b.trial_sub)
+    rng = np.random.default_rng(0)
+    perms = [dict(zip(tr.tolist(), rng.permutation(tr).tolist())) for _ in range(a.n_perm)]
+    rows, null = [], []
+    for h in subs:
+        m_tr, m_h = b.trial_sub != h, b.trial_sub == h
+        Xtr, Xva = _avg(F, b.trial_obj, tr, m_tr), _avg(F, b.trial_obj, va, m_tr)
+        Xte = _avg(F, b.trial_obj, te, m_h)
+        model = Ridge(Xtr)
+        vs = {al: pair_2afc(model.predict(Y[tr], [Xva], al)[0], Y[va])["2afc"] for al in ALPHAS}
+        al = max(vs, key=vs.get)
+        cross = pair_2afc(model.predict(Y[tr], [Xte], al)[0], Y[te], T["_cat"][te], T["_color"][te])
+        bv = SimpleNamespace(trial_sub=b.trial_sub[m_h], trial_obj=b.trial_obj[m_h])
+        (_, Xtr1, otr1, Xva1, Xte1), = [d for d in datasets(F[m_h], bv, splits, "subject")]
+        own = probe(Xtr1, otr1, Xva1, Xte1, splits, T, ("clip",), 0, rng)["clip"]
+        null.append([pair_2afc(model.predict(Y[[p_[int(o)] for o in tr]], [Xte], al)[0], Y[te])["2afc"] for p_ in perms])
+        rows.append({"participant": int(h), "cross_2afc": cross["2afc"], "cross_within": cross["2afc_within"],
+                     "own_2afc": own["2afc"], "own_within": own["2afc_within"]})
+        print(f"held-out {int(h):2d}: unseen-participant 2afc {cross['2afc']:.3f} (within {cross['2afc_within']:.3f}) | "
+              f"own-data model {own['2afc']:.3f} (within {own['2afc_within']:.3f})", flush=True)
+    c = np.array([r["cross_2afc"] for r in rows]); o = np.array([r["own_2afc"] for r in rows])
+    nm = np.array(null).mean(0)
+    p = float((np.sum(nm >= c.mean()) + 1) / (len(nm) + 1))
+    print(f"mean unseen {c.mean():.3f} (group null 95% {np.percentile(nm, 95):.3f}, p {p:.4f}) | mean own {o.mean():.3f} | "
+          f"unseen > own in {int((c > o).sum())}/{len(c)}")
+    out = Path(a.out); out.mkdir(parents=True, exist_ok=True)
+    (out / f"probe_loso_{a.stream}.json").write_text(json.dumps({"rows": rows, "p": p}, indent=1))
+
+
+def tempgen(a):
+    """Temporal generalization: ridge (EEG -> CLIP, grand-averaged over participants) trained on window t, tested
+    on window t'. A diagonal band = a changing code; a square block = a sustained code. alpha picked on val at the
+    training window. Null: the diagonal of a permuted-label fit (95th percentile over draws)."""
+    b, splits, T = load(a.participants)
+    hz, L = (250, config.STAT_LEN) if a.stream == "stat" else (100, config.DYN_LEN)
+    starts = list(range(0, L - a.width + 1, a.step))
+    Y, tr, va, te = T["clip"], splits["train"], splits["val"], splits["test"]
+    Xs = []
+    for s_ in starts:
+        (_, Xtr, otr, Xva, Xte), = list(datasets(window_features(b, a.stream, s_, a.width), b, splits, "grand"))
+        Xs.append((Xtr, Xva, Xte))
+    M = np.zeros((len(starts), len(starts)))
+    rng, null = np.random.default_rng(0), []
+    for i, (Xtr, Xva, _) in enumerate(Xs):
+        model = Ridge(Xtr)
+        vs = {al: pair_2afc(model.predict(Y[tr], [Xva], al)[0], Y[va])["2afc"] for al in ALPHAS}
+        al = max(vs, key=vs.get)
+        W = model.predict(Y[tr], [x[2] for x in Xs], al)
+        for j, P in enumerate(W):
+            M[i, j] = pair_2afc(P, Y[te])["2afc"]
+        perm = rng.permutation(len(tr))
+        null.append(pair_2afc(model.predict(Y[tr][perm], [Xs[i][2]], al)[0], Y[te])["2afc"])
+    t = [1000 * (s_ + a.width / 2) / hz for s_ in starts]
+    n95 = float(np.percentile(null, 95))
+    diag = np.diag(M)
+    off = M[~np.eye(len(M), dtype=bool)]
+    print(f"{a.stream}: diagonal mean {diag.mean():.3f} (max {diag.max():.3f} at {t[int(diag.argmax())]:.0f} ms), "
+          f"off-diagonal mean {off.mean():.3f}, null 95% {n95:.3f}, cells above null {(M > n95).mean():.2f}")
+    out = Path(a.out); out.mkdir(parents=True, exist_ok=True)
+    (out / f"probe_tempgen_{a.stream}.json").write_text(json.dumps({"t_ms": t, "M": M.tolist(), "null95": n95}, indent=1))
+    if a.fig:
+        import matplotlib
+        matplotlib.use("Agg")
+        import matplotlib.pyplot as plt
+        fig, ax = plt.subplots(figsize=(5, 4.3))
+        im = ax.imshow(M, origin="lower", cmap="RdBu_r", vmin=1 - M.max(), vmax=M.max(),
+                       extent=[t[0], t[-1], t[0], t[-1]], aspect="auto")
+        ax.contour(t, t, M, levels=[n95], colors="k", linewidths=.8)
+        ax.set_xlabel("test window, epoch time (ms)"); ax.set_ylabel("train window, epoch time (ms)")
+        ax.set_title(f"Temporal generalization, {'static image' if a.stream == 'stat' else 'rotating video'}\n"
+                     f"CLIP pairwise 2AFC; contour = null 95% ({n95:.2f})", fontsize=9)
+        fig.colorbar(im, ax=ax, fraction=.046)
+        Path(a.fig).parent.mkdir(parents=True, exist_ok=True)
+        fig.savefig(a.fig, dpi=200, bbox_inches="tight")
+        print("wrote", a.fig)
+
+
 def plot(res, path: Path):
     import matplotlib
     matplotlib.use("Agg")
@@ -782,16 +869,52 @@ def plot(res, path: Path):
     print("wrote", path)
 
 
+def oracle(a):
+    """What decoding accuracy would generation need? Synthetic 'decoded' CLIP = true test CLIP mixed with
+    structured noise (random combinations of training-object deviations, so it lives in CLIP's own subspace):
+    P = mean + c * (rho * D/|D| + sqrt(1-rho^2) * E/|E|), spread c matched to a reference prediction file
+    (the ridge export). Scores 2AFC per rho and writes decoder-ready npz files oracle_rho<r>_s<seed>_none.npz."""
+    b, splits, T = load(a.participants[:1])  # CLIP targets only; EEG unused
+    Y, cat, col = T["clip"], T["_cat"], T["_color"]
+    tr, te = splits["train"], splits["test"]
+    ybar = Y[tr].mean(0)
+    Dtr, D = Y[tr] - ybar, Y[te] - ybar
+    ref = np.load(a.ref)["clip"]
+    c = (ref - ref.mean(0)).std()
+    out = Path(a.out); out.mkdir(parents=True, exist_ok=True)
+    rows = []
+    for seed in a.seeds:
+        E = np.random.default_rng(seed).standard_normal((len(te), len(tr))) @ Dtr / np.sqrt(len(tr))
+        E -= E.mean(0)
+        for rho in a.rhos:
+            Z = rho * D / D.std() + np.sqrt(max(1 - rho ** 2, 0)) * E / E.std()
+            P = ybar + c * Z / Z.std()
+            m = pair_2afc(P, Y[te], cat[te], col[te])
+            rows.append({"rho": rho, "seed": seed, **m})
+            np.savez_compressed(out / f"oracle_rho{int(round(rho * 100)):03d}_s{seed}_none.npz", obj=te, clip=P.astype(np.float32))
+            print(f"rho {rho:.2f} seed {seed}: 2afc {m['2afc']:.3f} within {m['2afc_within']:.3f} samecol {m['2afc_within_samecol']:.3f}")
+    (out / "oracle_levels.json").write_text(json.dumps(rows, indent=1))
+
+
 def main(argv=None):
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     sub = ap.add_subparsers(dest="cmd", required=True)
-    for name in ("attrs", "time", "window", "export", "levels", "crossfit", "scaling", "rsa", "within", "select"):
+    for name in ("attrs", "time", "window", "export", "levels", "crossfit", "scaling", "rsa", "within", "select", "loso", "tempgen", "oracle"):
         p = sub.add_parser(name)
         p.add_argument("--participants", nargs="+", default=["sub01", "sub02", "sub03", "sub04", "sub05"])
         p.add_argument("--n-perm", type=int, default={"attrs": 50, "rsa": 200, "select": 10000}.get(name, 20))
         p.add_argument("--out", default=str(config.default_runs_root() / "probe"))
         if name == "time":
             p.add_argument("--fig", default="figs/probe_time.png")
+        if name == "tempgen":
+            p.add_argument("--stream", default="stat", choices=["stat", "dyn"])
+            p.add_argument("--width", type=int, default=50)
+            p.add_argument("--step", type=int, default=25)
+            p.add_argument("--fig", default=None)
+        if name == "loso":
+            p.add_argument("--stream", default="stat", choices=["stat", "dyn", "full"])
+            p.add_argument("--start", type=int, default=75)
+            p.add_argument("--width", type=int, default=50)
         if name == "select":
             p.add_argument("--stream", default="stat", choices=["stat", "dyn", "full"])
             p.add_argument("--start", type=int, default=75)
@@ -829,12 +952,16 @@ def main(argv=None):
             p.add_argument("--width", type=int, default=50)
             p.add_argument("--mode", default="grand", choices=["grand", "subject", "stack"])
             p.add_argument("--perm-seed", type=int, default=None)
+        if name == "oracle":
+            p.add_argument("--ref", required=True, help="reference prediction npz whose spread is matched")
+            p.add_argument("--rhos", nargs="+", type=float, default=[0.0, 0.15, 0.3, 0.45, 0.6, 0.75, 0.9, 1.0])
+            p.add_argument("--seeds", nargs="+", type=int, default=[0])
         if name == "window":
             p.add_argument("--stream", default="stat", choices=["stat", "dyn"])
             p.add_argument("--start", type=int, default=75, help="samples; stat 75 @250 Hz = 300 ms")
             p.add_argument("--width", type=int, default=50)
     a = ap.parse_args(argv)
-    {"attrs": attrs, "time": timecourse, "window": window, "export": export, "levels": levels, "crossfit": crossfit, "scaling": scaling, "rsa": rsa, "within": within, "select": select}[a.cmd](a)
+    {"attrs": attrs, "time": timecourse, "window": window, "export": export, "levels": levels, "crossfit": crossfit, "scaling": scaling, "rsa": rsa, "within": within, "select": select, "loso": loso, "tempgen": tempgen, "oracle": oracle}[a.cmd](a)
 
 
 if __name__ == "__main__":

@@ -81,7 +81,8 @@ def build(args, dev, b):
         if getattr(args, "pn_match_params", None):
             width = match_width(args.cond_mode, args.pn_match_params, args.pn_depth)
         kw = dict(width=width, depth=args.pn_depth)
-    net = build_denoiser(args.denoiser, cond_dim=1024, cond_mode=args.cond_mode, **kw).to(dev)
+    cdim = b.clip_video.shape[1] if args.cond_source == "clip" else 1024
+    net = build_denoiser(args.denoiser, cond_dim=cdim, cond_mode=args.cond_mode, **kw).to(dev)
     return cond, net
 
 
@@ -101,14 +102,19 @@ def cosine_with_warmup(opt, warmup, total):
 
 
 @torch.no_grad()
-def sample(net, cond_vec, sched, n_points=config.N_POINTS, steps=100, generator=None, x_T=None):
-    """DDIM when steps < 1000 (eta=0, deterministic given x_T), else full DDPM."""
+def sample(net, cond_vec, sched, n_points=config.N_POINTS, steps=100, generator=None, x_T=None,
+           guidance=0.0, null_vec=None):
+    """DDIM when steps < 1000 (eta=0, deterministic given x_T), else full DDPM.
+    guidance > 0: eps = eps(c) + w * (eps(c) - eps(null)), with null_vec (e.g. the mean training CLIP vector) as the
+    reference condition -- pushes samples away from the mean shape, no retraining needed."""
     B, dev = cond_vec.shape[0], cond_vec.device
     x = x_T if x_T is not None else torch.randn(B, n_points, 3, device=dev, generator=generator)
     sched.set_timesteps(steps)
     for t in sched.timesteps:
         tt = torch.full((B,), int(t), device=dev, dtype=torch.long)
         eps = net(x, tt, cond_vec)
+        if guidance:
+            eps = eps + guidance * (eps - net(x, tt, null_vec.expand_as(cond_vec)))
         x = sched.step(eps, t, x).prev_sample
     return x
 
@@ -136,8 +142,16 @@ def setup(args):
         z = np.load(args.clip_table)
         b.clip_video = b.clip_video.copy()
         b.clip_video[z["obj"]] = z["clip"]
+    if getattr(args, "extra_table", None):  # layout-conditioned decoder: condition = [CLIP, extra code] per object
+        x = np.load(args.extra_table).astype(np.float32)
+        assert len(x) == len(b.clip_video)
+        b.cond_split = b.clip_video.shape[1]  # [CLIP | code] boundary, for --block-drop
+        b.clip_video = np.concatenate([b.clip_video, x], 1)
     cats = [0, 14, 26, 51] if args.tiny else None
     splits = make_splits(b, args.split, categories=cats)
+    if getattr(args, "exclude_cats", None):  # zero-shot decoder: drop whole categories from training only
+        ex = [int(c) for c in args.exclude_cats.split(",")]
+        splits["train"] = splits["train"][~np.isin(b.obj_cat[splits["train"]], ex)]
     if args.tiny:  # overfit check: train and evaluate on the same few training objects
         splits = {"train": splits["train"][::4][:8]} | {k: splits["train"][::4][:8] for k in ("val", "test")}
     return b, splits
@@ -191,6 +205,13 @@ def train(args):
             c = cond(batch, dev)
             if torch.rand(()) > 0.5:
                 c = c + torch.randn_like(c) * 0.004
+            if args.cond_drop:  # classifier-free guidance training: zero condition = unconditional
+                c = c * (torch.rand(c.shape[0], 1, device=dev) >= args.cond_drop)
+            if getattr(args, "block_drop", 0):  # zero CLIP and code blocks independently, so both get used
+                s_ = b.cond_split
+                k1 = (torch.rand(c.shape[0], 1, device=dev) >= args.block_drop).to(c.dtype)
+                k2 = (torch.rand(c.shape[0], 1, device=dev) >= args.block_drop).to(c.dtype)
+                c = torch.cat([c[:, :s_] * k1, c[:, s_:] * k2], 1)
             noise = torch.randn_like(x0)
             t = torch.randint(0, 1000, (x0.shape[0],), device=dev)
             a = alphas[t][:, None, None]
@@ -237,7 +258,7 @@ def load_for_inference(args):
               "participants", "split", "tiny"):
         setattr(args, k, saved[k])
     for k, default in (("pn_width", 256), ("pn_depth", 4), ("pn_match_params", None), ("n_points", config.N_POINTS),
-                       ("clip_table", None)):
+                       ("clip_table", None), ("extra_table", None)):
         setattr(args, k, saved.get(k, default))
     eeg_enc = getattr(args, "eeg_encoder", None)
     if eeg_enc:  # read the encoder's participants so the EEG trials match the encoder
@@ -297,6 +318,11 @@ def cmd_sample(args):
         ranked = {int(o): np.argsort(-p) for o, p in zip(z["obj"], z["probs"])}
         probs = {int(o): p for o, p in zip(z["obj"], z["probs"])}
     rng = np.random.default_rng(0)
+    null_vec = None
+    if args.guidance:  # reference condition: zeros (CFG-trained decoders) or the mean training CLIP vector
+        null_vec = torch.as_tensor(b.clip_video[splits["train"]].mean(0), device=dev).float()[None]
+        if args.guidance_null == "zeros":
+            null_vec = torch.zeros_like(null_vec)
     for batch in DataLoader(ds, batch_size=args.batch_size):
         per = []
         for k in range(args.samples):
@@ -313,7 +339,8 @@ def cmd_sample(args):
             if args.cond_override == "zeros":
                 c = torch.zeros_like(c)
             g = torch.Generator(device=dev).manual_seed(1000 + k)
-            per.append(sample(net, c, sched, n_points=args.n_points, steps=args.steps, generator=g).cpu())
+            per.append(sample(net, c, sched, n_points=args.n_points, steps=args.steps, generator=g,
+                              guidance=args.guidance, null_vec=null_vec).cpu())
         preds.append(torch.stack(per, 1)); gts.append(batch["points"]); objs.append(torch.as_tensor(batch["obj"]))
     P, G, O = torch.cat(preds), torch.cat(gts), torch.cat(objs)
     out = run_dir(args.run)
@@ -322,6 +349,8 @@ def cmd_sample(args):
         tag = f"eeg_{args.eeg_encoder}_{args.eeg_norm}"
     if getattr(args, "clip_file", None) and not args.tag:
         tag = "cf_" + Path(args.clip_file).stem
+    if args.guidance and not args.tag:
+        tag = f"{tag}_g{args.guidance:g}" if tag else f"g{args.guidance:g}"
     tag = f"_{tag}" if tag else ""
     # save the clouds before scoring, so a scoring failure never loses the samples
     np.savez_compressed(out / f"pred_{args.eval_split}_k{args.samples}_s{args.steps}{tag}.npz", pred=P.numpy(), gt=G.numpy(), obj=O.numpy())
@@ -412,8 +441,16 @@ def main(argv=None):
     t.add_argument("--milestone-every", type=int, default=10000, help="steps between weights-only milestones")
     t.add_argument("--seed", type=int, default=1234)
     t.add_argument("--restart", action="store_true")
+    t.add_argument("--exclude-cats", default=None, help="comma list of categories removed from the training split")
+    t.add_argument("--cond-drop", type=float, default=0.0,
+                   help="probability of zeroing the condition per example (classifier-free guidance training)")
+    t.add_argument("--block-drop", type=float, default=0.0,
+                   help="with --extra-table: probability of zeroing the CLIP block and (independently) the code block")
     t.add_argument("--clip-table", type=Path, default=None,
                    help="npz (obj, clip) replacing CLIP rows for those objects (cond-source clip), e.g. a crossfit table")
+    t.add_argument("--extra-table", type=Path, default=None,
+                   help="(n_objects, D) .npy appended to each object's CLIP condition (cond-source clip), e.g. "
+                        "scripts/geo_code.py; at sample time --clip-file then holds [CLIP, code] rows")
     for name in ("sample", "swap"):
         p = sub.add_parser(name)
         p.add_argument("--run", required=True)
@@ -430,6 +467,10 @@ def main(argv=None):
         p.add_argument("--cat-mode", default="topk", choices=["top1", "topk", "sample"],
                        help="top1: most probable category for every sample; topk: sample k uses the k-th ranked; sample: draw from probs")
         p.add_argument("--tag", default="", help="sample only: suffix for the output files")
+        p.add_argument("--guidance", type=float, default=0.0,
+                       help="sample only: guidance weight away from the reference condition (0 = off)")
+        p.add_argument("--guidance-null", default="mean", choices=["mean", "zeros"],
+                       help="sample only: reference condition for --guidance (zeros needs a --cond-drop decoder)")
         p.add_argument("--eeg-encoder", default=None,
                        help="replace the trained condition with this encoder run's EEG output (CLIP-space bridge)")
         p.add_argument("--clip-file", type=Path, default=None,

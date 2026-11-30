@@ -96,7 +96,15 @@ def run(a, seed: int, perm_seed: int | None):
             if va > best[0]:
                 best = (va, ep, {k: v.clone() for k, v in net.state_dict().items()})
     net.load_state_dict(best[2])
-    te = pair_2afc(embed(splits["test"]), Y[splits["test"]], T["_cat"][splits["test"]], T["_color"][splits["test"]])
+    Z = embed(splits["test"])
+    if a.export:  # decoder-ready vectors: centred embedding rescaled to the reference ridge predictions' spread
+        ref = np.load(a.export_ref)["clip"]
+        Zc = Z - Z.mean(0)
+        P = Y[splits["train"]].mean(0) + Zc / Zc.std() * (ref - ref.mean(0)).std()
+        tag = f"con_seed{seed}" + (f"_perm{perm_seed}" if perm_seed is not None else "")
+        Path(a.export).mkdir(parents=True, exist_ok=True)
+        np.savez_compressed(Path(a.export) / f"{tag}_none.npz", obj=splits["test"], clip=P.astype(np.float32))
+    te = pair_2afc(Z, Y[splits["test"]], T["_cat"][splits["test"]], T["_color"][splits["test"]])
     return {"seed": seed, "perm_seed": perm_seed, "best_epoch": best[1], "val_2afc": best[0], **{f"test_{k}": v for k, v in te.items()},
             "history": hist}
 
@@ -116,6 +124,8 @@ def main(argv=None):
     ap.add_argument("--target", default="clip", choices=["clip", "d2", "sil"], help="embedding the EEG is aligned to")
     ap.add_argument("--perm-seed", type=int, nargs="*", default=None, help="null runs: permuted training targets")
     ap.add_argument("--out", default=str(config.default_runs_root() / "probe"))
+    ap.add_argument("--export", default=None, help="directory for decoder-ready test vectors (npz obj, clip)")
+    ap.add_argument("--export-ref", default=None, help="ridge prediction npz whose overall spread the export matches")
     a = ap.parse_args(argv)
     rows = []
     for s in a.seeds:

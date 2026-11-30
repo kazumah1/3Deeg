@@ -65,6 +65,7 @@ def main(argv=None):
     ap.add_argument("--data-root", type=Path, default=None)
     ap.add_argument("--points", type=int, default=2048, help="subsample both clouds to this many points")
     ap.add_argument("--seed", type=int, default=0)
+    ap.add_argument("--save-d", action="store_true", help="also save the (samples, N, N) CD matrices for paired bootstraps")
     args = ap.parse_args(argv)
 
     z = np.load(run_dir(args.run) / args.file)
@@ -78,8 +79,10 @@ def main(argv=None):
     G = torch.from_numpy(sub(z["gt"])).float().to(dev)
     N, K = pred.shape[:2]
     hits = {k: [] for k in ("rank", "top1", "top5", "cat", "within", "across")}
+    Ds = []
     for k in range(K):
         D = cd_matrix(torch.from_numpy(sub(pred[:, k])).float().to(dev), G).cpu().numpy()
+        Ds.append(D)
         for key, v in identify(D, cats, rng).items():
             hits[key].append(v)
     per_cat = np.mean([np.sum(cats == c) for c in cats])
@@ -97,6 +100,8 @@ def main(argv=None):
         summary[name + "_chance"] = float(chance[name])
         summary[name + "_p"] = binom_p(int(first.sum()), len(first), chance[name])
     out = run_dir(args.run) / f"identify_{Path(args.file).stem}.json"
+    if args.save_d:
+        np.savez_compressed(run_dir(args.run) / f"D_{Path(args.file).stem}.npz", D=np.stack(Ds).astype(np.float32), cats=cats, obj=objs)
     out.write_text(json.dumps(summary, indent=1))
     print(json.dumps(summary, indent=1))
 
