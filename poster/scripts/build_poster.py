@@ -222,14 +222,14 @@ ya = header(CA, y_res, CAW, "1 · One Decoder per Brain")
 ya = img(CA, ya, CAW, FIG / "chart_fusion.png")
 ya = text(CA + 0.1, ya + 0.05, CAW - 0.2, [
     P("Procrustes alignment [10,11] barely helps: each brain needs its own supervised map. "
-      "Bars 1–4: image window.", size=SMALL - 1, color=MUTED, italic=True, after=0)]) + 0.3
+      "Bars 1–4: image window. Selection-free bank (no validation choices): 0.948, category top-1 20.1%.", size=SMALL - 1, color=MUTED, italic=True, after=0)]) + 0.3
 ya = header(CA, ya, CAW, "5 · Negative Results Are Findings")
 ya = text(CA + 0.1, ya, CAW - 0.2, [
     P("No added capacity beat linear per-person ridge:", size=BODY, bold=True, after=6),
     B("deep encoder pooled over people (2.6%)"),
     B("contrastive encoder: 0.830 vs 0.842"),
-    B("RBF kernel: won on validation, lost on test (0.938 vs 0.957) and in 3D (rank 46.2 vs 39.2)"),
-    B("bigger ensembles; noise-aware decoders; guidance [6] for a new person; NICE pretraining [7]", after=10),
+    B("RBF kernel: won on validation, lost on test and in 3D (rank 46.2 vs 39.2)"),
+    B("bigger ensembles; noise-aware decoders; guidance [6] for a new person", after=10),
     P("**Data is the lever** (72-way category top-1):", size=BODY, after=0),
 ])
 ya = img(CA, ya + 0.05, CAW, FIG / "chart_scaling.png")
@@ -241,7 +241,7 @@ yb = text(CB + 0.1, yb + 0.05, CBW - 0.2, [P(
     "Test objects at the 5th–90th percentile of EEG→diffusion rank (fixed rule; left = best). "
     "Diffusion: concat decoder; boxes: one seed.", size=SMALL - 1, color=MUTED, italic=True, after=0)]) + 0.2
 yb = text(CB + 0.1, yb, CBW - 0.2, [
-    B("**Strict test:** beats all 100 shuffled-EEG nulls on every metric (p = .0099, rank z = −9.9). "
+    B("**Strict test:** beats all 100 shuffled-EEG nulls on every metric (p = .0099, rank z = −9.9); rank 95% CI 33.2–45.6. "
       "Four decoders (FiLM/concat × 2 seeds) land at rank 39–41."),
     B("**EEG is the bottleneck, not the output:** 36 box numbers match 8192 points; with true CLIP the "
       "decoders reach rank ≈21."),

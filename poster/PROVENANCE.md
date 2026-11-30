@@ -9,9 +9,10 @@ Other sources are named where used:
 - **AH**: `arch-research-handover.md` in the shared notes folder.
 - **Script**: plotting code in `poster/scripts/`.
 
-**Open items:**
-- ⚠️ The NICE-pretraining result is qualitative only. It is not in SYMPOSIUM_RESULTS.md (TB §6 only), and confirmation was requested from the implementation session.
-- ⚠️ The headline category top-1 is 22.2% (L380), not the term bank's 20.8% (L379, a different readout). Confirmation was requested from the implementation session.
+**Confirmed by the implementation session (2026-11-30):**
+- The headline readout is the L380 row: CLIP 2AFC 0.959, category top-1 22.2%. The term bank's 20.8% is the older object-average readout (L379).
+- 0.957 (L23, L455, L965) is the rerun of the same readout used for the null tests. The poster prints only 0.959, so the two are never mixed.
+- The NICE / THINGS-EEG2 pretraining result is left off. Those datasets are out of scope for this project. They appear only as cited prior work in the literature review.
 
 ## Banner, Abstract, "at a glance" tiles
 
@@ -68,6 +69,8 @@ Other sources are named where used:
 
 Bars 1–4 use the static-image window (L293, L350, L364).
 
+Caption: the selection-free bank (no validation choices) reaches 0.948 with category top-1 20.1% (L382, L475–477).
+
 ## Result 2: EEG → 3D (examples figure and table)
 
 **Examples figure** (`figs/examples_diffusion_boxes.png`, script `scripts/fig_examples.py`):
@@ -93,6 +96,7 @@ Bars 1–4 use the static-image window (L293, L350, L364).
 | Claim | Value | Source |
 |---|---|---|
 | Beats all 100 nulls; p = .0099; rank z = −9.9 | .0099, −9.9 | L26–27 |
+| Rank 95% CI over test objects | 33.2–45.6 | L985 (paired bootstrap; per the implementation session, not committed upstream yet) |
 | Four decoders (FiLM/concat × 2 seeds) at rank 39–41 | 39–41 | L36–39 |
 | 36 box numbers match 8192 points | 36, 8192 | L855 |
 | With true CLIP the decoders reach rank ≈21 | ≈21 | L823–824 (20.9 / 21.3); L445 (21.5) |
@@ -128,11 +132,10 @@ Bars 1–4 use the static-image window (L293, L350, L364).
 |---|---|---|
 | Deep encoder pooled over people | 2.6% | L72 |
 | Contrastive encoder vs ridge | 0.830 vs 0.842 | L126 (adds nothing to fusion: L405–407) |
-| RBF kernel: won on validation, lost on test and in 3D | 0.938 vs 0.957; rank 46.2 vs 39.2 | L965–966, L969 |
+| RBF kernel: won on validation, lost on test and in 3D | rank 46.2 vs 39.2 | L965–966, L969 |
 | Bigger ensembles | — | L241–252 |
 | Noise-aware decoders | — | L138–139; L941–952 |
 | Guidance for a new person | — | L676–680 |
-| NICE pretraining [7] | — | ⚠️ Not in SYMPOSIUM_RESULTS.md. TB §6: "null, with caveats". Pending confirmation. |
 | Category top-1 vs participants (1, 2, 3, 4, 6, 8, 10, 12) | 3.6, 5.1, 7.3, 8.8, 11.7, 14.6, 16.5, 18.8% | L497, L500 |
 | "+1.4 points per person" | +1.4 | L502 |
 | Category top-1 vs labelled objects per person (72 … 504) | 2.3, 4.6, 8.1, 11.6, 16.4, 18.1, 22.2% | L452, L456 |
