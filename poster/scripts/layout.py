@@ -244,7 +244,10 @@ def render_pptx(elems, W, H, path):
                 para = tf.paragraphs[0] if i == 0 else tf.add_paragraph()
                 para.alignment = {"left": PP_ALIGN.LEFT, "center": PP_ALIGN.CENTER, "right": PP_ALIGN.RIGHT,
                                   "justify": PP_ALIGN.JUSTIFY}[p.align]
-                para.line_spacing = Pt(p.size * LEAD)
+                # Percentage, not exact points: Google Slides turns exact points into a percentage and then
+                # multiplies by its own single-line height (~1.2x), giving ~1.44x. 100% = ~1.2x in both
+                # PowerPoint and Slides for Arial / Times, matching LEAD in the PDF backend.
+                para.line_spacing = LEAD / 1.2
                 para.space_after = Pt(p.after if i < len(e.paras) - 1 else 0)
                 para.space_before = Pt(0)
                 pPr = para._p.get_or_add_pPr()
