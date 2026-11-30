@@ -1,6 +1,6 @@
 # 3Deeg symposium poster
 
-- **Google Slides copy** (editable, in Kazuma's Drive): https://docs.google.com/presentation/d/1-2j3OINM9UPvwVOuexPD6NoCe-Fi7kbVin-GAx0VtLs/edit . It was made by uploading the PPTX and checked against Google's own rendering.
+- **Google Slides copy** (editable, in Kazuma's Drive): https://docs.google.com/presentation/d/1-2j3OINM9UPvwVOuexPD6NoCe-Fi7kbVin-GAx0VtLs/edit . It was made by uploading the PPTX, then edited in place through the Slides API; `scripts/build_poster.py` mirrors that text. Treat the Slides copy as the master from now on.
 - `3Deeg_symposium_poster.pptx`: the editable source. It is 38 × 48 in, the same aspect (0.79) as the CNTC template. It opens in PowerPoint, Keynote or Google Slides, and every box is a native shape or text box.
 - `3Deeg_symposium_poster.pdf`: the print export, drawn from the same layout spec.
 - `PROVENANCE.md`: every number on the poster, mapped to its line in `SYMPOSIUM_RESULTS.md`.

@@ -91,7 +91,7 @@ add(Text(1.0, 0.25, W - 2.0, [
 ]))
 add(Text(8.0, 2.75, W - 16.0, [
     P(AUTHORS, size=36, bold=True, color="#FFFFFF", align="center", after=4),
-    P("Software Division, Neurotech@Berkeley", size=34, color="#FFFFFF", align="center", after=2),
+    P("Software Division, Neurotech@Berkeley  ·  Ongoing project, preliminary results", size=34, color="#FFFFFF", align="center", after=2),
     P(EMAIL, size=32, color="#FFFFFF", align="center"),
 ]))
 img(0.45, 2.7, 7.0, FIG / "berk.png", h=2.1)
@@ -106,14 +106,13 @@ LW = W - M - LX
 y = header(AX, y0, AW, "Abstract")
 ya = text(AX + 0.1, y, AW - 0.2, [
     B("**Goal:** turn the EEG of a person viewing an object into that object's 3D shape."),
-    B("**Audit:** ~85–90% of the published benchmark's gain over chance comes from picking the best "
-      "training epoch on test data."),
+    B("**Process first:** we audited the published benchmark before building on it (~85–90% of its gain over "
+      "chance came from picking the epoch on test data), then fixed every choice on validation and tested every "
+      "result against shuffled-label nulls run through the identical pipeline."),
     B("**Method:** one linear EEG→CLIP decoder per person, reliability-weighted late fusion, then a "
-      "point-cloud diffusion model or a 3-box decoder. Every choice is made on validation; every result is "
-      "compared with shuffled-label nulls run through the identical pipeline."),
-    B("**Result:** for 144 unseen objects the generated shape ranks the true object 39.2 / 144 (chance 72.5), "
-      "beating all 100 nulls; category top-1 is 22.2% (chance 1.4%). 36 box numbers do as well as 8192 "
-      "points. More data, not bigger models, is the lever."),
+      "point-cloud diffusion model or a 3-box decoder."),
+    B("**Results so far (ongoing):** the generated shape ranks the true object 39.2 / 144 for unseen objects "
+      "(chance 72.5), beating all 100 nulls; the signal is category-level."),
 ])
 
 y = header(LX, y0, LW, "Literature Review & Landscape")
@@ -164,17 +163,20 @@ y = y_meth = band(y1, "Methods")
 MX, MW = M, 13.4
 PX = MX + MW + G
 PW = W - M - PX
-y = header(MX, y_meth, MW, "Data & Evaluation Protocol")
+y = header(MX, y_meth, MW, "Our Research Process")
 ym = text(MX + 0.1, y, MW - 0.2, [
-    B("**EEG-3D [1]:** 12 participants, 64 channels, 72 categories × 10 objects."),
-    B("**Split:** train 504 objects, validate 72, test 144 (72 same-category pairs), scored once."),
-    B("**Validation picks** window, ridge α, fusion and epoch."),
-    B("**Nulls:** shuffled targets through the identical pipeline, 10–100 refits [12]; p floor 1/(N+1). "
-      "Calibrated on pure noise: 5.0% false positives at p < .05."),
-    B("**Metrics:** CLIP 2AFC (chance 0.5); 72-way category top-1 (chance 1.4%); 3D: rank of the true object "
-      "among 144 by Chamfer distance (chance 72.5), top-5 (3.5%), Chamfer distance CD."),
-    B("**Why per-person and late?** Averaging EEG across people first (the usual grand average) blurs "
-      "person-specific scalp patterns; fusing each person's own decoder keeps them.", after=0),
+    B("**Audit before building:** retrain the published EEG-3D [1] encoder (12 people, 64 channels, "
+      "72 categories × 10 objects) and ask what drives its number."),
+    B("**Lock the protocol:** train 504 / validate 72 / test 144 objects; window, ridge α, fusion and epoch "
+      "are chosen on validation; test is scored once."),
+    B("**Predict, then test:** a scaling prediction locked before we downloaded participants 6–12 said "
+      "CLIP 2AFC 0.851; we observed 0.842."),
+    B("**Calibrated nulls:** shuffled targets through the identical pipeline, 10–100 refits [12], p floor "
+      "1/(N+1); on pure noise, 5.0% false positives at p < .05."),
+    B("**Replicate and stress-test:** second seeds and architectures, held-out participants and categories, "
+      "bootstrap CIs, Bonferroni across comparisons."),
+    B("**Correct ourselves:** when the data showed our channel-order guess was wrong, we re-ran the "
+      "channel-based controls and withdrew two earlier conclusions.", after=0),
 ])
 
 y = header(PX, y_meth, PW, "Pipeline: EEG → CLIP → 3D")
@@ -209,7 +211,7 @@ y3 = max(ym, yp) + 0.4
 POS["methods"] = y3
 
 # ================================================================ results: 3 columns
-y = y_res = band(y3, "Results & Discussion")
+y = y_res = band(y3, "Preliminary Results & Discussion")
 CA, CAW = M, 11.4
 CB = CA + CAW + G
 CBW = 13.6
@@ -257,7 +259,7 @@ def steps(x, y, w):
     ])
 
 
-yb = callout(CB, yb + 0.15, CBW, "IMMEDIATE NEXT STEPS", [], extra=steps)
+yb = callout(CB, yb + 0.15, CBW, "IN PROGRESS: NEXT STEPS", [], extra=steps)
 
 # --- C: table + stress tests + controls
 yc = header(CC, y_res, CCW, "3D Results (144 unseen)")
@@ -310,11 +312,11 @@ POS["results"] = y4
 POS["colA"], POS["colB"], POS["colC"] = ya, yb, yc
 
 # ================================================================ future directions, scope, next steps
-y = header(M, y4, W - 2 * M, "Future Directions & Scope")
+y = header(M, y4, W - 2 * M, "Ongoing Work & Scope")
 TW2 = (W - 2 * M - G) / 2
 yf1 = text(M + 0.1, y, TW2 - 0.2, [
-    P("**We claim:** EEG carries category-level and coarse-geometry information that steers 3D generation "
-      "above strict nulls, transfers to new categories and people, and comes from visual cortex.",
+    P("**Supported so far:** EEG carries category-level and coarse-geometry information that steers 3D "
+      "generation above strict nulls, transfers to new categories and people, and comes from visual cortex.",
       size=BODY, after=6),
     P("**We do not claim:** within-category 3D shape or object identity from EEG. An fMRI side-line likewise "
       "found category and coarse 2D outline only.", size=BODY, after=0),

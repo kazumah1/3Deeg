@@ -2,7 +2,7 @@
 
 Every number on `3Deeg_symposium_poster.pdf` / `.pptx`, mapped to its source line.
 
-**Source of truth:** `SYMPOSIUM_RESULTS.md` in worktree `nice-transfer-tests-cd9a64` (file dated 2026-11-18, 1033 lines, read 2026-11-30). In the tables below, "L" means a line in that file.
+**Source of truth:** `SYMPOSIUM_RESULTS.md` in worktree `nice-transfer-tests-cd9a64` (working copy, 1050 lines, re-read 2026-11-30; lines 1–976 match commit b9c5cfc, lines 977+ are the uncommitted bootstrap and calibration sections). In the tables below, "L" means a line in that file.
 
 Other sources are named where used:
 - **TB**: `symposium-term-bank.md` in the shared notes folder.
@@ -39,17 +39,32 @@ Other sources are named where used:
 | Chance | 1.39% | L70 |
 | All 12 people pooled into one encoder; no better than a linear readout | 2.6% | L72–73 |
 
+## Process framing (2026-11-30, at Kazuma's request)
+
+The poster is now framed as an ongoing project with a process-first story: banner tag "Ongoing project, preliminary results", the Methods column "Our Research Process", "Preliminary Results & Discussion", "In progress: next steps", "Ongoing Work & Scope". The Google Slides copy was edited in place to match.
+
+| Poster text | Value | Source |
+|---|---|---|
+| Abstract, "Process first": audited the benchmark before building on it | ~85–90% | Same derivation as the banner row above (L66–70) |
+| Predict, then test: scaling prediction locked before downloading participants 6–12 | 0.851 predicted, 0.842 observed | L119–120 |
+| Replicate: second seeds and architectures | — | L31, L1002–1003 |
+| Replicate: held-out participants | — | L97–98 (analysis fixed on sub01–05, tested on sub06–12); L613–623 (new person) |
+| Replicate: held-out categories | — | L549–550, L572–574 |
+| Bootstrap CIs, Bonferroni across comparisons | — | L977, L985; L1007–1009 |
+| Correct ourselves: channel-order guess was wrong; re-ran the channel-based controls; withdrew two earlier conclusions | 2 | L700–706 (montage correction, rerun); L756–759 (video-window caveat was an artifact; rank-48.0 cost withdrawn). The withdrawn numbers themselves stay off the poster. |
+| Abstract "the signal is category-level" | — | L94, L98, L269–272 |
+
 ## Methods
 
 | Poster text | Value | Source |
 |---|---|---|
-| 12 participants, 72 categories × 10 objects | 12, 72, 10 | L3–4 |
+| 12 people, 64 channels, 72 categories × 10 objects (in "Audit before building") | 12, 72, 10 | L3–4 |
 | 64 channels | 64 | L128 ("29/64"); L715 (63 non-flat channels plus the flat reference, L723) |
 | Train 504 / validate 72 / test 144 (72 same-category pairs) | 504, 72, 144, 72 | L4 (variants 00–06 / 07 / 08–09; 144 objects, 72 sibling pairs); L971 (72 validation objects) |
 | Nulls: shuffled targets through the identical pipeline, 10–100 refits | 10–100 | L22–27, L329, L752 |
 | p floor = 1/(N+1) | — | L27 (".0099, the floor for 100"); L191 (1/21, 1/11); TB §5 |
-| Calibrated on pure noise: 5.0% false positives at p < .05 | 5.0% | L1021 (10/200 = 5.0%) |
-| CLIP 2AFC chance 0.5; category chance 1.4%; rank chance 72.5; top-5 chance 3.5% | 0.5, 1.4%, 72.5, 3.5% | L20; L277 |
+| Calibrated on pure noise: 5.0% false positives at p < .05 | 5.0% | L1039 (10/200 = 5.0%) |
+| Chance levels (now shown on the charts, tiles and table rather than a Metrics bullet): CLIP 2AFC 0.5; category 1.4%; rank 72.5; top-5 3.5% | 0.5, 1.4%, 72.5, 3.5% | L20; L277 |
 | 12 people × 3 streams (image, video onset, full) | 3 | L310 |
 | 36 linear maps to CLIP, fit on single trials | 36 | L310 (36 ridges); L364–373 (single trials) |
 | Late fusion: z-scored predictions weighted by reliability | — | L294–295 |
@@ -107,9 +122,9 @@ Caption: the selection-free bank (no validation choices) reaches 0.948 with cate
 
 | Item | Value | Source |
 |---|---|---|
-| Confirm channel order with the dataset authors | — | L1032–1033; L706 |
+| Confirm channel order with the dataset authors | — | L1049–1050; L706 |
 | Null ranks track shape typicality | ρ = 0.85–0.89 | L510 (0.89), L526 (0.85) |
-| Control image appearance using the stimulus videos | — | L1031 |
+| Control image appearance using the stimulus videos | — | L1048 |
 
 ## Results 3 and 4: stress tests and controls
 
