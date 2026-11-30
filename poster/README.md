@@ -4,13 +4,9 @@
 - `3Deeg_symposium_poster.pdf`: the print export, drawn from the same layout spec.
 - `PROVENANCE.md`: every number on the poster, mapped to its line in `SYMPOSIUM_RESULTS.md`.
 
-## Placeholders to fill in
+## Placeholder to fill in
 
-All three are at the top of `scripts/build_poster.py`:
-
-- `AUTHORS`
-- `EMAIL`
-- `ACK`
+The corresponding email is still a placeholder: set `EMAIL` at the top of `scripts/build_poster.py`. `AUTHORS` and `ACK` live in the same place.
 
 ## Rebuild
 

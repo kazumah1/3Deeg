@@ -19,12 +19,11 @@ BODY, SMALL = 24, 21
 E = []  # elements in paint order
 POS = {}
 
-# ---------------------------------------------------------------- placeholders (Kazuma to confirm)
-AUTHORS = "Kazuma [Surname], [Co-author names]"
-EMAIL = "Corresponding author: kazuh@berkeley.edu"
-ACK = ("[Placeholder: thanks to Neurotech@Berkeley leadership and mentors, compute support, and anyone else "
-       "Kazuma names.] We thank the Neuro-3D authors for releasing the EEG-3D dataset and for answering our "
-       "question about its channel order.")
+# ---------------------------------------------------------------- authors and acknowledgements
+EMAIL = "Corresponding author: [email placeholder]"  # Kazuma to fill in
+AUTHORS = "Kazuma Hakushi, Andy Alexander Bass, Diana Petrenko, Maanika Rangi, Amanda Zhang"
+ACK = ("We thank the Neuro-3D authors for releasing the EEG-3D dataset, and Neurotech@Berkeley for "
+       "supporting this project.")
 
 
 def add(e):
@@ -90,8 +89,8 @@ add(Text(1.0, 0.25, W - 2.0, [
     P("Per-Person Decoders and Permutation-Null Rigor", size=76, bold=True, color="#FFFFFF", align="center",
       font="Times New Roman", after=10),
 ]))
-add(Text(9.0, 2.75, W - 18.0, [
-    P(AUTHORS, size=40, bold=True, color="#FFFFFF", align="center", after=4),
+add(Text(8.0, 2.75, W - 16.0, [
+    P(AUTHORS, size=36, bold=True, color="#FFFFFF", align="center", after=4),
     P("Software Division, Neurotech@Berkeley", size=34, color="#FFFFFF", align="center", after=2),
     P(EMAIL, size=32, color="#FFFFFF", align="center"),
 ]))
