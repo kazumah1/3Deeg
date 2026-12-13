@@ -1,5 +1,9 @@
 # Project recovery · December 13, 2026
 
+The separate [home-directory research backup](https://huggingface.co/datasets/kazumah/3deeg-packed/tree/b37390527abda005069f9343f99a708e1a549502/research-runs/2026-12-13) covers the additional semester runs. Extract the five tar files into the same empty recovery directory. Paths begin with `3deeg-runs/`, `3deeg-data/` or `Downloads/`. The records archive includes the original frozen cuboid ZIP, scripts and reports. The two array archives hold experiment outputs and checkpoints. The replay archive holds packaged evaluations. The extra archive includes staged preprocessing code and source revisions.
+
+Each line of `inventory.jsonl` lists relative path, bytes, SHA-256, storage group and any matching upstream repository and path. For upstream files, look up the SHA-256 in `remote-files.jsonl` from the extra archive to recover the pinned revision. Source downloads, extracted model weights, licensed meshes and runtime caches may require fresh downloads or regeneration. ShapeNet requires approved access. Recreate local environments and symlinks as needed.
+
 Start with `git clone -b codex/hf-packed-data https://github.com/kazumah1/3Deeg.git`. This branch holds the [final print PDF](3Deeg-print-1.pdf), [cuboid audit](../eeg-followup/CUBOID-VERIFICATION.md), [conference plan](../eeg-followup/CONFERENCE-PLAN-2027.md) and research records.
 
 Use separate checkouts for the other two branches.
