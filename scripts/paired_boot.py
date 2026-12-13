@@ -35,8 +35,15 @@ COND = {  # name -> (run, file tag)
     "drop_clip_only": ("geo_drop_pn_film_s0", "_cf_gd_eegclip_zerogeo"),
     "drop_code_only": ("geo_drop_pn_film_s0", "_cf_gd_zeroclip_eeggeo"),
     "drop_trueclip_only": ("geo_drop_pn_film_s0", "_cf_gd_trueclip_zerogeo"),
+    # Step-B boxes vs the diffusion headline on prim_decoder's GT subsample (scripts/box_boot.py); box "samples" = seeds
+    "headline_primG": ("prim", "_headline_primG"),
+    "box_k2": ("prim", "_box_k2"),
+    "box_k3": ("prim", "_box_k3"),
+    "box_k8": ("prim", "_box_k8"),
 }
-PAIRS = [("headline", c) for c in COND if c not in ("headline", "true_clip", "drop_trueclip_only")] + [
+BOX = ("headline_primG", "box_k2", "box_k3", "box_k8")
+PAIRS = [("headline", c) for c in COND if c not in ("headline", "true_clip", "drop_trueclip_only") + BOX] + [
+    ("headline_primG", "box_k2"), ("headline_primG", "box_k3"), ("headline_primG", "box_k8"), ("box_k3", "box_k2"), ("box_k3", "box_k8"),
     ("film_s1", "concat_s1"), ("ocular_all", "ocular_post_reg"), ("drop_clip_only", "drop_both"),
     ("drop_code_only", "drop_both"), ("drop_clip_only", "drop_code_only")]
 
@@ -84,7 +91,7 @@ def main():
             d = M[y][k] - M[x][k]
             bd = np.nanmean(d[idx], 1)
             p = 2 * min((bd <= 0).mean(), (bd >= 0).mean())
-            r[k] = {"diff": float(np.nanmean(d)), "ci95": ci(bd), "p_boot": float(max(p, 1 / a.n_boot))}
+            r[k] = {"diff": float(np.nanmean(d)), "ci95": ci(bd), "p_boot": float(min(1.0, max(p, 1 / a.n_boot)))}
         res["pairs"][f"{y} - {x}"] = r
     Path(a.out).expanduser().write_text(json.dumps(res, indent=1))
     for name, c in res["conditions"].items():

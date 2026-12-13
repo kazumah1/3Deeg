@@ -974,6 +974,63 @@ stated before the run: decide on val; run the FiLM decoder only if kernel wins o
   the real readout is already worse than the headline, and its CLIP-level readout beats its nulls by far.
 - Conclusion: linear readout stays. Consistent with "data, not models, limits decoding" (Section 4).
 
+## Paired bootstrap of the 3D comparisons (`n3d.identify --save-d`, `scripts/paired_boot.py`)
+
+Per-object metrics recomputed locally from the saved generations (same subsampling seed: every mean rank reproduces
+the reported value exactly). Resample the 144 test objects with replacement (gallery fixed, 10,000 resamples, same
+resample for every condition, so differences are paired). 95% percentile CIs. Covers object-sampling variance only,
+not decoder-training variance (seed pairs below show that). CD here is identify's 2,048-point CD (headline 0.069, vs
+0.064 from the full-resolution eval).
+
+Headline rank 39.2, 95% CI [33.2, 45.6]. Single-condition CIs are wide; the paired differences are much tighter:
+
+| comparison (B − A) | Δ rank | 95% CI | p | Δ top-5 | p |
+|---|---|---|---|---|---|
+| FiLM seed 1 − headline | +1.3 | [−1.0, +3.6] | 0.28 | −0.004 | 0.86 |
+| concat seed 0 − headline | +1.0 | [−1.5, +3.6] | 0.44 | −0.017 | 0.44 |
+| concat seed 1 − headline | +2.1 | [−0.9, +5.1] | 0.16 | −0.004 | 0.83 |
+| geometry route (EEG CLIP + EEG code) − headline | +0.3 | [−3.5, +3.9] | 0.90 | −0.003 | 0.94 |
+| block dropout, both − headline | −1.2 | [−4.5, +2.0] | 0.48 | −0.015 | 0.62 |
+| block dropout: both − CLIP only | −0.7 | [−3.1, +1.9] | 0.58 | +0.011 | 0.67 |
+| block dropout: both − code only | **−3.5** | [−5.4, −1.7] | **0.0006** | +0.047 | 0.015 |
+| kernel readout − headline | **+7.0** | [+3.8, +10.4] | **<0.001** | −0.025 | 0.36 |
+| late fusion without `--trials` − headline | **+4.7** | [+2.3, +7.3] | **<0.001** | −0.021 | 0.33 |
+| ensemble readout − headline | **+11.7** | [+4.8, +18.6] | **<0.001** | −0.038 | 0.29 |
+| new person (zero calibration) − headline | **+26.6** | [+19.0, +34.2] | **<0.001** | −0.114 | <0.001 |
+| ocular: EOG-regressed posterior − all channels (same pipeline) | +0.1 | [−4.5, +4.8] | 0.95 | +0.004 | 0.90 |
+
+- **Replications are equivalent:** a second decoder seed or the concat architecture moves rank by 1–2 (all CIs
+  include 0). That is the size of decoder-training noise; differences smaller than ~3 ranks are not interpretable.
+- **The geometry routes tie the headline, now with CIs:** geometry + CLIP +0.3 [−3.5, +3.9]; block dropout −1.2
+  [−4.5, +2.0]. Inside the block-dropout decoder the code adds nothing over CLIP (−0.7, n.s.), while CLIP adds over
+  the code (−3.5, p = 0.0006). The "redundant readouts" conclusion holds, and CLIP is the stronger of the two.
+- **Readout choices that lose are real losses:** kernel ridge, fitting without single trials, and the ensemble readout
+  are all reliably worse in rank. These would survive a Bonferroni correction over the 17 non-box pairs
+  (α = 0.003). So would the new-person cost and block-dropout "both vs code only".
+- **Ocular control:** EOG regression costs nothing against its own all-channel readout (+0.1). The all-channel ocular
+  pipeline (43.9) is the non-`--trials` fusion: its 3D generations are identical to `lf` (a determinism check). That
+  explains its gap to the headline.
+- **Top-5 is too noisy for these comparisons:** only the new-person and code-only differences reach p < 0.05. Rank is
+  the metric to compare routes on.
+- **Box decoders (Step B) vs the diffusion headline** (`scripts/box_boot.py`): saved box predictions from the EEG
+  readout re-rendered and scored against prim_decoder's ground-truth subsample, with the headline rescored on that
+  same subsample. Ranks reproduce the reported values exactly (41.4 / 41.3 / 43.8; headline 39.25). For the boxes,
+  the 3 training seeds play the role of samples. So box per-object scores average over 3 nets, and diffusion scores
+  over 5 samples from 1 net.
+
+  | comparison (B − A) | Δ rank | 95% CI | p | Δ CD | p |
+  |---|---|---|---|---|---|
+  | 2 boxes − diffusion | +2.2 | [−0.8, +5.0] | 0.15 | +0.0055 | 0.07 |
+  | 3 boxes − diffusion | +2.1 | [−0.9, +5.0] | 0.18 | −0.0009 | 0.79 |
+  | 8 boxes − diffusion | **+4.5** | [+1.1, +7.9] | **0.009** | −0.0031 | 0.37 |
+  | 2 boxes − 3 boxes | +0.1 | [−1.5, +1.7] | 0.91 | **+0.0064** | <0.001 |
+  | 8 boxes − 3 boxes | **+2.5** | [+0.6, +4.3] | **0.007** | −0.0022 | 0.07 |
+
+  2 or 3 boxes tie the diffusion decoder on identification (within decoder-seed noise, CIs include 0). 8 boxes
+  identify worse (more parts, more ways to be wrong) while fitting the cloud slightly better (CD). 3 boxes beat 2 on
+  CD, not on rank. Neither box difference vs diffusion survives Bonferroni over the now 22 pairs (α ≈ 0.0023), so
+  "3 coarse boxes carry about as much object identity as the full point-cloud decoder" is the safe statement.
+
 ## Calibration of the permutation tests
 
 The whole probe pipeline on pure-noise "EEG" with the real trial/participant structure (60 simulations × 100
