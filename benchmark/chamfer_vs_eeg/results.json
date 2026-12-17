@@ -1,0 +1,745 @@
+{
+ "decoders": {
+  "lf3t/genfilm/eval_test_k5_s100_cf_lft.json": {
+   "n_null": 100,
+   "real": {
+    "mean Chamfer": 0.06398541381414463,
+    "best-of-5 Chamfer": 0.05907195166219026,
+    "F-score @0.02": 0.11502638243907809,
+    "rank of own object": 39.201388888888886,
+    "across-category 2AFC": 0.7416666666666667,
+    "within-category 2AFC": 0.6472222222222223
+   },
+   "null": {
+    "mean Chamfer": 0.10998756456732128,
+    "best-of-5 Chamfer": 0.10201116053736768,
+    "F-score @0.02": 0.06947156684888244,
+    "rank of own object": 71.9390277777778,
+    "across-category 2AFC": 0.5023888888888888,
+    "within-category 2AFC": 0.4952500000000001
+   }
+  },
+  "lf3t/gen/eval_test_k5_s100_cf_lft.json": {
+   "n_null": 10,
+   "real": {
+    "mean Chamfer": 0.06511771331166123,
+    "best-of-5 Chamfer": 0.057332700221902795,
+    "F-score @0.02": 0.10825164561371974,
+    "rank of own object": 40.21666666666667,
+    "across-category 2AFC": 0.7333333333333333,
+    "within-category 2AFC": 0.6444444444444445
+   },
+   "null": {
+    "mean Chamfer": 0.10315754194148921,
+    "best-of-5 Chamfer": 0.09207744233653001,
+    "F-score @0.02": 0.06891400629920601,
+    "rank of own object": 73.25236111111111,
+    "across-category 2AFC": 0.4916666666666667,
+    "within-category 2AFC": 0.49555555555555547
+   }
+  },
+  "lf3t/seed1/bench_clip_pn_concat_s1/eval_test_k5_s100_cf_lft.json": {
+   "n_null": 10,
+   "real": {
+    "mean Chamfer": 0.06515626975774973,
+    "best-of-5 Chamfer": 0.05563838712340738,
+    "F-score @0.02": 0.10751156315560616,
+    "rank of own object": 41.25833333333333,
+    "across-category 2AFC": 0.7222222222222222,
+    "within-category 2AFC": 0.6625
+   },
+   "null": {
+    "mean Chamfer": 0.10183367252550346,
+    "best-of-5 Chamfer": 0.09060201281358281,
+    "F-score @0.02": 0.0700800837167471,
+    "rank of own object": 73.1926388888889,
+    "across-category 2AFC": 0.4905555555555556,
+    "within-category 2AFC": 0.5077777777777779
+   }
+  },
+  "geodrop/gen/eval_test_k5_s100_cf_gd_eeg.json": {
+   "n_null": 20,
+   "real": {
+    "mean Chamfer": 0.06691711937698225,
+    "best-of-5 Chamfer": 0.0621467496029153,
+    "F-score @0.02": 0.11101423670354588,
+    "rank of own object": 38.016666666666666,
+    "across-category 2AFC": 0.7180555555555556,
+    "within-category 2AFC": 0.6513888888888889
+   },
+   "null": {
+    "mean Chamfer": 0.11923143715542717,
+    "best-of-5 Chamfer": 0.11125854898709804,
+    "F-score @0.02": 0.06769445614598393,
+    "rank of own object": 72.41409722222222,
+    "across-category 2AFC": 0.49527777777777793,
+    "within-category 2AFC": 0.4968055555555556
+   }
+  },
+  "lf3/gen/eval_test_k5_s100_cf_lf.json": {
+   "n_null": 10,
+   "real": {
+    "mean Chamfer": 0.06719015056797717,
+    "best-of-5 Chamfer": 0.057490787837499134,
+    "F-score @0.02": 0.10297822363129787,
+    "rank of own object": 44.02638888888889,
+    "across-category 2AFC": 0.6930555555555555,
+    "within-category 2AFC": 0.6513888888888889
+   },
+   "null": {
+    "mean Chamfer": 0.10193934993210456,
+    "best-of-5 Chamfer": 0.08988567586024551,
+    "F-score @0.02": 0.06937712671485367,
+    "rank of own object": 72.12555555555556,
+    "across-category 2AFC": 0.5069444444444444,
+    "within-category 2AFC": 0.5162500000000001
+   }
+  },
+  "lfbankt/gen/eval_test_k5_s100_cf_lfbt.json": {
+   "n_null": 10,
+   "real": {
+    "mean Chamfer": 0.06743239414386658,
+    "best-of-5 Chamfer": 0.05781771438260977,
+    "F-score @0.02": 0.10188209460799474,
+    "rank of own object": 43.94027777777778,
+    "across-category 2AFC": 0.6944444444444444,
+    "within-category 2AFC": 0.6486111111111111
+   },
+   "null": {
+    "mean Chamfer": 0.10248045858189773,
+    "best-of-5 Chamfer": 0.09019428830328656,
+    "F-score @0.02": 0.0708481754855676,
+    "rank of own object": 72.00763888888889,
+    "across-category 2AFC": 0.5052777777777777,
+    "within-category 2AFC": 0.5011111111111111
+   }
+  },
+  "lf3t/seed1/bench_clip_pn_film_s1/eval_test_k5_s100_cf_lft.json": {
+   "n_null": 10,
+   "real": {
+    "mean Chamfer": 0.06853479180265115,
+    "best-of-5 Chamfer": 0.06240287088763176,
+    "F-score @0.02": 0.11277034965726523,
+    "rank of own object": 40.513888888888886,
+    "across-category 2AFC": 0.7236111111111111,
+    "within-category 2AFC": 0.6458333333333334
+   },
+   "null": {
+    "mean Chamfer": 0.1100730762967012,
+    "best-of-5 Chamfer": 0.10184503140529462,
+    "F-score @0.02": 0.06858277022015939,
+    "rank of own object": 72.81263888888887,
+    "across-category 2AFC": 0.49458333333333326,
+    "within-category 2AFC": 0.49638888888888894
+   }
+  },
+  "ocular_exp/gen/eval_test_k5_s100_cf_oc_all.json": {
+   "n_null": 10,
+   "real": {
+    "mean Chamfer": 0.06906705087684613,
+    "best-of-5 Chamfer": 0.06356195796656215,
+    "F-score @0.02": 0.10491203750505917,
+    "rank of own object": 43.92777777777778,
+    "across-category 2AFC": 0.6986111111111111,
+    "within-category 2AFC": 0.6277777777777778
+   },
+   "null": {
+    "mean Chamfer": 0.10939997901160192,
+    "best-of-5 Chamfer": 0.1014354912717762,
+    "F-score @0.02": 0.06948646064917693,
+    "rank of own object": 72.25833333333334,
+    "across-category 2AFC": 0.5008333333333332,
+    "within-category 2AFC": 0.5004166666666666
+   }
+  },
+  "lf3/genfilm/eval_test_k5_s100_cf_lf.json": {
+   "n_null": 10,
+   "real": {
+    "mean Chamfer": 0.06906705256519168,
+    "best-of-5 Chamfer": 0.06356195723573263,
+    "F-score @0.02": 0.10491135675857019,
+    "rank of own object": 43.92777777777778,
+    "across-category 2AFC": 0.6986111111111111,
+    "within-category 2AFC": 0.6277777777777778
+   },
+   "null": {
+    "mean Chamfer": 0.10906262164382496,
+    "best-of-5 Chamfer": 0.1007729144307733,
+    "F-score @0.02": 0.06969497964883027,
+    "rank of own object": 72.06750000000001,
+    "across-category 2AFC": 0.50125,
+    "within-category 2AFC": 0.5031944444444444
+   }
+  },
+  "wgrand/gen/eval_test_k5_s100_cf_wg.json": {
+   "n_null": 10,
+   "real": {
+    "mean Chamfer": 0.06959804273921893,
+    "best-of-5 Chamfer": 0.06101851022685878,
+    "F-score @0.02": 0.10224139989079171,
+    "rank of own object": 48.041666666666664,
+    "across-category 2AFC": 0.6444444444444445,
+    "within-category 2AFC": 0.5694444444444444
+   },
+   "null": {
+    "mean Chamfer": 0.10352074135903319,
+    "best-of-5 Chamfer": 0.09218945647557525,
+    "F-score @0.02": 0.0701860610010002,
+    "rank of own object": 72.16819444444444,
+    "across-category 2AFC": 0.5,
+    "within-category 2AFC": 0.5087499999999999
+   }
+  },
+  "probe/all12/gen12/eval_test_k5_s100_cf_c12_stat_grand_none.json": {
+   "n_null": 20,
+   "real": {
+    "mean Chamfer": 0.07017513002631152,
+    "best-of-5 Chamfer": 0.06107520530672951,
+    "F-score @0.02": 0.10269669666291373,
+    "rank of own object": 60.87222222222222,
+    "across-category 2AFC": 0.5777777777777777,
+    "within-category 2AFC": 0.5333333333333333
+   },
+   "null": {
+    "mean Chamfer": 0.07703350926186736,
+    "best-of-5 Chamfer": 0.06687121589752174,
+    "F-score @0.02": 0.08855333053151872,
+    "rank of own object": 72.72916666666666,
+    "across-category 2AFC": 0.5090277777777777,
+    "within-category 2AFC": 0.5003472222222222
+   }
+  },
+  "lf3t/cfgfilm/eval_test_k5_s100_cf_lft_g1.json": {
+   "n_null": 10,
+   "real": {
+    "mean Chamfer": 0.07064967219937696,
+    "best-of-5 Chamfer": 0.06627223121985379,
+    "F-score @0.02": 0.1084920194380854,
+    "rank of own object": 38.41111111111111,
+    "across-category 2AFC": 0.7222222222222222,
+    "within-category 2AFC": 0.6291666666666667
+   },
+   "null": {
+    "mean Chamfer": 0.12256921582033908,
+    "best-of-5 Chamfer": 0.11617170749620223,
+    "F-score @0.02": 0.061767706637521666,
+    "rank of own object": 72.45263888888887,
+    "across-category 2AFC": 0.5027777777777779,
+    "within-category 2AFC": 0.5023611111111113
+   }
+  },
+  "geodiff/gen/eval_test_k5_s100_cf_gd_eeg.json": {
+   "n_null": 20,
+   "real": {
+    "mean Chamfer": 0.07076045158836576,
+    "best-of-5 Chamfer": 0.06810212249790008,
+    "F-score @0.02": 0.10892102910605574,
+    "rank of own object": 39.4625,
+    "across-category 2AFC": 0.7180555555555556,
+    "within-category 2AFC": 0.6472222222222223
+   },
+   "null": {
+    "mean Chamfer": 0.12004013743203054,
+    "best-of-5 Chamfer": 0.11566773387554956,
+    "F-score @0.02": 0.06925018029311987,
+    "rank of own object": 72.47229166666666,
+    "across-category 2AFC": 0.4966666666666666,
+    "within-category 2AFC": 0.5075000000000001
+   }
+  },
+  "ocular_ns_exp/gen/eval_test_k5_s100_cf_oc_post_reg.json": {
+   "n_null": 10,
+   "real": {
+    "mean Chamfer": 0.07154118463254741,
+    "best-of-5 Chamfer": 0.06606114527352878,
+    "F-score @0.02": 0.11119165050185423,
+    "rank of own object": 44.0625,
+    "across-category 2AFC": 0.6958333333333333,
+    "within-category 2AFC": 0.6486111111111111
+   },
+   "null": {
+    "mean Chamfer": 0.11101057900309874,
+    "best-of-5 Chamfer": 0.10318953072128352,
+    "F-score @0.02": 0.06859313750562272,
+    "rank of own object": 72.51736111111111,
+    "across-category 2AFC": 0.4958333333333333,
+    "within-category 2AFC": 0.5051388888888889
+   }
+  },
+  "lfbank/gen/eval_test_k5_s100_cf_lf.json": {
+   "n_null": 10,
+   "real": {
+    "mean Chamfer": 0.07259049689681787,
+    "best-of-5 Chamfer": 0.06367157117023857,
+    "F-score @0.02": 0.09433968607712008,
+    "rank of own object": 47.46527777777778,
+    "across-category 2AFC": 0.6625,
+    "within-category 2AFC": 0.6222222222222222
+   },
+   "null": {
+    "mean Chamfer": 0.10217277357658734,
+    "best-of-5 Chamfer": 0.09116878447174612,
+    "F-score @0.02": 0.0713339374560295,
+    "rank of own object": 71.61416666666666,
+    "across-category 2AFC": 0.5079166666666667,
+    "within-category 2AFC": 0.5052777777777778
+   }
+  },
+  "probe/all12/gen12film/eval_test_k5_s100_cf_c12_stat_grand_none.json": {
+   "n_null": 20,
+   "real": {
+    "mean Chamfer": 0.07267866493914173,
+    "best-of-5 Chamfer": 0.06508590484089735,
+    "F-score @0.02": 0.08137165996636085,
+    "rank of own object": 59.5625,
+    "across-category 2AFC": 0.5916666666666667,
+    "within-category 2AFC": 0.5444444444444444
+   },
+   "null": {
+    "mean Chamfer": 0.08066788925769894,
+    "best-of-5 Chamfer": 0.07175397140106524,
+    "F-score @0.02": 0.0697973700894429,
+    "rank of own object": 72.29638888888887,
+    "across-category 2AFC": 0.5136111111111109,
+    "within-category 2AFC": 0.5035416666666668
+   }
+  },
+  "probe/all12/gencon/eval_test_k5_s100_cf_con_seed0_none.json": {
+   "n_null": 20,
+   "real": {
+    "mean Chamfer": 0.0727572052868911,
+    "best-of-5 Chamfer": 0.06303533849616845,
+    "F-score @0.02": 0.08956587283989739,
+    "rank of own object": 66.85694444444445,
+    "across-category 2AFC": 0.5527777777777778,
+    "within-category 2AFC": 0.5583333333333333
+   },
+   "null": {
+    "mean Chamfer": 0.08013470512850392,
+    "best-of-5 Chamfer": 0.06977698682393466,
+    "F-score @0.02": 0.08546059557087067,
+    "rank of own object": 72.979375,
+    "across-category 2AFC": 0.500625,
+    "within-category 2AFC": 0.503125
+   }
+  },
+  "zs/gen/eval_test_k5_s100_cf_zs.json": {
+   "n_null": 5,
+   "real": {
+    "mean Chamfer": 0.07397877473397077,
+    "best-of-5 Chamfer": 0.06343261933782035,
+    "F-score @0.02": 0.0891716502469114,
+    "rank of own object": 52.91388888888889,
+    "across-category 2AFC": 0.6291666666666667,
+    "within-category 2AFC": 0.6083333333333333
+   },
+   "null": {
+    "mean Chamfer": 0.10596092640163583,
+    "best-of-5 Chamfer": 0.09455572419166049,
+    "F-score @0.02": 0.06915477777124948,
+    "rank of own object": 72.77666666666667,
+    "across-category 2AFC": 0.4947222222222223,
+    "within-category 2AFC": 0.5105555555555557
+   }
+  },
+  "lf3t/cfgw/eval_test_k5_s100_cf_lft_g1.json": {
+   "n_null": 10,
+   "real": {
+    "mean Chamfer": 0.07461805696172329,
+    "best-of-5 Chamfer": 0.06910943329502414,
+    "F-score @0.02": 0.10003575771049433,
+    "rank of own object": 39.06527777777778,
+    "across-category 2AFC": 0.7375,
+    "within-category 2AFC": 0.6388888888888888
+   },
+   "null": {
+    "mean Chamfer": 0.12112182938862434,
+    "best-of-5 Chamfer": 0.11370930829661016,
+    "F-score @0.02": 0.0607608375166427,
+    "rank of own object": 72.73902777777775,
+    "across-category 2AFC": 0.4984722222222221,
+    "within-category 2AFC": 0.4923611111111111
+   }
+  },
+  "ocular_exp/gen/eval_test_k5_s100_cf_oc_post_reg.json": {
+   "n_null": 10,
+   "real": {
+    "mean Chamfer": 0.07622150399385846,
+    "best-of-5 Chamfer": 0.07064308786842351,
+    "F-score @0.02": 0.10044446346964218,
+    "rank of own object": 48.00277777777778,
+    "across-category 2AFC": 0.6611111111111111,
+    "within-category 2AFC": 0.5916666666666667
+   },
+   "null": {
+    "mean Chamfer": 0.11208990822701406,
+    "best-of-5 Chamfer": 0.10406132958273198,
+    "F-score @0.02": 0.06956350363663066,
+    "rank of own object": 72.29958333333335,
+    "across-category 2AFC": 0.4968055555555555,
+    "within-category 2AFC": 0.5093055555555555
+   }
+  },
+  "ens12/genfilm/eval_test_k5_s100_cf_ens.json": {
+   "n_null": 10,
+   "real": {
+    "mean Chamfer": 0.07812575994046508,
+    "best-of-5 Chamfer": 0.07227295726059108,
+    "F-score @0.02": 0.09864130892958019,
+    "rank of own object": 50.855555555555554,
+    "across-category 2AFC": 0.6458333333333334,
+    "within-category 2AFC": 0.5888888888888889
+   },
+   "null": {
+    "mean Chamfer": 0.10527756384360447,
+    "best-of-5 Chamfer": 0.09740405956852353,
+    "F-score @0.02": 0.07233765606795554,
+    "rank of own object": 71.42499999999998,
+    "across-category 2AFC": 0.5148611111111111,
+    "within-category 2AFC": 0.5151388888888888
+   }
+  },
+  "ens12/gen/eval_test_k5_s100_cf_ens.json": {
+   "n_null": 20,
+   "real": {
+    "mean Chamfer": 0.07884832515782263,
+    "best-of-5 Chamfer": 0.07020892878709775,
+    "F-score @0.02": 0.08564250988705296,
+    "rank of own object": 55.544444444444444,
+    "across-category 2AFC": 0.6,
+    "within-category 2AFC": 0.6027777777777777
+   },
+   "null": {
+    "mean Chamfer": 0.10081164720801299,
+    "best-of-5 Chamfer": 0.09014019060236426,
+    "F-score @0.02": 0.0704788964998658,
+    "rank of own object": 72.77645833333332,
+    "across-category 2AFC": 0.4978472222222222,
+    "within-category 2AFC": 0.5121527777777779
+   }
+  },
+  "ens3/gen/eval_test_k5_s100_cf_ens3.json": {
+   "n_null": 10,
+   "real": {
+    "mean Chamfer": 0.07949890157971014,
+    "best-of-5 Chamfer": 0.07049684407280034,
+    "F-score @0.02": 0.08526249062962511,
+    "rank of own object": 53.733333333333334,
+    "across-category 2AFC": 0.6055555555555555,
+    "within-category 2AFC": 0.5833333333333334
+   },
+   "null": {
+    "mean Chamfer": 0.1022621396802909,
+    "best-of-5 Chamfer": 0.0913398312281869,
+    "F-score @0.02": 0.06972355826693481,
+    "rank of own object": 73.35708333333334,
+    "across-category 2AFC": 0.4991666666666667,
+    "within-category 2AFC": 0.49499999999999994
+   }
+  },
+  "nsub/gen/eval_test_k5_s100_cf_ns12.json": {
+   "n_null": 5,
+   "real": {
+    "mean Chamfer": 0.08035861929399996,
+    "best-of-5 Chamfer": 0.07167295419559297,
+    "F-score @0.02": 0.08755415142983763,
+    "rank of own object": 55.268055555555556,
+    "across-category 2AFC": 0.6125,
+    "within-category 2AFC": 0.5708333333333333
+   },
+   "null": {
+    "mean Chamfer": 0.10182155960627522,
+    "best-of-5 Chamfer": 0.09057043162821274,
+    "F-score @0.02": 0.07016871955081842,
+    "rank of own object": 72.89722222222221,
+    "across-category 2AFC": 0.49444444444444446,
+    "within-category 2AFC": 0.5233333333333333
+   }
+  },
+  "nsub/gen/eval_test_k5_s100_cf_ns6.json": {
+   "n_null": 5,
+   "real": {
+    "mean Chamfer": 0.08066470550580157,
+    "best-of-5 Chamfer": 0.07140331607984586,
+    "F-score @0.02": 0.08605753828993429,
+    "rank of own object": 55.82083333333333,
+    "across-category 2AFC": 0.5958333333333333,
+    "within-category 2AFC": 0.6236111111111111
+   },
+   "null": {
+    "mean Chamfer": 0.10127973481146102,
+    "best-of-5 Chamfer": 0.08952716883763465,
+    "F-score @0.02": 0.07116918641747036,
+    "rank of own object": 73.62805555555555,
+    "across-category 2AFC": 0.4844444444444445,
+    "within-category 2AFC": 0.5113888888888888
+   }
+  },
+  "post12/gen_bench_clip_pn_concat_s0/eval_test_k5_s100_cf_post_g265.json": {
+   "n_null": 20,
+   "real": {
+    "mean Chamfer": 0.08231277844784522,
+    "best-of-5 Chamfer": 0.07373352222526187,
+    "F-score @0.02": 0.09059257839236265,
+    "rank of own object": 55.75416666666667,
+    "across-category 2AFC": 0.6027777777777777,
+    "within-category 2AFC": 0.5694444444444444
+   },
+   "null": {
+    "mean Chamfer": 0.08520146815559,
+    "best-of-5 Chamfer": 0.07417239081195376,
+    "F-score @0.02": 0.08300401179083791,
+    "rank of own object": 72.18270833333334,
+    "across-category 2AFC": 0.5082638888888888,
+    "within-category 2AFC": 0.5088194444444444
+   }
+  },
+  "post12/gen_bench_clip_pn_film_s0/eval_test_k5_s100_cf_post_g265.json": {
+   "n_null": 10,
+   "real": {
+    "mean Chamfer": 0.08600869190284155,
+    "best-of-5 Chamfer": 0.07928912117818578,
+    "F-score @0.02": 0.09290078323499107,
+    "rank of own object": 53.326388888888886,
+    "across-category 2AFC": 0.6208333333333333,
+    "within-category 2AFC": 0.5555555555555556
+   },
+   "null": {
+    "mean Chamfer": 0.09094346362541222,
+    "best-of-5 Chamfer": 0.08182560571844483,
+    "F-score @0.02": 0.06963309140237385,
+    "rank of own object": 71.64722222222223,
+    "across-category 2AFC": 0.5172222222222222,
+    "within-category 2AFC": 0.5126388888888889
+   }
+  },
+  "nsub/gen/eval_test_k5_s100_cf_ns3.json": {
+   "n_null": 5,
+   "real": {
+    "mean Chamfer": 0.08965489451204323,
+    "best-of-5 Chamfer": 0.07934848664121495,
+    "F-score @0.02": 0.07723711433134439,
+    "rank of own object": 63.422222222222224,
+    "across-category 2AFC": 0.5388888888888889,
+    "within-category 2AFC": 0.5666666666666667
+   },
+   "null": {
+    "mean Chamfer": 0.10352029372718081,
+    "best-of-5 Chamfer": 0.09192167969304137,
+    "F-score @0.02": 0.07066551290374355,
+    "rank of own object": 74.09388888888888,
+    "across-category 2AFC": 0.48888888888888893,
+    "within-category 2AFC": 0.5041666666666667
+   }
+  },
+  "conpred12x/gen/eval_test_k5_s100_cf_conx.json": {
+   "n_null": 20,
+   "real": {
+    "mean Chamfer": 0.08971074008990804,
+    "best-of-5 Chamfer": 0.07988027639415425,
+    "F-score @0.02": 0.07229285660682597,
+    "rank of own object": 65.80416666666666,
+    "across-category 2AFC": 0.5416666666666666,
+    "within-category 2AFC": 0.575
+   },
+   "null": {
+    "mean Chamfer": 0.09683972487627114,
+    "best-of-5 Chamfer": 0.08608974705793014,
+    "F-score @0.02": 0.07107762543255641,
+    "rank of own object": 72.65659722222223,
+    "across-category 2AFC": 0.5001388888888889,
+    "within-category 2AFC": 0.4988888888888889
+   }
+  },
+  "nsgen/gen/eval_test_k5_s100_cf_ns.json": {
+   "n_null": 10,
+   "real": {
+    "mean Chamfer": 0.11138025303888652,
+    "best-of-5 Chamfer": 0.1037113536181601,
+    "F-score @0.02": 0.07730301261790651,
+    "rank of own object": 65.825,
+    "across-category 2AFC": 0.5361111111111111,
+    "within-category 2AFC": 0.5263888888888889
+   },
+   "null": {
+    "mean Chamfer": 0.1111150201292993,
+    "best-of-5 Chamfer": 0.10321002090446804,
+    "F-score @0.02": 0.07006378073133393,
+    "rank of own object": 72.56166666666668,
+    "across-category 2AFC": 0.5029166666666667,
+    "within-category 2AFC": 0.4947222222222223
+   }
+  },
+  "nsgen/cfg/eval_test_k5_s100_cf_ns_g1.json": {
+   "n_null": 10,
+   "real": {
+    "mean Chamfer": 0.12073441295845742,
+    "best-of-5 Chamfer": 0.11507026424644412,
+    "F-score @0.02": 0.06894614839922239,
+    "rank of own object": 65.24166666666666,
+    "across-category 2AFC": 0.5430555555555555,
+    "within-category 2AFC": 0.5277777777777778
+   },
+   "null": {
+    "mean Chamfer": 0.12357208816231124,
+    "best-of-5 Chamfer": 0.11708047156264204,
+    "F-score @0.02": 0.06301210009518449,
+    "rank of own object": 73.02194444444446,
+    "across-category 2AFC": 0.49930555555555556,
+    "within-category 2AFC": 0.4880555555555556
+   }
+  }
+ },
+ "metrics": {
+  "mean Chamfer": {
+   "own": 0.967741935483871,
+   "cross": 0.9204301075268817
+  },
+  "best-of-5 Chamfer": {
+   "own": 0.967741935483871,
+   "cross": 0.9118279569892473
+  },
+  "F-score @0.02": {
+   "own": 1.0,
+   "cross": 0.9548387096774194
+  },
+  "rank of own object": {
+   "own": 1.0,
+   "cross": 1.0
+  },
+  "across-category 2AFC": {
+   "own": 1.0,
+   "cross": 1.0
+  },
+  "within-category 2AFC": {
+   "own": 1.0,
+   "cross": 1.0
+  }
+ },
+ "skipped": [
+  "probe/all12/gen12/eval_test_k5_s100_cf_c12_stat_grand_perm20_none.json",
+  "probe/all12/gen12/eval_test_k5_s100_cf_c12_stat_grand_perm21_none.json",
+  "probe/all12/gen12/eval_test_k5_s100_cf_c12_stat_grand_perm22_none.json",
+  "probe/all12/gen12/eval_test_k5_s100_cf_c12_stat_grand_perm23_none.json",
+  "probe/all12/gen12/eval_test_k5_s100_cf_c12_stat_grand_perm24_none.json",
+  "probe/all12/gen12/eval_test_k5_s100_cf_c12_stat_grand_perm26_none.json",
+  "probe/all12/gen12/eval_test_k5_s100_cf_c12_stat_grand_perm27_none.json",
+  "probe/all12/gen12/eval_test_k5_s100_cf_c12_stat_grand_perm28_none.json",
+  "probe/all12/gen12/eval_test_k5_s100_cf_c12_stat_grand_perm29_none.json",
+  "probe/all12/gen12/eval_test_k5_s100_cf_c12_stat_grand_perm30_none.json",
+  "probe/all12/gen12/eval_test_k5_s100_cf_c12_stat_grand_perm31_none.json",
+  "probe/all12/gen12/eval_test_k5_s100_cf_c12_stat_grand_perm32_none.json",
+  "probe/all12/gen12/eval_test_k5_s100_cf_c12_stat_grand_perm33_none.json",
+  "probe/all12/gen12/eval_test_k5_s100_cf_c12_stat_grand_perm34_none.json",
+  "probe/all12/gen12/eval_test_k5_s100_cf_c12_stat_grand_perm35_none.json",
+  "probe/all12/gen12/eval_test_k5_s100_cf_c12_stat_grand_perm36_none.json",
+  "probe/all12/gen12/eval_test_k5_s100_cf_c12_stat_grand_perm37_none.json",
+  "probe/all12/gen12/eval_test_k5_s100_cf_c12_stat_grand_perm38_none.json",
+  "probe/all12/gen12/eval_test_k5_s100_cf_c12_stat_grand_perm39_none.json",
+  "probe/all12/gen12/eval_test_k5_s100_cf_c12_stat_grand_perm40_none.json",
+  "probe/all12/gen12/eval_test_k5_s100_cf_c12_stat_grand_perm41_none.json",
+  "probe/all12/gen12/eval_test_k5_s100_cf_c12_stat_grand_perm42_none.json",
+  "probe/all12/gen12/eval_test_k5_s100_cf_c12_stat_grand_perm44_none.json",
+  "probe/all12/gen12/eval_test_k5_s100_cf_c12_stat_grand_perm45_none.json",
+  "probe/all12/gen12/eval_test_k5_s100_cf_c12_stat_grand_perm46_none.json",
+  "probe/all12/gen12/eval_test_k5_s100_cf_c12_stat_grand_perm47_none.json",
+  "probe/all12/gen12/eval_test_k5_s100_cf_c12_stat_grand_perm48_none.json",
+  "probe/all12/gen12/eval_test_k5_s100_cf_c12_stat_grand_perm49_none.json",
+  "probe/all12/gen12/eval_test_k5_s100_cf_c12_stat_grand_perm50_none.json",
+  "probe/all12/gen12/eval_test_k5_s100_cf_c12_stat_grand_perm51_none.json",
+  "probe/all12/gen12/eval_test_k5_s100_cf_c12_stat_grand_perm52_none.json",
+  "probe/all12/gen12/eval_test_k5_s100_cf_c12_stat_grand_perm53_none.json",
+  "probe/all12/gen12/eval_test_k5_s100_cf_c12_stat_grand_perm55_none.json",
+  "probe/all12/gen12/eval_test_k5_s100_cf_c12_stat_grand_perm56_none.json",
+  "probe/all12/gen12/eval_test_k5_s100_cf_c12_stat_grand_perm57_none.json",
+  "probe/all12/gen12/eval_test_k5_s100_cf_c12_stat_grand_perm58_none.json",
+  "probe/all12/gen12/eval_test_k5_s100_cf_c12_stat_grand_perm59_none.json"
+ ],
+ "spearman": {
+  "Chamfer vs identity gain": 0.7370967741935484,
+  "Chamfer vs Chamfer gain": 0.7358870967741936,
+  "shuffled Chamfer vs real Chamfer": -0.1463709677419355
+ },
+ "reversals": {
+  "shuffled": "probe/all12/gen12/eval_test_k5_s100_cf_c12_stat_grand_none.json",
+  "decoders": {
+   "ens12/genfilm/eval_test_k5_s100_cf_ens.json": {
+    "diff": 0.0010922506785977443,
+    "ci95": [
+     -0.01002800426927812,
+     0.0115918864513555
+    ]
+   },
+   "ens12/gen/eval_test_k5_s100_cf_ens.json": {
+    "diff": 0.0018148158959552857,
+    "ci95": [
+     -0.010078798441564783,
+     0.01300097790740416
+    ]
+   },
+   "ens3/gen/eval_test_k5_s100_cf_ens3.json": {
+    "diff": 0.0024653923178427966,
+    "ci95": [
+     -0.010856023916522746,
+     0.014393464053454711
+    ]
+   },
+   "nsub/gen/eval_test_k5_s100_cf_ns12.json": {
+    "diff": 0.0033251100321326204,
+    "ci95": [
+     -0.00751033346197477,
+     0.014016755252039319
+    ]
+   },
+   "nsub/gen/eval_test_k5_s100_cf_ns6.json": {
+    "diff": 0.003631196243934231,
+    "ci95": [
+     -0.007621254601210237,
+     0.01503942229407484
+    ]
+   },
+   "post12/gen_bench_clip_pn_concat_s0/eval_test_k5_s100_cf_post_g265.json": {
+    "diff": 0.0052792691859778855,
+    "ci95": [
+     -0.0057412096856124745,
+     0.016004706384987605
+    ]
+   },
+   "post12/gen_bench_clip_pn_film_s0/eval_test_k5_s100_cf_post_g265.json": {
+    "diff": 0.008975182640974204,
+    "ci95": [
+     -0.00199842916752742,
+     0.01898560786831028
+    ]
+   },
+   "nsub/gen/eval_test_k5_s100_cf_ns3.json": {
+    "diff": 0.01262138525017589,
+    "ci95": [
+     0.0016668299210109137,
+     0.02324423679630127
+    ]
+   },
+   "conpred12x/gen/eval_test_k5_s100_cf_conx.json": {
+    "diff": 0.012677230828040694,
+    "ci95": [
+     0.0014179831198182235,
+     0.023258224700553304
+    ]
+   },
+   "nsgen/gen/eval_test_k5_s100_cf_ns.json": {
+    "diff": 0.034346743777019184,
+    "ci95": [
+     0.020589716043864937,
+     0.04879960605336964
+    ]
+   },
+   "nsgen/cfg/eval_test_k5_s100_cf_ns_g1.json": {
+    "diff": 0.043700903696590104,
+    "ci95": [
+     0.03123341493640894,
+     0.05704063154478191
+    ]
+   }
+  }
+ }
+}
